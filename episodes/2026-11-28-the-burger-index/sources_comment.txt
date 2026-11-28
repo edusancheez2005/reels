@@ -1,0 +1,6 @@
+Sources:
+The Economist's own data for the index, July 2026 update (the page shown in the reel; file big-mac-raw-index.csv: Switzerland 7.30 francs = $9.04, Japan 500 yen = $3.08, 54 entries): https://github.com/TheEconomist/big-mac-data
+The Economist, "Our Big Mac index shows how burger prices are changing" ("invented by The Economist in 1986 as a lighthearted guide to whether currencies are at their correct level"; "never intended as a precise gauge"): https://econ.st/qzDviP
+The same edition in the press: The Jewish Chronicle, 3 Aug 2026 (United States $6.22, Taiwan $2.42): https://www.thejc.com/news/israel/israel-becomes-the-second-most-expensive-place-in-the-world-to-buy-a-big-mac-e62j73iv
+Econlife, 31 July 2026 (Japan 500 yen, Switzerland 7.30): https://econlife.com/2026/07/big-mac-index-3/
+The game show, the questions and the weekend in Zurich are invented. The burgers in the reel are drawings.
