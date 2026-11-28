@@ -1,0 +1,983 @@
+[
+ {
+  "text": "The",
+  "startMs": 80,
+  "endMs": 212,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " same",
+  "startMs": 230,
+  "endMs": 540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " burger",
+  "startMs": 540,
+  "endMs": 937,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " costs",
+  "startMs": 940,
+  "endMs": 1333,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nine",
+  "startMs": 1340,
+  "endMs": 1660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 1660,
+  "endMs": 2124,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 2130,
+  "endMs": 2322,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Switzerland",
+  "startMs": 2350,
+  "endMs": 3047,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 3050,
+  "endMs": 3245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 3250,
+  "endMs": 3575,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 3580,
+  "endMs": 3770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Japan,",
+  "startMs": 3770,
+  "endMs": 4234,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 4500,
+  "endMs": 4696,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you're",
+  "startMs": 4700,
+  "endMs": 4890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 4890,
+  "endMs": 5290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 5290,
+  "endMs": 5480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lose",
+  "startMs": 5480,
+  "endMs": 5810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 5810,
+  "endMs": 6010,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " game",
+  "startMs": 6010,
+  "endMs": 6320,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " show",
+  "startMs": 6320,
+  "endMs": 6608,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 6610,
+  "endMs": 6938,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 6940,
+  "endMs": 7070,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Fingers",
+  "startMs": 7295,
+  "endMs": 7865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 7865,
+  "endMs": 8035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buzzers.",
+  "startMs": 8035,
+  "endMs": 8605,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 8830,
+  "endMs": 8960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " capital",
+  "startMs": 8960,
+  "endMs": 9480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 9480,
+  "endMs": 9618,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Switzerland.",
+  "startMs": 9690,
+  "endMs": 10340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Burger.",
+  "startMs": 10565,
+  "endMs": 11105,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " It",
+  "startMs": 11330,
+  "endMs": 11440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 11440,
+  "endMs": 11600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 11600,
+  "endMs": 11950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " burger.",
+  "startMs": 11950,
+  "endMs": 12420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 12645,
+  "endMs": 12755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " chemical",
+  "startMs": 12755,
+  "endMs": 13264,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " symbol",
+  "startMs": 13295,
+  "endMs": 13685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 13685,
+  "endMs": 13855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gold.",
+  "startMs": 13855,
+  "endMs": 14315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Burger.",
+  "startMs": 14540,
+  "endMs": 15080,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Your",
+  "startMs": 15905,
+  "endMs": 16093,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " opponent",
+  "startMs": 16135,
+  "endMs": 16655,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 16675,
+  "endMs": 16905,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " prepared.",
+  "startMs": 16925,
+  "endMs": 17405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 17630,
+  "endMs": 17807,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " read",
+  "startMs": 17810,
+  "endMs": 18060,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 18060,
+  "endMs": 18230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " menu.",
+  "startMs": 18230,
+  "endMs": 18690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Final",
+  "startMs": 18915,
+  "endMs": 19307,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " round,",
+  "startMs": 19345,
+  "endMs": 19642,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 19865,
+  "endMs": 20090,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 20115,
+  "endMs": 20258,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " weekend",
+  "startMs": 20265,
+  "endMs": 20705,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 20745,
+  "endMs": 20873,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Zurich.",
+  "startMs": 20875,
+  "endMs": 21265,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " How",
+  "startMs": 21490,
+  "endMs": 21700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " does",
+  "startMs": 21700,
+  "endMs": 21970,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 21970,
+  "endMs": 22110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " magazine",
+  "startMs": 22110,
+  "endMs": 22740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " compare",
+  "startMs": 22740,
+  "endMs": 23185,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money",
+  "startMs": 23200,
+  "endMs": 23470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 23470,
+  "endMs": 23650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 23650,
+  "endMs": 23970,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fifty",
+  "startMs": 23970,
+  "endMs": 24336,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " countries?",
+  "startMs": 24390,
+  "endMs": 24820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 25075,
+  "endMs": 25275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " know",
+  "startMs": 25275,
+  "endMs": 25574,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " this",
+  "startMs": 25575,
+  "endMs": 25825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 25825,
+  "endMs": 26145,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Exchange",
+  "startMs": 26370,
+  "endMs": 27230,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " rates.",
+  "startMs": 27230,
+  "endMs": 27700,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Burger.",
+  "startMs": 27925,
+  "endMs": 28465,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Correct.",
+  "startMs": 29690,
+  "endMs": 30340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " For",
+  "startMs": 31065,
+  "endMs": 31365,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " fuck's",
+  "startMs": 31365,
+  "endMs": 31740,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " sake.",
+  "startMs": 31755,
+  "endMs": 32115,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " The",
+  "startMs": 32340,
+  "endMs": 32488,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Big",
+  "startMs": 32490,
+  "endMs": 32780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Mac",
+  "startMs": 32780,
+  "endMs": 33020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " index.",
+  "startMs": 33020,
+  "endMs": 33600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 33825,
+  "endMs": 33932,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Economist,",
+  "startMs": 33995,
+  "endMs": 34573,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " since",
+  "startMs": 34785,
+  "endMs": 35053,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " 1986.",
+  "startMs": 35055,
+  "endMs": 36495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Almost",
+  "startMs": 36720,
+  "endMs": 37277,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 37290,
+  "endMs": 37400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " same",
+  "startMs": 37400,
+  "endMs": 37620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " burger",
+  "startMs": 37620,
+  "endMs": 38060,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " everywhere.",
+  "startMs": 38060,
+  "endMs": 38640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 38865,
+  "endMs": 39104,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " its",
+  "startMs": 39145,
+  "endMs": 39245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price",
+  "startMs": 39245,
+  "endMs": 39605,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shows",
+  "startMs": 39605,
+  "endMs": 39942,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " how",
+  "startMs": 39945,
+  "endMs": 40181,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " far",
+  "startMs": 40185,
+  "endMs": 40455,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 40455,
+  "endMs": 40660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money",
+  "startMs": 40665,
+  "endMs": 40875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " goes",
+  "startMs": 40875,
+  "endMs": 41225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 41225,
+  "endMs": 41395,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " each",
+  "startMs": 41395,
+  "endMs": 41715,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " country.",
+  "startMs": 41715,
+  "endMs": 42155,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " July",
+  "startMs": 42380,
+  "endMs": 42810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " 2026.",
+  "startMs": 42810,
+  "endMs": 44220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Switzerland:",
+  "startMs": 44445,
+  "endMs": 45098,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 45415,
+  "endMs": 45692,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nine",
+  "startMs": 45695,
+  "endMs": 45989,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 46095,
+  "endMs": 46405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Japan:",
+  "startMs": 46630,
+  "endMs": 47063,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 47290,
+  "endMs": 47680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three.",
+  "startMs": 47680,
+  "endMs": 47990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 48215,
+  "endMs": 48285,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " magazine",
+  "startMs": 48285,
+  "endMs": 48950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " calls",
+  "startMs": 48955,
+  "endMs": 49315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 49315,
+  "endMs": 49440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 49445,
+  "endMs": 49624,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lighthearted",
+  "startMs": 49695,
+  "endMs": 50359,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guide.",
+  "startMs": 50405,
+  "endMs": 50665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 50890,
+  "endMs": 51090,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " calls",
+  "startMs": 51090,
+  "endMs": 51499,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 51500,
+  "endMs": 51600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lunch.",
+  "startMs": 51600,
+  "endMs": 52040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 52265,
+  "endMs": 52491,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wins",
+  "startMs": 52495,
+  "endMs": 52865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Zurich.",
+  "startMs": 52865,
+  "endMs": 53395,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 53620,
+  "endMs": 53730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 53730,
+  "endMs": 54030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " afford",
+  "startMs": 54030,
+  "endMs": 54466,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 54470,
+  "endMs": 54610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " burger.",
+  "startMs": 54610,
+  "endMs": 55070,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " To",
+  "startMs": 55295,
+  "endMs": 55481,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " compare",
+  "startMs": 55535,
+  "endMs": 55914,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 55965,
+  "endMs": 56075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " currencies,",
+  "startMs": 56075,
+  "endMs": 56780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price",
+  "startMs": 57025,
+  "endMs": 57375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 57375,
+  "endMs": 57485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " same",
+  "startMs": 57485,
+  "endMs": 57795,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thing",
+  "startMs": 57795,
+  "endMs": 58080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 58085,
+  "endMs": 58266,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " both.",
+  "startMs": 58345,
+  "endMs": 58575,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
