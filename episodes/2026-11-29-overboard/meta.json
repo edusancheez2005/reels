@@ -1,0 +1,15 @@
+{
+  "id": "2026-11-29-overboard",
+  "channel": "crypto",
+  "topic": "Skit: overboard \u2014 your phone falls into the sea with your crypto wallet app on it; the coins live on the blockchain and the phone only held the key, so the 12-word recovery phrase (BIP-39) restores the wallet in any compatible app; lose the phone and the words and nobody can reset it; step: find your words, on paper, somewhere dry (survival, false-alarm)",
+  "produced_at": "2026-11-29T04:31:10+00:00",
+  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-11-29-overboard.mp4",
+  "posted": false,
+  "story_urls": [
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-11-29-overboard-story_1.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-11-29-overboard-story_2.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-11-29-overboard-story_3.jpg"
+  ],
+  "format": "skit",
+  "topic_source": "plan"
+}

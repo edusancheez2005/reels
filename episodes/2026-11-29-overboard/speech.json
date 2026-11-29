@@ -1,0 +1,188 @@
+[
+ {
+  "speaker": "narrator",
+  "text": "Your phone just fell into the sea.",
+  "startMs": 80,
+  "endMs": 1790
+ },
+ {
+  "speaker": "narrator",
+  "text": "Twelve words can save your crypto.",
+  "startMs": 2015,
+  "endMs": 3935
+ },
+ {
+  "speaker": "narrator",
+  "text": "Hour one.",
+  "startMs": 4160,
+  "endMs": 4960
+ },
+ {
+  "speaker": "suit",
+  "text": "My coins!",
+  "startMs": 5185,
+  "endMs": 6265
+ },
+ {
+  "speaker": "narrator",
+  "text": "False alarm.",
+  "startMs": 6490,
+  "endMs": 7430
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your coins were never in the phone.",
+  "startMs": 7655,
+  "endMs": 9545
+ },
+ {
+  "speaker": "narrator",
+  "text": "They're on the blockchain, a public record.",
+  "startMs": 9770,
+  "endMs": 12070
+ },
+ {
+  "speaker": "narrator",
+  "text": "The phone only held the key that moves them.",
+  "startMs": 12295,
+  "endMs": 14615
+ },
+ {
+  "speaker": "narrator",
+  "text": "Hour two.",
+  "startMs": 15340,
+  "endMs": 16180
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your friend rings your phone.",
+  "startMs": 16405,
+  "endMs": 17965
+ },
+ {
+  "speaker": "stonks",
+  "text": "It's ringing!",
+  "startMs": 18190,
+  "endMs": 18910
+ },
+ {
+  "speaker": "narrator",
+  "text": "Hour three.",
+  "startMs": 19935,
+  "endMs": 20765
+ },
+ {
+  "speaker": "narrator",
+  "text": "You borrow his.",
+  "startMs": 20990,
+  "endMs": 22030
+ },
+ {
+  "speaker": "narrator",
+  "text": "No wallet app.",
+  "startMs": 22255,
+  "endMs": 23265
+ },
+ {
+  "speaker": "narrator",
+  "text": "False alarm.",
+  "startMs": 23490,
+  "endMs": 24430
+ },
+ {
+  "speaker": "narrator",
+  "text": "Download it again.",
+  "startMs": 24655,
+  "endMs": 25815
+ },
+ {
+  "speaker": "suit",
+  "text": "And the key?",
+  "startMs": 26040,
+  "endMs": 27010
+ },
+ {
+  "speaker": "narrator",
+  "text": "False alarm.",
+  "startMs": 27265,
+  "endMs": 28205
+ },
+ {
+  "speaker": "narrator",
+  "text": "At setup, the wallet gave you twelve words: your recovery phrase.",
+  "startMs": 28430,
+  "endMs": 32350
+ },
+ {
+  "speaker": "narrator",
+  "text": "Type them in, in order, and you're back in.",
+  "startMs": 32575,
+  "endMs": 34785
+ },
+ {
+  "speaker": "suit",
+  "text": "Where are they?",
+  "startMs": 35010,
+  "endMs": 36160
+ },
+ {
+  "speaker": "narrator",
+  "text": "In a photo.",
+  "startMs": 36415,
+  "endMs": 37245
+ },
+ {
+  "speaker": "narrator",
+  "text": "On your phone.",
+  "startMs": 37470,
+  "endMs": 38350
+ },
+ {
+  "speaker": "narrator",
+  "text": "In the sea.",
+  "startMs": 38575,
+  "endMs": 39345
+ },
+ {
+  "speaker": "narrator",
+  "text": "This one's a real fucking alarm.",
+  "startMs": 40570,
+  "endMs": 42510
+ },
+ {
+  "speaker": "narrator",
+  "text": "Lose the phone and the words, and nobody can reset your wallet.",
+  "startMs": 42735,
+  "endMs": 46415
+ },
+ {
+  "speaker": "stonks",
+  "text": "Mine's my wallpaper.",
+  "startMs": 46640,
+  "endMs": 47720
+ },
+ {
+  "speaker": "narrator",
+  "text": "Anyone who sees those words can take everything.",
+  "startMs": 47945,
+  "endMs": 50835
+ },
+ {
+  "speaker": "narrator",
+  "text": "Find your twelve words today.",
+  "startMs": 51660,
+  "endMs": 53240
+ },
+ {
+  "speaker": "narrator",
+  "text": "On paper.",
+  "startMs": 53465,
+  "endMs": 54265
+ },
+ {
+  "speaker": "narrator",
+  "text": "Somewhere dry.",
+  "startMs": 54490,
+  "endMs": 55460
+ }
+]
