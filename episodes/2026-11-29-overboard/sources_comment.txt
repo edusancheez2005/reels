@@ -1,0 +1,7 @@
+Sources:
+Blockstream Help Center, "Lost device with wallet access" (restore on a new device with your recovery phrase; support cannot reset or recover it; anyone who has it can move your bitcoin): https://help.blockstream.com/blockstream-app/troubleshooting/lost-device-with-wallet-access
+Coinbase Learn, "What is a crypto wallet?" (wallets don't store your crypto; holdings live on the blockchain): https://www.coinbase.com/learn/crypto-basics/what-is-a-crypto-wallet
+Ledger Academy, "Where are my coins?": https://www.ledger.com/academy/crypto/where-are-my-coins/
+BIP-39, the 12-24 word recovery phrase standard (2013): https://raw.githubusercontent.com/bitcoin/bips/master/bip-0039.mediawiki
+Trezor, "What is BIP39?" (restore in any wallet that supports BIP39): https://trezor.io/learn/advanced/standards-proposals/what-is-bip-39-how-12-and-24-word-wallet-backups-work
+Trust Wallet, "How to Restore Your Trust Wallet Using Your Recovery Phrase" (word order): https://support.trustwallet.com/en/articles/719110-how-to-restore-your-trust-wallet-using-your-recovery-phrase
