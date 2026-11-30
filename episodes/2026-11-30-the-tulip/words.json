@@ -1,0 +1,995 @@
+[
+ {
+  "text": "You've",
+  "startMs": 80,
+  "endMs": 270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " just",
+  "startMs": 270,
+  "endMs": 660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " agreed",
+  "startMs": 660,
+  "endMs": 1050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 1050,
+  "endMs": 1264,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pay",
+  "startMs": 1280,
+  "endMs": 1460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 1460,
+  "endMs": 1619,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price",
+  "startMs": 1640,
+  "endMs": 1970,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 1970,
+  "endMs": 2093,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 2150,
+  "endMs": 2220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " house",
+  "startMs": 2220,
+  "endMs": 2490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 2490,
+  "endMs": 2800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 2800,
+  "endMs": 3020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tulip",
+  "startMs": 3020,
+  "endMs": 3440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bulb.",
+  "startMs": 3440,
+  "endMs": 3810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Holland,",
+  "startMs": 4035,
+  "endMs": 4469,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixteen",
+  "startMs": 4685,
+  "endMs": 5085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thirty-seven.",
+  "startMs": 5085,
+  "endMs": 5825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " She",
+  "startMs": 6050,
+  "endMs": 6267,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " isn't",
+  "startMs": 6270,
+  "endMs": 6650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " here.",
+  "startMs": 6650,
+  "endMs": 6990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It's",
+  "startMs": 7215,
+  "endMs": 7465,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " winter.",
+  "startMs": 7465,
+  "endMs": 8045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " She's",
+  "startMs": 8270,
+  "endMs": 8568,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " underground.",
+  "startMs": 8580,
+  "endMs": 9460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " She's",
+  "startMs": 9685,
+  "endMs": 9905,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " shy.",
+  "startMs": 9905,
+  "endMs": 10335,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " You",
+  "startMs": 10560,
+  "endMs": 10710,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hold",
+  "startMs": 10710,
+  "endMs": 10960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 10960,
+  "endMs": 11218,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " contract:",
+  "startMs": 11230,
+  "endMs": 11767,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pay",
+  "startMs": 11990,
+  "endMs": 12206,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 12270,
+  "endMs": 12340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " spring.",
+  "startMs": 12340,
+  "endMs": 12700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Her",
+  "startMs": 12925,
+  "endMs": 13095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " famous",
+  "startMs": 13095,
+  "endMs": 13497,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stripes",
+  "startMs": 13535,
+  "endMs": 13945,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " come",
+  "startMs": 13945,
+  "endMs": 14184,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 14185,
+  "endMs": 14405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 14405,
+  "endMs": 14584,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " virus.",
+  "startMs": 14675,
+  "endMs": 14985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 15210,
+  "endMs": 15478,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " flower",
+  "startMs": 15480,
+  "endMs": 16014,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 16020,
+  "endMs": 16192,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ill.",
+  "startMs": 16270,
+  "endMs": 16460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " February",
+  "startMs": 17185,
+  "endMs": 17851,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " third:",
+  "startMs": 17935,
+  "endMs": 18154,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 18365,
+  "endMs": 18578,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tulip",
+  "startMs": 18605,
+  "endMs": 18985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sale",
+  "startMs": 18985,
+  "endMs": 19365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 19365,
+  "endMs": 19495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Haarlem",
+  "startMs": 19495,
+  "endMs": 19935,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " flops.",
+  "startMs": 19935,
+  "endMs": 20455,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Prices",
+  "startMs": 20680,
+  "endMs": 21260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " collapse.",
+  "startMs": 21260,
+  "endMs": 21770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Spring.",
+  "startMs": 22795,
+  "endMs": 23485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 23710,
+  "endMs": 23839,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seller",
+  "startMs": 23850,
+  "endMs": 24163,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wants",
+  "startMs": 24170,
+  "endMs": 24530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " paying.",
+  "startMs": 24530,
+  "endMs": 24940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " One",
+  "startMs": 25165,
+  "endMs": 25485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " house.",
+  "startMs": 25485,
+  "endMs": 25965,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " This",
+  "startMs": 26190,
+  "endMs": 26433,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 26440,
+  "endMs": 26530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 26530,
+  "endMs": 26676,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " part",
+  "startMs": 26680,
+  "endMs": 27040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " where",
+  "startMs": 27040,
+  "endMs": 27283,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you're",
+  "startMs": 27290,
+  "endMs": 27460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ruined.",
+  "startMs": 27460,
+  "endMs": 27890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " What",
+  "startMs": 28115,
+  "endMs": 28415,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " tulip?",
+  "startMs": 28415,
+  "endMs": 29145,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " In",
+  "startMs": 30100,
+  "endMs": 30275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 30280,
+  "endMs": 30570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " life,",
+  "startMs": 30570,
+  "endMs": 30919,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buyers",
+  "startMs": 31150,
+  "endMs": 31504,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " refused",
+  "startMs": 31530,
+  "endMs": 32020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 32020,
+  "endMs": 32150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pay.",
+  "startMs": 32150,
+  "endMs": 32440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 32665,
+  "endMs": 32784,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " courts",
+  "startMs": 32785,
+  "endMs": 33201,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stayed",
+  "startMs": 33245,
+  "endMs": 33555,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " out",
+  "startMs": 33555,
+  "endMs": 33797,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 33815,
+  "endMs": 33915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 33915,
+  "endMs": 34035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " She",
+  "startMs": 34260,
+  "endMs": 34470,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " moved.",
+  "startMs": 34610,
+  "endMs": 34890,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " The",
+  "startMs": 35115,
+  "endMs": 35235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ruin",
+  "startMs": 35235,
+  "endMs": 35595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tales",
+  "startMs": 35595,
+  "endMs": 35963,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 35965,
+  "endMs": 36144,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " spread",
+  "startMs": 36145,
+  "endMs": 36485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " by",
+  "startMs": 36485,
+  "endMs": 36745,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 36745,
+  "endMs": 36932,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " book",
+  "startMs": 36955,
+  "endMs": 37174,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 37175,
+  "endMs": 37415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " centuries",
+  "startMs": 37415,
+  "endMs": 37985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " later.",
+  "startMs": 37985,
+  "endMs": 38385,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Like",
+  "startMs": 38610,
+  "endMs": 38910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 38920,
+  "endMs": 39030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sailor",
+  "startMs": 39030,
+  "endMs": 39370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 39370,
+  "endMs": 39630,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ate",
+  "startMs": 39680,
+  "endMs": 39860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 39860,
+  "endMs": 40050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bulb",
+  "startMs": 40060,
+  "endMs": 40350,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 40350,
+  "endMs": 40470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 40470,
+  "endMs": 40590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " onion.",
+  "startMs": 40590,
+  "endMs": 40950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Not",
+  "startMs": 41175,
+  "endMs": 41590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " true.",
+  "startMs": 41595,
+  "endMs": 42005,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 42230,
+  "endMs": 42400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " historian,",
+  "startMs": 42400,
+  "endMs": 43061,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Anne",
+  "startMs": 43300,
+  "endMs": 43470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Goldgar,",
+  "startMs": 43470,
+  "endMs": 43952,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " went",
+  "startMs": 44190,
+  "endMs": 44486,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " looking",
+  "startMs": 44510,
+  "endMs": 44842,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 44850,
+  "endMs": 45080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " anyone",
+  "startMs": 45080,
+  "endMs": 45550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bankrupted",
+  "startMs": 45550,
+  "endMs": 46208,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " by",
+  "startMs": 46210,
+  "endMs": 46446,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tulips.",
+  "startMs": 46460,
+  "endMs": 46980,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " She",
+  "startMs": 47205,
+  "endMs": 47405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " found",
+  "startMs": 47405,
+  "endMs": 47805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nobody.",
+  "startMs": 47805,
+  "endMs": 48405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 48630,
+  "endMs": 48770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bubble",
+  "startMs": 48770,
+  "endMs": 49199,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 49200,
+  "endMs": 49410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real.",
+  "startMs": 49410,
+  "endMs": 49840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 50065,
+  "endMs": 50190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ruin",
+  "startMs": 50195,
+  "endMs": 50564,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 50565,
+  "endMs": 50752,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mostly",
+  "startMs": 50755,
+  "endMs": 51251,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 51255,
+  "endMs": 51415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " good",
+  "startMs": 51415,
+  "endMs": 51685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " story.",
+  "startMs": 51685,
+  "endMs": 52125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Money",
+  "startMs": 52350,
+  "endMs": 52700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " legends",
+  "startMs": 52700,
+  "endMs": 53330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 53330,
+  "endMs": 53470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fun.",
+  "startMs": 53470,
+  "endMs": 53820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Check",
+  "startMs": 54045,
+  "endMs": 54335,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 54335,
+  "endMs": 54495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wrote",
+  "startMs": 54495,
+  "endMs": 54869,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " them.",
+  "startMs": 54885,
+  "endMs": 55105,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
