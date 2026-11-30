@@ -4,7 +4,7 @@
   "topic": "The tulip: tulip mania, Holland, winter 1636–37 — bulbs for the price of a house (5,000 guilders), traded in taverns on contracts while the bulbs were in the ground; a Haarlem sale went wrong on 3 Feb 1637; buyers refused to pay and the courts stayed out; historian Anne Goldgar found nobody bankrupted; the ruin tales come from an 1841 book (backlog/markets.md; period, anticlimax)",
   "produced_at": "2026-11-30T18:02:18+00:00",
   "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-11-30-the-tulip.mp4",
-  "posted": false,
+  "posted": true,
   "story_urls": [
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-11-30-the-tulip-story_1.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-11-30-the-tulip-story_2.mp4",
@@ -14,5 +14,14 @@
   "topic_source": "plan",
   "genre": "period",
   "bit": "anticlimax",
-  "live_check": "Windsor reads paused (free plan, 2 accounts); duplicate check done against the repo after git pull"
+  "live_check": "Windsor reads paused (free plan, 2 accounts); duplicate check done against the repo after git pull",
+  "auto_posted": true,
+  "posted_at": "2026-11-30T18:06:21Z",
+  "instagram_media_id": "18198570184398076",
+  "sources_comment_id": "18389159473231926",
+  "story_media_ids": [
+    "18217180471362072",
+    "18118690733467786",
+    "18095513279691437"
+  ]
 }
