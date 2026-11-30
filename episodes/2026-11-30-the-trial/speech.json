@@ -1,0 +1,158 @@
+[
+ {
+  "speaker": "narrator",
+  "text": "You're suing a computer program.",
+  "startMs": 80,
+  "endMs": 1800
+ },
+ {
+  "speaker": "narrator",
+  "text": "It let a stranger take sixty million dollars.",
+  "startMs": 2025,
+  "endMs": 4645
+ },
+ {
+  "speaker": "narrator",
+  "text": "The defendant: The DAO, an investment fund run by code on Ethereum.",
+  "startMs": 4870,
+  "endMs": 9480
+ },
+ {
+  "speaker": "stonks",
+  "text": "Guilty.",
+  "startMs": 9705,
+  "endMs": 10315
+ },
+ {
+  "speaker": "narrator",
+  "text": "We haven't started.",
+  "startMs": 10540,
+  "endMs": 11600
+ },
+ {
+  "speaker": "narrator",
+  "text": "A letter arrives, supposedly from the attacker.",
+  "startMs": 11825,
+  "endMs": 14745
+ },
+ {
+  "speaker": "narrator",
+  "text": "His defence: the code said yes.",
+  "startMs": 14970,
+  "endMs": 16930
+ },
+ {
+  "speaker": "stonks",
+  "text": "Fair.",
+  "startMs": 17155,
+  "endMs": 17625
+ },
+ {
+  "speaker": "narrator",
+  "text": "How?",
+  "startMs": 18450,
+  "endMs": 18970
+ },
+ {
+  "speaker": "narrator",
+  "text": "When anyone cashed out, the code paid first and noted it after.",
+  "startMs": 19225,
+  "endMs": 22935
+ },
+ {
+  "speaker": "narrator",
+  "text": "So he asked again before the code noted it.",
+  "startMs": 23160,
+  "endMs": 25680
+ },
+ {
+  "speaker": "narrator",
+  "text": "And again.",
+  "startMs": 25905,
+  "endMs": 26635
+ },
+ {
+  "speaker": "narrator",
+  "text": "It kept saying yes.",
+  "startMs": 26860,
+  "endMs": 28050
+ },
+ {
+  "speaker": "narrator",
+  "text": "A third of the fund.",
+  "startMs": 28275,
+  "endMs": 29455
+ },
+ {
+  "speaker": "narrator",
+  "text": "The money froze for twenty-eight days.",
+  "startMs": 29680,
+  "endMs": 31760
+ },
+ {
+  "speaker": "narrator",
+  "text": "Most of Ethereum changed the software and gave the money back to the investors.",
+  "startMs": 31985,
+  "endMs": 36755
+ },
+ {
+  "speaker": "narrator",
+  "text": "The rest refused.",
+  "startMs": 36980,
+  "endMs": 38200
+ },
+ {
+  "speaker": "narrator",
+  "text": "Code is law.",
+  "startMs": 38425,
+  "endMs": 39335
+ },
+ {
+  "speaker": "narrator",
+  "text": "Ethereum splits in two.",
+  "startMs": 39560,
+  "endMs": 41120
+ },
+ {
+  "speaker": "narrator",
+  "text": "So does your courtroom.",
+  "startMs": 41345,
+  "endMs": 42615
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your judge, who said guilty, floats off with the defendant.",
+  "startMs": 43840,
+  "endMs": 47180
+ },
+ {
+  "speaker": "stonks",
+  "text": "Adjourned!",
+  "startMs": 47405,
+  "endMs": 48025
+ },
+ {
+  "speaker": "narrator",
+  "text": "The code-is-law half is Ethereum Classic.",
+  "startMs": 48250,
+  "endMs": 50760
+ },
+ {
+  "speaker": "narrator",
+  "text": "There, the attacker kept the coins.",
+  "startMs": 50985,
+  "endMs": 52735
+ },
+ {
+  "speaker": "narrator",
+  "text": "It happened on June seventeenth, 2016.",
+  "startMs": 52960,
+  "endMs": 56350
+ },
+ {
+  "speaker": "narrator",
+  "text": "Before trusting code with your money, ask who fixes it when it breaks.",
+  "startMs": 56575,
+  "endMs": 60525
+ }
+]
