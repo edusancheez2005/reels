@@ -1,0 +1,7 @@
+In June 2016 a bug let an attacker take about $60 million from The DAO, an investment fund run by code on Ethereum. The fix split Ethereum in two.
+Before trusting code with your money, ask who can fix it when it breaks.
+The code paid out first and updated balances after, so he asked again and again: about 3.6 million ether, a third of the fund. A letter said to be from him called it "rightfully claimed". The ether sat locked for 28 days; on 20 July 2016 most of Ethereum switched to software that moved it back for investors. The rest kept the old chain, Ethereum Classic, where the attack still stands.
+The suit guy and his friend are made up. The numbers are real.
+Follow for crypto, explained simply.
+Not financial advice.
+#Ethereum #Crypto #CryptoExplained #CryptoForBeginners #Bitcoin
