@@ -1,0 +1,7 @@
+A home bitcoin miner makes 200 trillion guesses a second. At today's difficulty, it wins about once every 100 years.
+Never pay an app to "mine" bitcoin on your phone.
+How mining works: about every ten minutes, machines worldwide race to find the next block of payments, and the winner gets 3.125 new bitcoin plus fees. One 200 TH/s machine has about 1 in 4.8 million of the network's power today, so real miners join pools that split each prize by work done. At $0.10 per kWh it currently loses about $3 a day. In 2021, Trend Micro found eight fake "cloud mining" apps on Google Play: none mined anything, the rising balance was a counter, and they sold subscriptions.
+The suit guy and his friend are made up. The numbers are real (network data from 1 Dec 2026).
+Comment "WHALE" and Orca will DM you the breakdown.
+Not financial advice.
+#Bitcoin #BitcoinMining #CryptoNews #OnChain #Sonar

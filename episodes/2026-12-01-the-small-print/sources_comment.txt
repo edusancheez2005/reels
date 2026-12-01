@@ -1,0 +1,9 @@
+Sources:
+mempool.space, block 978,274 (1 Dec 2026, 03:09 UTC; 3.139 BTC subsidy + fees): https://mempool.space/block/00000000000000000000f47d182334a5c882f7dbc22feb343d718d8a8a225cc9
+mempool.space API, network hashrate (963 EH/s) and difficulty, 1 Dec 2026: https://mempool.space/api
+Bitcoin Wiki, Difficulty ("time = difficulty * 2**32 / hashrate"): https://en.bitcoin.it/Difficulty
+Bitcoin Wiki, Pooled mining: https://en.bitcoin.it/Pooled_mining
+Bitmain, Antminer S21 specifications (200 TH/s, 3,500 W): https://support.bitmain.com/hc/en-us/articles/23794895251609-S21-Specification
+ASIC Miner Value, Antminer S21 200Th (daily profit at $0.10/kWh, 1 Dec 2026): https://www.asicminervalue.com/miners/bitmain/antminer-s21-200th
+The Block, fourth halving: block subsidy 3.125 BTC: https://www.theblock.co/post/289875/bitcoin-ushers-in-fourth-halving
+Trend Micro, "Fake Cryptocurrency Mining Apps Trick Victims Into Watching Ads, Paying for Subscription Service" (18 Aug 2021): https://www.trendmicro.com/en_gb/research/21/h/fake-cryptocurrency-mining-apps-trick-victims-into-watching-ads-.html
