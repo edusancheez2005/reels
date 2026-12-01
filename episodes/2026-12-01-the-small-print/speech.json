@@ -1,0 +1,134 @@
+[
+ {
+  "speaker": "narrator",
+  "text": "You just bought a bitcoin miner.",
+  "startMs": 80,
+  "endMs": 1730
+ },
+ {
+  "speaker": "narrator",
+  "text": "Small print: it wins about once every hundred years.",
+  "startMs": 1955,
+  "endMs": 5245
+ },
+ {
+  "speaker": "suit",
+  "text": "I'll take two.",
+  "startMs": 5470,
+  "endMs": 6670
+ },
+ {
+  "speaker": "narrator",
+  "text": "Fifty years.",
+  "startMs": 6895,
+  "endMs": 7885
+ },
+ {
+  "speaker": "narrator",
+  "text": "Bring the grandkids.",
+  "startMs": 8110,
+  "endMs": 9190
+ },
+ {
+  "speaker": "narrator",
+  "text": "Every ten minutes or so, machines race to guess a lucky number.",
+  "startMs": 9415,
+  "endMs": 13055
+ },
+ {
+  "speaker": "narrator",
+  "text": "The winner adds the next page of bitcoin payments and gets new coins.",
+  "startMs": 13280,
+  "endMs": 17390
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your box makes two hundred trillion guesses a second.",
+  "startMs": 17615,
+  "endMs": 20535
+ },
+ {
+  "speaker": "narrator",
+  "text": "Everyone else: millions of times more.",
+  "startMs": 21560,
+  "endMs": 23980
+ },
+ {
+  "speaker": "stonks",
+  "text": "Unplug theirs.",
+  "startMs": 24205,
+  "endMs": 25025
+ },
+ {
+  "speaker": "narrator",
+  "text": "Real miners pool together and split each prize.",
+  "startMs": 25250,
+  "endMs": 28050
+ },
+ {
+  "speaker": "narrator",
+  "text": "Small print two: even pooled, at ten cents a unit of power, your box loses about three dollars a day.",
+  "startMs": 28275,
+  "endMs": 35265
+ },
+ {
+  "speaker": "suit",
+  "text": "Free heating.",
+  "startMs": 35490,
+  "endMs": 36540
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your friend's cheaper plan:",
+  "startMs": 36765,
+  "endMs": 38175
+ },
+ {
+  "speaker": "stonks",
+  "text": "Phone mining.",
+  "startMs": 38340,
+  "endMs": 39130
+ },
+ {
+  "speaker": "narrator",
+  "text": "In 2021, security firm Trend Micro found eight fake mining apps on Google Play.",
+  "startMs": 39355,
+  "endMs": 45165
+ },
+ {
+  "speaker": "narrator",
+  "text": "None mined.",
+  "startMs": 45390,
+  "endMs": 46190
+ },
+ {
+  "speaker": "narrator",
+  "text": "The rising balance was a counter.",
+  "startMs": 46415,
+  "endMs": 48235
+ },
+ {
+  "speaker": "narrator",
+  "text": "They sold subscriptions.",
+  "startMs": 48460,
+  "endMs": 49860
+ },
+ {
+  "speaker": "stonks",
+  "text": "I'm premium.",
+  "startMs": 50085,
+  "endMs": 50845
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your box needs a century.",
+  "startMs": 51870,
+  "endMs": 53410
+ },
+ {
+  "speaker": "narrator",
+  "text": "Never pay an app to mine on your phone.",
+  "startMs": 53635,
+  "endMs": 55705
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-the-small-print",
+  "channel": "sonar",
+  "topic": "Skit: the small print \u2014 a home bitcoin miner (200 TH/s) wins a block about once every 100 years at 1 Dec 2026 difficulty (963 EH/s network), loses about $3 a day at $0.10/kWh, so real miners pool; Trend Micro (Aug 2021) found eight fake mining apps on Google Play that mined nothing \u2014 the rising balance was a counter; step: never pay an app to mine on your phone (infomercial, fine-print)",
+  "produced_at": "2026-12-01T04:28:46+00:00",
+  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-01-the-small-print.mp4",
+  "posted": false,
+  "story_urls": [
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-01-the-small-print-story_1.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-01-the-small-print-story_2.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-01-the-small-print-story_3.jpg"
+  ],
+  "format": "skit",
+  "topic_source": "plan",
+  "genre": "infomercial",
+  "bit": "fine-print",
+  "topic_origin": "backlog/skits.md \"The gym\" retold (no plan row for Tue 1 Dec; rota Tuesday = sonar; no fresh on-chain event worth a reel)"
+}
