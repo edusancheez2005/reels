@@ -1,0 +1,1157 @@
+[
+ {
+  "text": "Warren",
+  "startMs": 80,
+  "endMs": 520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Buffett,",
+  "startMs": 520,
+  "endMs": 899,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 1150,
+  "endMs": 1277,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " investor",
+  "startMs": 1280,
+  "endMs": 1781,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 1800,
+  "endMs": 2033,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " turned",
+  "startMs": 2050,
+  "endMs": 2411,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 2430,
+  "endMs": 2580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " failing",
+  "startMs": 2580,
+  "endMs": 3030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " textile",
+  "startMs": 3030,
+  "endMs": 3608,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mill",
+  "startMs": 3610,
+  "endMs": 3860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 3860,
+  "endMs": 4176,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 4190,
+  "endMs": 4360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trillion-dollar",
+  "startMs": 4360,
+  "endMs": 5247,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company,",
+  "startMs": 5280,
+  "endMs": 5751,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " died",
+  "startMs": 6000,
+  "endMs": 6318,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " yesterday",
+  "startMs": 6320,
+  "endMs": 6948,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 6950,
+  "endMs": 7050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ninety-six.",
+  "startMs": 7050,
+  "endMs": 7830,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Berkshire",
+  "startMs": 8010,
+  "endMs": 8420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Hathaway",
+  "startMs": 8420,
+  "endMs": 9020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 9020,
+  "endMs": 9277,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 9280,
+  "endMs": 9430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " passed",
+  "startMs": 9430,
+  "endMs": 9780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " away",
+  "startMs": 9780,
+  "endMs": 10100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " peacefully.",
+  "startMs": 10110,
+  "endMs": 10670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " In",
+  "startMs": 10850,
+  "endMs": 11029,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 11160,
+  "endMs": 11500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forty-two,",
+  "startMs": 11500,
+  "endMs": 12219,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " aged",
+  "startMs": 12390,
+  "endMs": 12814,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eleven,",
+  "startMs": 12820,
+  "endMs": 13231,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 13470,
+  "endMs": 13640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " spent",
+  "startMs": 13640,
+  "endMs": 14005,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 14020,
+  "endMs": 14120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 14120,
+  "endMs": 14650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 14650,
+  "endMs": 14838,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fourteen",
+  "startMs": 14840,
+  "endMs": 15370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 15370,
+  "endMs": 15770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 15770,
+  "endMs": 15920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 15920,
+  "endMs": 16267,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares,",
+  "startMs": 16270,
+  "endMs": 16565,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " small",
+  "startMs": 16820,
+  "endMs": 17160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " slices",
+  "startMs": 17240,
+  "endMs": 17636,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 17640,
+  "endMs": 17755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 17770,
+  "endMs": 17910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company.",
+  "startMs": 17910,
+  "endMs": 18410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " In",
+  "startMs": 18590,
+  "endMs": 18740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 18740,
+  "endMs": 19287,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty-five,",
+  "startMs": 19320,
+  "endMs": 19985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 20220,
+  "endMs": 20390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " took",
+  "startMs": 20390,
+  "endMs": 20590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " control",
+  "startMs": 20590,
+  "endMs": 21147,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 21150,
+  "endMs": 21263,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Berkshire,",
+  "startMs": 21340,
+  "endMs": 21670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " then",
+  "startMs": 21900,
+  "endMs": 22135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 22140,
+  "endMs": 22309,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " struggling",
+  "startMs": 22310,
+  "endMs": 22810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " textile",
+  "startMs": 22810,
+  "endMs": 23355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company.",
+  "startMs": 23360,
+  "endMs": 23820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 24000,
+  "endMs": 24170,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " later",
+  "startMs": 24190,
+  "endMs": 24508,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " called",
+  "startMs": 24560,
+  "endMs": 24848,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " those",
+  "startMs": 24860,
+  "endMs": 25130,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mills",
+  "startMs": 25140,
+  "endMs": 25410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " probably",
+  "startMs": 25410,
+  "endMs": 25930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 25930,
+  "endMs": 26190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " worst",
+  "startMs": 26190,
+  "endMs": 26510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " investment",
+  "startMs": 26510,
+  "endMs": 27100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ever.",
+  "startMs": 27100,
+  "endMs": 27390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Then",
+  "startMs": 27570,
+  "endMs": 27810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 27810,
+  "endMs": 27990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " made",
+  "startMs": 27990,
+  "endMs": 28230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Berkshire",
+  "startMs": 28230,
+  "endMs": 28722,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 28730,
+  "endMs": 28903,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buyer",
+  "startMs": 28910,
+  "endMs": 29190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 29190,
+  "endMs": 29328,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " businesses:",
+  "startMs": 29330,
+  "endMs": 29873,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Geico",
+  "startMs": 30060,
+  "endMs": 30540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " insurance,",
+  "startMs": 30540,
+  "endMs": 31146,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 31340,
+  "endMs": 31510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " big",
+  "startMs": 31510,
+  "endMs": 31790,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pieces",
+  "startMs": 31790,
+  "endMs": 32237,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 32240,
+  "endMs": 32358,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Coca-Cola",
+  "startMs": 32360,
+  "endMs": 33080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 33080,
+  "endMs": 33267,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Apple.",
+  "startMs": 33360,
+  "endMs": 33570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Over",
+  "startMs": 33750,
+  "endMs": 34046,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty",
+  "startMs": 34050,
+  "endMs": 34450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years,",
+  "startMs": 34450,
+  "endMs": 34756,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " its",
+  "startMs": 34990,
+  "endMs": 35160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares",
+  "startMs": 35160,
+  "endMs": 35410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " grew",
+  "startMs": 35410,
+  "endMs": 35760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 35760,
+  "endMs": 36116,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 36150,
+  "endMs": 36520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " percent",
+  "startMs": 36520,
+  "endMs": 36944,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 36950,
+  "endMs": 37120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " year",
+  "startMs": 37120,
+  "endMs": 37358,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 37400,
+  "endMs": 37536,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " average.",
+  "startMs": 37600,
+  "endMs": 37950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " America's",
+  "startMs": 38130,
+  "endMs": 38654,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 38690,
+  "endMs": 38945,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 38950,
+  "endMs": 39410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " biggest",
+  "startMs": 39410,
+  "endMs": 39810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " companies,",
+  "startMs": 39810,
+  "endMs": 40343,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " taken",
+  "startMs": 40560,
+  "endMs": 40930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " together,",
+  "startMs": 40930,
+  "endMs": 41391,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " averaged",
+  "startMs": 41580,
+  "endMs": 42090,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 42090,
+  "endMs": 42439,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 42440,
+  "endMs": 42670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " percent.",
+  "startMs": 42670,
+  "endMs": 43080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Crypto",
+  "startMs": 43260,
+  "endMs": 43710,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fans",
+  "startMs": 43710,
+  "endMs": 44057,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " remember",
+  "startMs": 44070,
+  "endMs": 44520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 44520,
+  "endMs": 44770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " line.",
+  "startMs": 44770,
+  "endMs": 45100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " In",
+  "startMs": 45280,
+  "endMs": 45456,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 45460,
+  "endMs": 45866,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eighteen,",
+  "startMs": 45870,
+  "endMs": 46277,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 46490,
+  "endMs": 46660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " called",
+  "startMs": 46660,
+  "endMs": 47039,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin",
+  "startMs": 47050,
+  "endMs": 47490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " probably",
+  "startMs": 47490,
+  "endMs": 48095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rat",
+  "startMs": 48160,
+  "endMs": 48310,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " poison",
+  "startMs": 48310,
+  "endMs": 48740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " squared.",
+  "startMs": 48740,
+  "endMs": 49150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 49330,
+  "endMs": 49470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gave",
+  "startMs": 49470,
+  "endMs": 49780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " away",
+  "startMs": 49780,
+  "endMs": 50090,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 50100,
+  "endMs": 50440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty-six",
+  "startMs": 50450,
+  "endMs": 51080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " billion",
+  "startMs": 51080,
+  "endMs": 51450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 51450,
+  "endMs": 51960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 52140,
+  "endMs": 52290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lesson",
+  "startMs": 52290,
+  "endMs": 52748,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 52780,
+  "endMs": 52900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " time.",
+  "startMs": 52900,
+  "endMs": 53280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 53460,
+  "endMs": 53620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " kept",
+  "startMs": 53620,
+  "endMs": 53948,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 53970,
+  "endMs": 54190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gains",
+  "startMs": 54190,
+  "endMs": 54559,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " invested,",
+  "startMs": 54590,
+  "endMs": 55108,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " so",
+  "startMs": 55320,
+  "endMs": 55596,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 55630,
+  "endMs": 55779,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " earned",
+  "startMs": 55880,
+  "endMs": 55990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gains",
+  "startMs": 55990,
+  "endMs": 56450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 56450,
+  "endMs": 56570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " their",
+  "startMs": 56570,
+  "endMs": 56756,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " own.",
+  "startMs": 56850,
+  "endMs": 57000,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Shares",
+  "startMs": 57180,
+  "endMs": 57495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 57520,
+  "endMs": 57747,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cost",
+  "startMs": 57750,
+  "endMs": 58050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 58050,
+  "endMs": 58440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 58440,
+  "endMs": 58880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 58880,
+  "endMs": 59069,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 59070,
+  "endMs": 59636,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty-two",
+  "startMs": 59670,
+  "endMs": 60329,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 60330,
+  "endMs": 60518,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " worth",
+  "startMs": 60520,
+  "endMs": 60833,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 60870,
+  "endMs": 61148,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 61190,
+  "endMs": 61400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 61450,
+  "endMs": 61900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 61900,
+  "endMs": 62370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 62370,
+  "endMs": 62848,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " each",
+  "startMs": 62850,
+  "endMs": 63110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " last",
+  "startMs": 63110,
+  "endMs": 63478,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " year.",
+  "startMs": 63480,
+  "endMs": 63730,
+  "timestampMs": null,
+  "confidence": null
+ }
+]

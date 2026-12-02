@@ -120,3 +120,5 @@ political-content limit); scams and hacks spaced out; never the same format two 
 | Sun 29 | crypto | Fresh address, lost phone: how wallet recovery actually works (what-if: you lose your phone tonight) | practical | scenario |
 Held back for now: the 2020 Twitter scam (politicians' accounts, a teenager's case), China's mining ban and North Korea's hackers
 (governments: likely to be treated as political by Instagram).
+
+**Wed 2 Dec · morning** (no plan row; the rota said crypto): displaced by breaking news: Warren Buffett died on 1 Dec at 96 (episodes/2026-12-02-buffett, told straight). Next crypto morning goes back to backlog/skits.md ("Ten guesses" is next unmade).

@@ -1,0 +1,14 @@
+VERDICT: PASS WITH NOTES
+
+Must fix: none.
+
+Checked every on-screen number against research.md, and all match: DIED AT 96 / 1 DEC 2026 / "passed away peacefully today at the age of 96" (fact 1, Business Wire release); $114.75, 11 MARCH 1942, 3 SHARES, AGE 11 (fact 2, Benzinga); 1965, TEXTILE MILL (fact 3); WORST INVESTMENT (fact 4, PBS paraphrase, correctly shown without quote marks); GEICO / COCA-COLA / APPLE (fact 5); 60 YEARS, 19.9% vs 10.4% S&P 500 (fact 6, Kass/AP); $1 TRILLION (fact 8, AP); "Probably rat poison squared.", MAY 2018, 2018 (fact 9, CNBC/CoinDesk); $66B GIVEN AWAY SINCE 2006 (fact 10, AP); $7 · 1962 -> $809,350 per share, May 2025 (fact 7, PBS). The $38B and $379,990 frames (49.7 s, 60.7 s) are count-up animation in progress, not wrong values. No price prediction or buy/sell nudge; the caption carries "Past returns, not a prediction" and "Not financial advice". Sync holds throughout (mill on "textile mill", $1 TRILLION on "trillion-dollar", empty chair + date on "died yesterday", chart bars land on each percentage, the quote card sits on "rat poison squared"). Shares, S&P 500 ("America's five hundred biggest companies") and Geico ("insurance") are glossed in the voice. 65 s, 10 sourced facts, everyone introduced, ending is this story's lesson (time + gains left invested) with the why and the $7 -> $809,350 proof.
+
+Notes for next time:
+1. s1–s3, s8–s13 (0–38 s): the "cartoon stand-in" has brown hair, a beard and a scowl in every shot. For a warm obituary, give the stand-in a neutral or kind face and at least a nod to the real person (white hair, glasses, no beard) so it doesn't read as a grumpy stranger.
+2. Detail/realism (Edu's point 3): there are no real logos or documents. Geico/Coca-Cola/Apple are text pills over a cartoon apple and red cans (s12), and bitcoin is a plain orange disc with no ₿ (s15). Next time, put the real logos on those props and use a real capture of the Business Wire release headline in s4 instead of a white card on blank grey.
+3. s9 (22.0–24.0 s): the character is cut off at the right edge, with half a face and an arm in the right-side button zone. Either frame him fully in shot or leave him out of the mill shot.
+4. s4 (8.0–8.5 s) and s6 (13.5–14.2 s) open on a near-empty white frame before the card or number arrives. Have the card or number already on screen on the cut. Also, the quote-card header wraps as "STATEMENT · 1 / DEC 2026"; keep the date on one line, and make the "Exact words, via Business Wire" credit larger.
+5. 65.3 s is above the 45–60 s target. s18 (5.0 s, a stack growing in an empty office) and s20 (5.0 s hold on $809,350) could each lose about 1.5 s. "Died yesterday" also only holds if the reel goes out on 2 Dec; if posting slips, change the line to "died on December first".
+
+Scores 1–5: sync 5, detail/realism 3, hook 4, beginner clarity 5, accuracy 5, phone readability 4
