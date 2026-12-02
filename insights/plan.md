@@ -122,3 +122,5 @@ Held back for now: the 2020 Twitter scam (politicians' accounts, a teenager's ca
 (governments: likely to be treated as political by Instagram).
 
 **Wed 2 Dec · morning** (no plan row; the rota said crypto): displaced by breaking news: Warren Buffett died on 1 Dec at 96 (episodes/2026-12-02-buffett, told straight). Next crypto morning goes back to backlog/skits.md ("Ten guesses" is next unmade).
+
+**Wed 2 Dec · evening** (no plan row): backlog/markets.md "Beanie Babies", told as a tearjerker custody drama (episodes/2026-12-02-the-custody-battle; bit: mock-tragedy). Next markets evening: "The salad oil" (con) is the next unchecked line.

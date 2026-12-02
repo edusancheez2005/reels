@@ -1,0 +1,988 @@
+[
+ {
+  "text": "You",
+  "startMs": 80,
+  "endMs": 269,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 270,
+  "endMs": 390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 390,
+  "endMs": 647,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ex",
+  "startMs": 650,
+  "endMs": 899,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 900,
+  "endMs": 1088,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 1090,
+  "endMs": 1250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 1250,
+  "endMs": 1466,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " courtroom",
+  "startMs": 1470,
+  "endMs": 2090,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " floor,",
+  "startMs": 2090,
+  "endMs": 2473,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " splitting",
+  "startMs": 2730,
+  "endMs": 3229,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Beanie",
+  "startMs": 3260,
+  "endMs": 3580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Babies",
+  "startMs": 3580,
+  "endMs": 4048,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " worth",
+  "startMs": 4050,
+  "endMs": 4363,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " up",
+  "startMs": 4380,
+  "endMs": 4550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 4550,
+  "endMs": 4740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 4740,
+  "endMs": 5010,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 5010,
+  "endMs": 5559,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 5660,
+  "endMs": 6000,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Judge's",
+  "startMs": 6225,
+  "endMs": 6805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " orders.",
+  "startMs": 6805,
+  "endMs": 7415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 7640,
+  "endMs": 7930,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " bear.",
+  "startMs": 7930,
+  "endMs": 8510,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Weekends?",
+  "startMs": 8735,
+  "endMs": 9345,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " No.",
+  "startMs": 9600,
+  "endMs": 10280,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Nobody",
+  "startMs": 10505,
+  "endMs": 11025,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " asks",
+  "startMs": 11025,
+  "endMs": 11450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 11455,
+  "endMs": 11585,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bear.",
+  "startMs": 11585,
+  "endMs": 11855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Rewind.",
+  "startMs": 12680,
+  "endMs": 13410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 13635,
+  "endMs": 13795,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " beanbag",
+  "startMs": 13795,
+  "endMs": 14305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " animal:",
+  "startMs": 14305,
+  "endMs": 14772,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 15015,
+  "endMs": 15305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 15305,
+  "endMs": 15735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " new.",
+  "startMs": 15735,
+  "endMs": 16035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 16260,
+  "endMs": 16399,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " maker",
+  "startMs": 16530,
+  "endMs": 16817,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " retires",
+  "startMs": 16820,
+  "endMs": 17373,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 17380,
+  "endMs": 17580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " few.",
+  "startMs": 17580,
+  "endMs": 17930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 18155,
+  "endMs": 18421,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " more",
+  "startMs": 18425,
+  "endMs": 18753,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lobster.",
+  "startMs": 18755,
+  "endMs": 19285,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ever.",
+  "startMs": 19510,
+  "endMs": 19990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Retired",
+  "startMs": 20215,
+  "endMs": 20711,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ones",
+  "startMs": 20715,
+  "endMs": 20975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " look",
+  "startMs": 20975,
+  "endMs": 21205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rare,",
+  "startMs": 21205,
+  "endMs": 21517,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " but",
+  "startMs": 21765,
+  "endMs": 21905,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " millions",
+  "startMs": 21905,
+  "endMs": 22435,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 22435,
+  "endMs": 22695,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " made.",
+  "startMs": 22765,
+  "endMs": 23005,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Adults",
+  "startMs": 23230,
+  "endMs": 23637,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pay",
+  "startMs": 23640,
+  "endMs": 23870,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundreds",
+  "startMs": 23870,
+  "endMs": 24390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 24390,
+  "endMs": 24569,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " resell",
+  "startMs": 24570,
+  "endMs": 24976,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 24980,
+  "endMs": 25209,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " more.",
+  "startMs": 25210,
+  "endMs": 25500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 25725,
+  "endMs": 25835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bestselling",
+  "startMs": 25835,
+  "endMs": 26465,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guidebook",
+  "startMs": 26465,
+  "endMs": 27079,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forecasts",
+  "startMs": 27125,
+  "endMs": 27723,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " their",
+  "startMs": 27725,
+  "endMs": 27917,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " prices",
+  "startMs": 27965,
+  "endMs": 28425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 28425,
+  "endMs": 28690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years",
+  "startMs": 28695,
+  "endMs": 29013,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ahead.",
+  "startMs": 29015,
+  "endMs": 29335,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 29560,
+  "endMs": 29768,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " raise",
+  "startMs": 29770,
+  "endMs": 30115,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " them",
+  "startMs": 30120,
+  "endMs": 30393,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " right.",
+  "startMs": 30490,
+  "endMs": 30740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 30965,
+  "endMs": 31295,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hugs.",
+  "startMs": 31295,
+  "endMs": 31765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 31990,
+  "endMs": 32150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " plastic",
+  "startMs": 32150,
+  "endMs": 32620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " case",
+  "startMs": 32620,
+  "endMs": 32983,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 33020,
+  "endMs": 33200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 33200,
+  "endMs": 33542,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tag.",
+  "startMs": 33580,
+  "endMs": 33790,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " College",
+  "startMs": 34015,
+  "endMs": 34532,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " fund.",
+  "startMs": 34535,
+  "endMs": 34855,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " It's",
+  "startMs": 35080,
+  "endMs": 35200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 35200,
+  "endMs": 35509,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lobster.",
+  "startMs": 35510,
+  "endMs": 36080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " More",
+  "startMs": 36305,
+  "endMs": 36605,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " animals",
+  "startMs": 36605,
+  "endMs": 37215,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " retire.",
+  "startMs": 37215,
+  "endMs": 37705,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Everyone",
+  "startMs": 37930,
+  "endMs": 38440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " waits",
+  "startMs": 38440,
+  "endMs": 38780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 38810,
+  "endMs": 39007,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 39010,
+  "endMs": 39100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price",
+  "startMs": 39100,
+  "endMs": 39430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " jump.",
+  "startMs": 39430,
+  "endMs": 39800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nothing.",
+  "startMs": 41025,
+  "endMs": 41665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 41890,
+  "endMs": 42123,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " jump,",
+  "startMs": 42170,
+  "endMs": 42472,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 42710,
+  "endMs": 42850,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " reason",
+  "startMs": 42850,
+  "endMs": 43346,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 43350,
+  "endMs": 43520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hold",
+  "startMs": 43520,
+  "endMs": 43870,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 43870,
+  "endMs": 44040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " beanbag.",
+  "startMs": 44040,
+  "endMs": 44510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Everyone",
+  "startMs": 44735,
+  "endMs": 45325,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sells.",
+  "startMs": 45325,
+  "endMs": 45785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 46010,
+  "endMs": 46120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " courtroom",
+  "startMs": 46120,
+  "endMs": 46700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 46700,
+  "endMs": 46878,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real:",
+  "startMs": 46880,
+  "endMs": 47225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Las",
+  "startMs": 47460,
+  "endMs": 47745,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Vegas,",
+  "startMs": 47750,
+  "endMs": 48150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " November",
+  "startMs": 48380,
+  "endMs": 48900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " 1999.",
+  "startMs": 48900,
+  "endMs": 50580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " By",
+  "startMs": 50805,
+  "endMs": 51063,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " 2015,",
+  "startMs": 51065,
+  "endMs": 52351,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 52605,
+  "endMs": 52735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " writer",
+  "startMs": 52735,
+  "endMs": 53125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 53135,
+  "endMs": 53382,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " studied",
+  "startMs": 53385,
+  "endMs": 53833,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 53835,
+  "endMs": 53962,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crash",
+  "startMs": 53965,
+  "endMs": 54284,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " valued",
+  "startMs": 54285,
+  "endMs": 54785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " most",
+  "startMs": 54785,
+  "endMs": 55175,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 55175,
+  "endMs": 55315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 55325,
+  "endMs": 55665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fifty",
+  "startMs": 55665,
+  "endMs": 56065,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cents.",
+  "startMs": 56065,
+  "endMs": 56475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 56700,
+  "endMs": 56880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " got",
+  "startMs": 56880,
+  "endMs": 57220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 57220,
+  "endMs": 57356,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lobster.",
+  "startMs": 57360,
+  "endMs": 57880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Full",
+  "startMs": 58105,
+  "endMs": 58415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " custody.",
+  "startMs": 58415,
+  "endMs": 59035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 60260,
+  "endMs": 60447,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price",
+  "startMs": 60450,
+  "endMs": 60810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guide",
+  "startMs": 60810,
+  "endMs": 61134,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 61160,
+  "endMs": 61259,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 61260,
+  "endMs": 61571,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 61580,
+  "endMs": 61750,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buyer.",
+  "startMs": 61750,
+  "endMs": 62070,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
