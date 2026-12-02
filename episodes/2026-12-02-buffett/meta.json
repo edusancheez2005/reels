@@ -4,12 +4,22 @@
   "topic": "Warren Buffett dies at 96 (breaking, 2 Dec 2026): at 11 he spent $114.75 on three shares; in 1965 took control of Berkshire Hathaway, a struggling textile company he later called probably his worst investment; turned it into a $1 trillion buyer of businesses (Geico, Coca-Cola, Apple); 19.9% a year vs 10.4% for the S&P 500 over 60 years; called bitcoin 'probably rat poison squared' (2018); gave away ~$66B (character, told straight)",
   "produced_at": "2026-12-02T04:29:25+00:00",
   "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-02-buffett.mp4",
-  "posted": false,
+  "posted": true,
   "story_urls": [
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-02-buffett-story_1.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-02-buffett-story_2.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-02-buffett-story_3.jpg"
   ],
   "format": "character",
-  "topic_source": "breaking"
+  "topic_source": "breaking",
+  "auto_posted": true,
+  "posted_at": "2026-12-02T04:33:23Z",
+  "instagram_media_id": "18109641170333322",
+  "sources_comment_id": "18118095220845484",
+  "story_media_ids": [
+    "18136923667669225",
+    "18100207736680379",
+    "18251607415312595"
+  ],
+  "live_check": "skipped: Windsor reads paused (free plan, 2 accounts connected); repo had no other Buffett episode"
 }
