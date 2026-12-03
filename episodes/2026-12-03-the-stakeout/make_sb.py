@@ -253,7 +253,7 @@ MEM = {"src": "mempool_gary.png", "chrome": "browser", "width": 900, "url": "mem
 scenes = [
     # 1 You're a federal agent,   (the van, parked, at night)
     sc(W(0), [W(0), W(2)], STREET, ["label:0", "cam"], cam([OX + 0.9, 1.7, 13.0], [OX + 0.2, 1.3, 0], 40, push=1.2, dur=60),
-       "night", "dark", O_HIDE, backdrop="sky", tags=[tag("120,000 BTC", 84, y=1420, tone="warm")]),
+       "blue", "dark", O_HIDE, backdrop="sky", tags=[tag("120,000 BTC", 84, y=1420, tone="warm")]),
     # 2 watching a wallet that holds   (inside: the two of you over the monitor)
     sc(W(4), [W(4), W(6), W(8)], VAN0, ["suit:think", "stonks:look:-10", "cam"], cam(*C_FACES, push=0.35, dur=70), "night", "dark", V, desk=True, screen="watch"),
     # 3 a hundred and twenty thousand stolen bitcoin.   (the monitor)

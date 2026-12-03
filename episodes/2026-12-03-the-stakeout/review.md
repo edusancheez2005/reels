@@ -22,3 +22,5 @@ Number check against research.md: all on-screen and spoken numbers match.
 The DOJ and mempool frames are real captured pages with source lines. There is no price prediction or advice, and the caption says the characters and the name "Gary" are made up.
 
 Scores 1–5: sync 4, detail/realism 3, hook 4, beginner clarity 4, accuracy 5, phone readability 4
+
+(After this review, scene 1 (0–1.6 s) was re-rendered with the "blue" dusk mood instead of "night" because the gate requires a different opening place from account-88888; same van, same tag, same camera framing. Checked the new frame myself.)

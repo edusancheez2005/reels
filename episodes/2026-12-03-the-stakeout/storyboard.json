@@ -52,7 +52,7 @@
    "theme": "dark",
    "props": {
     "set": "studio",
-    "mood": "night",
+    "mood": "blue",
     "backdrop": "sky",
     "props": [
      {
