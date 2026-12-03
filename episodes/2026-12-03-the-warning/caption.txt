@@ -7,10 +7,10 @@ Not financial advice.
 #Bitcoin #Crypto #Cybersecurity #Encryption #CryptoNews
 
 Sources:
-CoinDesk, "U.S. government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000" (3 Dec 2026): https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000
+CoinDesk, 3 Dec 2026 (US urges faster move to quantum-resistant encryption; bitcoin falls to about $52,000): https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000
 Euronews, "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography" (3 Dec 2026): https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography
 Euronews, "Big Tech backs US call for post-quantum cryptography 'as soon as possible'" (3 Dec 2026): https://www.euronews.com/2026/12/03/big-tech-backs-us-call-for-post-quantum-cryptography-as-soon-as-possible-amid-ai-driven-cy
 CSO Online, "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs" (3 Dec 2026): https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html
-Reuters via KFGO, "Crypto prices sink as US tech companies sound quantum security alarm" (3 Dec 2026): https://kfgo.com/2026/12/03/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm/
+Reuters via KFGO, 3 Dec 2026 (crypto prices sink after US tech companies sound a quantum security alarm): https://kfgo.com/2026/12/03/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm/
 NIST, "NIST Releases First 3 Finalized Post-Quantum Encryption Standards" (13 Aug 2024): https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
-CoinDesk, "How a quantum computer can be used to actually steal your bitcoin" (Apr 2026): https://www.coindesk.com/tech/2026/04/18/how-a-quantum-computer-can-be-used-to-actually-steal-your-bitcoin-in-9-minutes
+CoinDesk explainer, Apr 2026 (how bitcoin's elliptic-curve keys work): https://www.coindesk.com/tech/2026/04/18/how-a-quantum-computer-can-be-used-to-actually-steal-your-bitcoin-in-9-minutes

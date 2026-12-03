@@ -1,0 +1,7 @@
+Bitcoin fell up to 11% today after the NSA said AI companies found something that weakens some of the internet's codes.
+Eight tech companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backed the call to switch to quantum-safe codes as soon as possible. Bitcoin wallets use elliptic-curve math, and Cloudflare's CEO said to assume anything using it is affected. But nobody has said what was found, no attack has been shown, and the US government says it is not an immediate and widespread threat. It never named bitcoin. Over $1 billion of leveraged bets were forced shut within four hours.
+Before you act on scary news, ask one thing: has anyone shown the attack working?
+The character is a cartoon stand-in. Not a price prediction.
+Follow for crypto, explained simply.
+Not financial advice.
+#Bitcoin #Crypto #Cybersecurity #Encryption #CryptoNews

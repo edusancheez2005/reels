@@ -4,12 +4,22 @@
   "topic": "The warning (breaking, 3 Dec 2026): the NSA said AI companies disclosed discoveries that weaken some cryptography in use; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed a move to post-quantum codes 'as soon as possible'; bitcoin fell as much as 11%; nobody has said what was found or shown an attack, the government says no immediate and widespread threat, and bitcoin was never named; over $1B of leveraged bets forced shut in 4 hours; step: before acting on scary news, ask whether anyone has shown the attack working (documentary)",
   "produced_at": "2026-12-03T12:20:13+00:00",
   "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-warning.mp4",
-  "posted": false,
+  "posted": true,
   "story_urls": [
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-warning-story_1.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-warning-story_2.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-warning-story_3.jpg"
   ],
   "format": "documentary",
-  "topic_source": "breaking"
+  "topic_source": "breaking",
+  "auto_posted": true,
+  "posted_at": "2026-12-03T12:24:47+00:00",
+  "instagram_media_id": "18118748846139711",
+  "sources_comment_id": "18120776486020285",
+  "story_media_ids": [
+    "18156326284505048",
+    "18125697026285547",
+    "18133239460872045"
+  ],
+  "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no reel on this story in the last 7 days (closest: 2026-11-04-quantum-bitcoin, a month ago, about quantum computers in general)"
 }
