@@ -1,0 +1,110 @@
+[
+ {
+  "speaker": "narrator",
+  "text": "Bitcoin fell as much as eleven percent today, after America's spy agency, the N.",
+  "startMs": 80,
+  "endMs": 5390
+ },
+ {
+  "speaker": "narrator",
+  "text": "S.",
+  "startMs": 5570,
+  "endMs": 6050
+ },
+ {
+  "speaker": "narrator",
+  "text": "A.",
+  "startMs": 6230,
+  "endMs": 6670
+ },
+ {
+  "speaker": "narrator",
+  "text": ", said A.",
+  "startMs": 6850,
+  "endMs": 7510
+ },
+ {
+  "speaker": "narrator",
+  "text": "I.",
+  "startMs": 7690,
+  "endMs": 8140
+ },
+ {
+  "speaker": "narrator",
+  "text": "companies had found something that weakens some of the codes protecting the internet.",
+  "startMs": 8320,
+  "endMs": 12430
+ },
+ {
+  "speaker": "narrator",
+  "text": "Eight tech giants, including Apple and Google, backed the warning: switch to newer codes, built to survive quantum computers, as soon as possible.",
+  "startMs": 12610,
+  "endMs": 21520
+ },
+ {
+  "speaker": "narrator",
+  "text": "So why bitcoin?",
+  "startMs": 21700,
+  "endMs": 22760
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your wallet is locked with math called elliptic curves.",
+  "startMs": 22964,
+  "endMs": 25954
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your secret key, the password that moves your coins, makes a public key everyone can see.",
+  "startMs": 26134,
+  "endMs": 31414
+ },
+ {
+  "speaker": "narrator",
+  "text": "Going backwards is meant to be impossible.",
+  "startMs": 31594,
+  "endMs": 34054
+ },
+ {
+  "speaker": "narrator",
+  "text": "Matthew Prince, who runs Cloudflare, one of the eight, said to assume anything using that math is affected.",
+  "startMs": 34234,
+  "endMs": 40644
+ },
+ {
+  "speaker": "narrator",
+  "text": "But nobody has said what was found or shown an attack, and the government calls it no immediate, widespread threat.",
+  "startMs": 40824,
+  "endMs": 47224
+ },
+ {
+  "speaker": "narrator",
+  "text": "Traders sold anyway.",
+  "startMs": 47404,
+  "endMs": 48754
+ },
+ {
+  "speaker": "narrator",
+  "text": "Over a billion dollars of borrowed bets on rising prices were forced shut in four hours.",
+  "startMs": 48934,
+  "endMs": 54634
+ },
+ {
+  "speaker": "narrator",
+  "text": "The trap is selling on a headline.",
+  "startMs": 54814,
+  "endMs": 56444
+ },
+ {
+  "speaker": "narrator",
+  "text": "The warning asked companies to upgrade their codes, and it never named bitcoin.",
+  "startMs": 56624,
+  "endMs": 60954
+ },
+ {
+  "speaker": "narrator",
+  "text": "Before you act on scary news, ask: has anyone shown the attack working?",
+  "startMs": 61134,
+  "endMs": 65364
+ }
+]

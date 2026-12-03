@@ -22,7 +22,8 @@ export type Cam = {beat: number; pos: [number, number, number]; look?: [number, 
 export const useClock = (beats: number[], actions: string[] = []) => {
   const frame = useCurrentFrame();
   const at = (name: string): number | null => {
-    const i = actions.indexOf(name);
+    // an action entry can fire several actions on one beat: "label:0+pulse:key"
+    const i = actions.findIndex((a) => a === name || a.split('+').includes(name));
     return i < 0 ? null : revealFrame(beats, i) - LEAD_FRAMES;
   };
   /** 0→1 progress of an action over `dur` frames (0 if the action isn't listed). */
@@ -36,7 +37,7 @@ export const useClock = (beats: number[], actions: string[] = []) => {
     const f = at(name);
     return f === null ? -1 : frame - f;
   };
-  const has = (name: string) => actions.includes(name);
+  const has = (name: string) => actions.some((a) => a === name || a.split('+').includes(name));
   return {frame, at, p, since, has};
 };
 

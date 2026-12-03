@@ -1,0 +1,8 @@
+Bitcoin fell as much as eleven percent today, after America's spy agency, the N.S.A., said A.I. companies had found something that weakens some of the codes protecting the internet.
+Eight tech giants, including Apple and Google, backed the warning: switch to newer codes, built to survive quantum computers, as soon as possible.
+So why bitcoin? Your wallet is locked with math called elliptic curves.
+Your secret key, the password that moves your coins, makes a public key everyone can see. Going backwards is meant to be impossible.
+Matthew Prince, who runs Cloudflare, one of the eight, said to assume anything using that math is affected.
+But nobody has said what was found or shown an attack, and the government calls it no immediate, widespread threat.
+Traders sold anyway. Over a billion dollars of borrowed bets on rising prices were forced shut in four hours.
+The trap is selling on a headline. The warning asked companies to upgrade their codes, and it never named bitcoin. Before you act on scary news, ask: has anyone shown the attack working?

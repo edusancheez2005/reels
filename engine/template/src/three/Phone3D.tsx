@@ -30,6 +30,7 @@ type P = {
   opened?: boolean;
   exploded?: boolean;
   screenOn?: boolean;
+  /** lock-screen date and time (defaults: 'Monday 26 October', '9:41') */ dateText?: string; timeText?: string;
   wall?: number;
   pct?: number;
   pctTo?: number;
@@ -88,7 +89,7 @@ const canvasTex = (w: number, h: number, draw: (g: CanvasRenderingContext2D) => 
   return t;
 };
 
-const screenTexture = (pct: number, on: number) =>
+const screenTexture = (pct: number, on: number, dateText = 'Monday 26 October', timeText = '9:41') =>
   canvasTex(600, 1240, (g) => {
     const bg = g.createLinearGradient(0, 0, 600, 1240);
     bg.addColorStop(0, '#071433');
@@ -108,9 +109,9 @@ const screenTexture = (pct: number, on: number) =>
     g.fillStyle = 'rgba(255,255,255,0.92)';
     g.textAlign = 'center';
     g.font = '600 32px Inter, Helvetica, Arial';
-    g.fillText('Monday 26 October', 300, 200);
+    g.fillText(dateText, 300, 200);
     g.font = '700 168px Inter, Helvetica, Arial';
-    g.fillText('9:41', 300, 365);
+    g.fillText(timeText, 300, 365);
     // battery widget
     g.fillStyle = 'rgba(255,255,255,0.13)';
     g.beginPath();
@@ -212,7 +213,7 @@ export const Phone3D: React.FC<SceneProps<P>> = ({props, beats, durationInFrames
   const pct = props.pctTo !== undefined ? interpolate(frame, [sAt, sAt + 36], [props.pct ?? 0.4, props.pctTo], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : props.pct ?? 0.82;
   const pctKey = Math.round(pct * 100);
   const onKey = Math.round(screenOn * 10);
-  const screenTex = useMemo(() => screenTexture(pctKey / 100, onKey / 10), [pctKey, onKey]);
+  const screenTex = useMemo(() => screenTexture(pctKey / 100, onKey / 10, props.dateText, props.timeText), [pctKey, onKey, props.dateText, props.timeText]);
   const foil = useMemo(() => foilTexture(), []);
   const pcb = useMemo(() => pcbTexture(), []);
   const cable = p('cable', 22, Easing.out(Easing.cubic));

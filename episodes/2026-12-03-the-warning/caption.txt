@@ -1,0 +1,16 @@
+Bitcoin fell up to 11% today after the NSA said AI companies found something that weakens some of the internet's codes.
+Eight tech companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backed the call to switch to quantum-safe codes as soon as possible. Bitcoin wallets use elliptic-curve math, and Cloudflare's CEO said to assume anything using it is affected. But nobody has said what was found, no attack has been shown, and the US government says it is not an immediate and widespread threat. It never named bitcoin. Over $1 billion of leveraged bets were forced shut within four hours.
+Before you act on scary news, ask one thing: has anyone shown the attack working?
+The character is a cartoon stand-in. Not a price prediction.
+Follow for crypto, explained simply.
+Not financial advice.
+#Bitcoin #Crypto #Cybersecurity #Encryption #CryptoNews
+
+Sources:
+CoinDesk, "U.S. government urges faster move to quantum-resistant encryption; bitcoin crashes to $52,000" (3 Dec 2026): https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000
+Euronews, "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography" (3 Dec 2026): https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography
+Euronews, "Big Tech backs US call for post-quantum cryptography 'as soon as possible'" (3 Dec 2026): https://www.euronews.com/2026/12/03/big-tech-backs-us-call-for-post-quantum-cryptography-as-soon-as-possible-amid-ai-driven-cy
+CSO Online, "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs" (3 Dec 2026): https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html
+Reuters via KFGO, "Crypto prices sink as US tech companies sound quantum security alarm" (3 Dec 2026): https://kfgo.com/2026/12/03/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm/
+NIST, "NIST Releases First 3 Finalized Post-Quantum Encryption Standards" (13 Aug 2024): https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
+CoinDesk, "How a quantum computer can be used to actually steal your bitcoin" (Apr 2026): https://www.coindesk.com/tech/2026/04/18/how-a-quantum-computer-can-be-used-to-actually-steal-your-bitcoin-in-9-minutes

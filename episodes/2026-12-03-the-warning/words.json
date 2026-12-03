@@ -1,0 +1,1269 @@
+[
+ {
+  "text": "Bitcoin",
+  "startMs": 80,
+  "endMs": 598,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fell",
+  "startMs": 600,
+  "endMs": 850,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 850,
+  "endMs": 970,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " much",
+  "startMs": 970,
+  "endMs": 1310,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 1310,
+  "endMs": 1440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eleven",
+  "startMs": 1440,
+  "endMs": 1860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " percent",
+  "startMs": 1860,
+  "endMs": 2300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " today,",
+  "startMs": 2300,
+  "endMs": 2735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " after",
+  "startMs": 2950,
+  "endMs": 3318,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " America's",
+  "startMs": 3320,
+  "endMs": 3900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " spy",
+  "startMs": 3900,
+  "endMs": 4190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " agency,",
+  "startMs": 4190,
+  "endMs": 4807,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 5060,
+  "endMs": 5196,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " N.",
+  "startMs": 5230,
+  "endMs": 5390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " S.",
+  "startMs": 5570,
+  "endMs": 6050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A.",
+  "startMs": 6230,
+  "endMs": 6670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ,",
+  "startMs": 6850,
+  "endMs": 6920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " said",
+  "startMs": 7110,
+  "endMs": 7345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A.",
+  "startMs": 7350,
+  "endMs": 7510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " I.",
+  "startMs": 7690,
+  "endMs": 8140,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " companies",
+  "startMs": 8320,
+  "endMs": 8820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 8820,
+  "endMs": 9020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " found",
+  "startMs": 9020,
+  "endMs": 9380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " something",
+  "startMs": 9380,
+  "endMs": 9784,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 9790,
+  "endMs": 10009,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " weakens",
+  "startMs": 10010,
+  "endMs": 10459,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " some",
+  "startMs": 10460,
+  "endMs": 10685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 10720,
+  "endMs": 10797,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 10800,
+  "endMs": 10860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " codes",
+  "startMs": 10860,
+  "endMs": 11248,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " protecting",
+  "startMs": 11250,
+  "endMs": 11770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 11770,
+  "endMs": 11920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " internet.",
+  "startMs": 11920,
+  "endMs": 12430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Eight",
+  "startMs": 12610,
+  "endMs": 12840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tech",
+  "startMs": 12840,
+  "endMs": 13088,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " giants,",
+  "startMs": 13090,
+  "endMs": 13627,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " including",
+  "startMs": 13840,
+  "endMs": 14460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Apple",
+  "startMs": 14460,
+  "endMs": 14720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 14720,
+  "endMs": 14910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Google,",
+  "startMs": 14910,
+  "endMs": 15361,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " backed",
+  "startMs": 15600,
+  "endMs": 15820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 15820,
+  "endMs": 16019,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " warning:",
+  "startMs": 16090,
+  "endMs": 16497,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " switch",
+  "startMs": 16740,
+  "endMs": 17095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 17110,
+  "endMs": 17270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " newer",
+  "startMs": 17270,
+  "endMs": 17570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " codes,",
+  "startMs": 17570,
+  "endMs": 17932,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " built",
+  "startMs": 18170,
+  "endMs": 18410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 18410,
+  "endMs": 18620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " survive",
+  "startMs": 18620,
+  "endMs": 19060,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " quantum",
+  "startMs": 19060,
+  "endMs": 19540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " computers,",
+  "startMs": 19540,
+  "endMs": 20204,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 20440,
+  "endMs": 20560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " soon",
+  "startMs": 20560,
+  "endMs": 20862,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 20880,
+  "endMs": 20980,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " possible.",
+  "startMs": 20980,
+  "endMs": 21520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 21700,
+  "endMs": 21920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " why",
+  "startMs": 21920,
+  "endMs": 22230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin?",
+  "startMs": 22270,
+  "endMs": 22760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 22964,
+  "endMs": 23164,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wallet",
+  "startMs": 23164,
+  "endMs": 23576,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 23624,
+  "endMs": 23711,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " locked",
+  "startMs": 23714,
+  "endMs": 24119,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 24124,
+  "endMs": 24323,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " math",
+  "startMs": 24324,
+  "endMs": 24594,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " called",
+  "startMs": 24594,
+  "endMs": 24944,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " elliptic",
+  "startMs": 24944,
+  "endMs": 25484,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " curves.",
+  "startMs": 25484,
+  "endMs": 25954,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 26134,
+  "endMs": 26312,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " secret",
+  "startMs": 26344,
+  "endMs": 26784,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " key,",
+  "startMs": 26784,
+  "endMs": 27024,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 27264,
+  "endMs": 27380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " password",
+  "startMs": 27384,
+  "endMs": 27854,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 27874,
+  "endMs": 28092,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " moves",
+  "startMs": 28094,
+  "endMs": 28448,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 28484,
+  "endMs": 28626,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins,",
+  "startMs": 28674,
+  "endMs": 28982,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " makes",
+  "startMs": 29224,
+  "endMs": 29575,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 29634,
+  "endMs": 29753,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " public",
+  "startMs": 29804,
+  "endMs": 30134,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " key",
+  "startMs": 30134,
+  "endMs": 30364,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " everyone",
+  "startMs": 30364,
+  "endMs": 30874,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 30874,
+  "endMs": 31144,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " see.",
+  "startMs": 31144,
+  "endMs": 31414,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Going",
+  "startMs": 31594,
+  "endMs": 31914,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " backwards",
+  "startMs": 31914,
+  "endMs": 32477,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 32484,
+  "endMs": 32603,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " meant",
+  "startMs": 32604,
+  "endMs": 32919,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 32994,
+  "endMs": 33108,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 33124,
+  "endMs": 33360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " impossible.",
+  "startMs": 33434,
+  "endMs": 34054,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Matthew",
+  "startMs": 34234,
+  "endMs": 34674,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Prince,",
+  "startMs": 34674,
+  "endMs": 35051,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 35304,
+  "endMs": 35554,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " runs",
+  "startMs": 35564,
+  "endMs": 35868,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Cloudflare,",
+  "startMs": 35914,
+  "endMs": 36496,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 36734,
+  "endMs": 36999,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 37014,
+  "endMs": 37104,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 37104,
+  "endMs": 37250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eight,",
+  "startMs": 37274,
+  "endMs": 37502,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " said",
+  "startMs": 37674,
+  "endMs": 37994,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 37994,
+  "endMs": 38193,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " assume",
+  "startMs": 38194,
+  "endMs": 38514,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " anything",
+  "startMs": 38514,
+  "endMs": 39073,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " using",
+  "startMs": 39074,
+  "endMs": 39513,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 39514,
+  "endMs": 39764,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " math",
+  "startMs": 39864,
+  "endMs": 40014,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 40014,
+  "endMs": 40141,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " affected.",
+  "startMs": 40144,
+  "endMs": 40644,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " But",
+  "startMs": 40824,
+  "endMs": 41061,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nobody",
+  "startMs": 41134,
+  "endMs": 41594,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 41624,
+  "endMs": 41831,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " said",
+  "startMs": 41834,
+  "endMs": 42068,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " what",
+  "startMs": 42114,
+  "endMs": 42294,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 42294,
+  "endMs": 42483,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " found",
+  "startMs": 42484,
+  "endMs": 42804,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " or",
+  "startMs": 42804,
+  "endMs": 43017,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shown",
+  "startMs": 43024,
+  "endMs": 43244,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 43244,
+  "endMs": 43431,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " attack,",
+  "startMs": 43434,
+  "endMs": 43728,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 43964,
+  "endMs": 44143,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 44144,
+  "endMs": 44261,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " government",
+  "startMs": 44314,
+  "endMs": 44854,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " calls",
+  "startMs": 44854,
+  "endMs": 45194,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 45194,
+  "endMs": 45328,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 45334,
+  "endMs": 45564,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " immediate,",
+  "startMs": 45564,
+  "endMs": 46098,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " widespread",
+  "startMs": 46254,
+  "endMs": 46924,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " threat.",
+  "startMs": 46924,
+  "endMs": 47224,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Traders",
+  "startMs": 47404,
+  "endMs": 47895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sold",
+  "startMs": 47904,
+  "endMs": 48254,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " anyway.",
+  "startMs": 48254,
+  "endMs": 48754,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Over",
+  "startMs": 48934,
+  "endMs": 49282,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 49284,
+  "endMs": 49490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " billion",
+  "startMs": 49494,
+  "endMs": 49974,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 49974,
+  "endMs": 50463,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 50464,
+  "endMs": 50602,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " borrowed",
+  "startMs": 50604,
+  "endMs": 51154,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bets",
+  "startMs": 51154,
+  "endMs": 51504,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 51504,
+  "endMs": 51714,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rising",
+  "startMs": 51734,
+  "endMs": 52201,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " prices",
+  "startMs": 52204,
+  "endMs": 52754,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 52754,
+  "endMs": 52884,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forced",
+  "startMs": 52884,
+  "endMs": 53452,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shut",
+  "startMs": 53514,
+  "endMs": 53730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 53734,
+  "endMs": 53934,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " four",
+  "startMs": 53934,
+  "endMs": 54286,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hours.",
+  "startMs": 54304,
+  "endMs": 54634,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 54814,
+  "endMs": 54914,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trap",
+  "startMs": 54914,
+  "endMs": 55204,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 55204,
+  "endMs": 55284,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " selling",
+  "startMs": 55284,
+  "endMs": 55654,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 55654,
+  "endMs": 55824,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 55824,
+  "endMs": 55994,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " headline.",
+  "startMs": 56044,
+  "endMs": 56444,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 56624,
+  "endMs": 56744,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " warning",
+  "startMs": 56744,
+  "endMs": 57164,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " asked",
+  "startMs": 57164,
+  "endMs": 57504,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " companies",
+  "startMs": 57504,
+  "endMs": 58067,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 58084,
+  "endMs": 58244,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " upgrade",
+  "startMs": 58244,
+  "endMs": 58724,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " their",
+  "startMs": 58724,
+  "endMs": 58909,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " codes,",
+  "startMs": 59004,
+  "endMs": 59270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 59514,
+  "endMs": 59691,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 59724,
+  "endMs": 59794,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 59794,
+  "endMs": 60112,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " named",
+  "startMs": 60114,
+  "endMs": 60473,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin.",
+  "startMs": 60524,
+  "endMs": 60954,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Before",
+  "startMs": 61134,
+  "endMs": 61551,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 61554,
+  "endMs": 61730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " act",
+  "startMs": 61734,
+  "endMs": 61954,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 61954,
+  "endMs": 62084,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " scary",
+  "startMs": 62084,
+  "endMs": 62504,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " news,",
+  "startMs": 62504,
+  "endMs": 62802,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ask:",
+  "startMs": 63034,
+  "endMs": 63279,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 63514,
+  "endMs": 63754,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " anyone",
+  "startMs": 63754,
+  "endMs": 64224,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shown",
+  "startMs": 64224,
+  "endMs": 64524,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 64524,
+  "endMs": 64644,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " attack",
+  "startMs": 64644,
+  "endMs": 64914,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " working?",
+  "startMs": 64914,
+  "endMs": 65364,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
