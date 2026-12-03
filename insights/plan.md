@@ -126,3 +126,5 @@ Held back for now: the 2020 Twitter scam (politicians' accounts, a teenager's ca
 **Wed 2 Dec · evening** (no plan row): backlog/markets.md "Beanie Babies", told as a tearjerker custody drama (episodes/2026-12-02-the-custody-battle; bit: mock-tragedy). Next markets evening: "The salad oil" (con) is the next unchecked line.
 
 **Thu 3 Dec · morning** (no plan row; rota: sonar): trend scout's best was the ~$10M ApeChain exploit (crypto press only: fails the §0b bar); no fresh verified on-chain event. Made backlog/sonar.md "How trackers label wallets" as a skit through the Bitfinex coins (episodes/2026-12-03-the-stakeout; genre stakeout, bit fast-forward).
+
+**Thu 3 Dec · evening** (no plan row): backlog/markets.md "The salad oil", told as a con with Stonks as the inspector who never climbs the tank (episodes/2026-12-03-the-salad-oil; bit: bad-expert). Next markets evening: "Forty-five minutes" (horror) is the next unchecked line. Five new leads added to the backlog.

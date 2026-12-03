@@ -1,0 +1,1008 @@
+[
+ {
+  "text": "You've",
+  "startMs": 80,
+  "endMs": 280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " borrowed",
+  "startMs": 280,
+  "endMs": 800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 800,
+  "endMs": 1160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 1230,
+  "endMs": 1351,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 1400,
+  "endMs": 1830,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 1830,
+  "endMs": 2050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fifty",
+  "startMs": 2050,
+  "endMs": 2430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 2430,
+  "endMs": 2876,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 2880,
+  "endMs": 3280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " against",
+  "startMs": 3280,
+  "endMs": 3766,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tanks",
+  "startMs": 3850,
+  "endMs": 4147,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 4180,
+  "endMs": 4274,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " salad",
+  "startMs": 4280,
+  "endMs": 4550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oil.",
+  "startMs": 4550,
+  "endMs": 4910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " They're",
+  "startMs": 5135,
+  "endMs": 5405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " full",
+  "startMs": 5405,
+  "endMs": 5675,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 5675,
+  "endMs": 5805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sea",
+  "startMs": 5805,
+  "endMs": 6035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " water.",
+  "startMs": 6035,
+  "endMs": 6485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " New",
+  "startMs": 6710,
+  "endMs": 6930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Jersey,",
+  "startMs": 6930,
+  "endMs": 7359,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 7590,
+  "endMs": 7713,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " early",
+  "startMs": 7720,
+  "endMs": 8008,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixties.",
+  "startMs": 8020,
+  "endMs": 8480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Banks",
+  "startMs": 8705,
+  "endMs": 9075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lend",
+  "startMs": 9075,
+  "endMs": 9418,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " because",
+  "startMs": 9435,
+  "endMs": 9805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " American",
+  "startMs": 9805,
+  "endMs": 10389,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Express",
+  "startMs": 10425,
+  "endMs": 10908,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " inspects",
+  "startMs": 10925,
+  "endMs": 11475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 11475,
+  "endMs": 11685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oil",
+  "startMs": 11705,
+  "endMs": 11944,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 11945,
+  "endMs": 12135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " signs",
+  "startMs": 12135,
+  "endMs": 12527,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 12585,
+  "endMs": 12715,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " receipt.",
+  "startMs": 12715,
+  "endMs": 13175,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Every",
+  "startMs": 13400,
+  "endMs": 13690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tank",
+  "startMs": 13690,
+  "endMs": 14000,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lid",
+  "startMs": 14000,
+  "endMs": 14290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 14290,
+  "endMs": 14470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " welded",
+  "startMs": 14470,
+  "endMs": 14944,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shut",
+  "startMs": 14950,
+  "endMs": 15210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " but",
+  "startMs": 15210,
+  "endMs": 15410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 15410,
+  "endMs": 15750,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Under",
+  "startMs": 15975,
+  "endMs": 16270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it:",
+  "startMs": 16375,
+  "endMs": 16445,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 16625,
+  "endMs": 16801,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pipe",
+  "startMs": 16805,
+  "endMs": 17095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 17095,
+  "endMs": 17215,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 17215,
+  "endMs": 17569,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oil.",
+  "startMs": 17605,
+  "endMs": 17805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 18030,
+  "endMs": 18110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " inspector",
+  "startMs": 18110,
+  "endMs": 18730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " waits",
+  "startMs": 18730,
+  "endMs": 19146,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " below.",
+  "startMs": 19150,
+  "endMs": 19540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Bad",
+  "startMs": 19765,
+  "endMs": 20085,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " knees.",
+  "startMs": 20085,
+  "endMs": 20485,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Your",
+  "startMs": 20710,
+  "endMs": 20888,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " man",
+  "startMs": 20890,
+  "endMs": 21126,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " climbs",
+  "startMs": 21200,
+  "endMs": 21543,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " up",
+  "startMs": 21550,
+  "endMs": 21722,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 21740,
+  "endMs": 21900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shouts",
+  "startMs": 21900,
+  "endMs": 22257,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " down",
+  "startMs": 22280,
+  "endMs": 22554,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 22560,
+  "endMs": 22730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " number.",
+  "startMs": 22730,
+  "endMs": 23090,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ninety",
+  "startMs": 23315,
+  "endMs": 23905,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " percent!",
+  "startMs": 23905,
+  "endMs": 24665,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Sounds",
+  "startMs": 24890,
+  "endMs": 25342,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " full.",
+  "startMs": 25360,
+  "endMs": 25600,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Then",
+  "startMs": 26525,
+  "endMs": 26758,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 26775,
+  "endMs": 26932,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pump",
+  "startMs": 27015,
+  "endMs": 27223,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 27225,
+  "endMs": 27340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " same",
+  "startMs": 27345,
+  "endMs": 27565,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oil",
+  "startMs": 27565,
+  "endMs": 27864,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 27895,
+  "endMs": 28025,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 28025,
+  "endMs": 28155,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " next",
+  "startMs": 28155,
+  "endMs": 28504,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tank.",
+  "startMs": 28565,
+  "endMs": 28795,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 29020,
+  "endMs": 29210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " caller",
+  "startMs": 29210,
+  "endMs": 29605,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tells",
+  "startMs": 29610,
+  "endMs": 29930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " American",
+  "startMs": 29930,
+  "endMs": 30515,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Express:",
+  "startMs": 30520,
+  "endMs": 31035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 31290,
+  "endMs": 31450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " water.",
+  "startMs": 31450,
+  "endMs": 31880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Their",
+  "startMs": 32105,
+  "endMs": 32275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " report",
+  "startMs": 32275,
+  "endMs": 32745,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " blames",
+  "startMs": 32745,
+  "endMs": 33165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " broken",
+  "startMs": 33165,
+  "endMs": 33685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " steam",
+  "startMs": 33685,
+  "endMs": 34050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pipes.",
+  "startMs": 34105,
+  "endMs": 34415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Pipes",
+  "startMs": 34640,
+  "endMs": 34960,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " do",
+  "startMs": 34960,
+  "endMs": 35247,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " that.",
+  "startMs": 35250,
+  "endMs": 35490,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Your",
+  "startMs": 35715,
+  "endMs": 35885,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " receipts",
+  "startMs": 35885,
+  "endMs": 36485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cover",
+  "startMs": 36525,
+  "endMs": 36805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twice",
+  "startMs": 36805,
+  "endMs": 37255,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 37255,
+  "endMs": 37395,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " vegetable",
+  "startMs": 37395,
+  "endMs": 38165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oil",
+  "startMs": 38165,
+  "endMs": 38445,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 38445,
+  "endMs": 38655,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " America.",
+  "startMs": 38655,
+  "endMs": 39215,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " November,",
+  "startMs": 39440,
+  "endMs": 39932,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 40130,
+  "endMs": 40644,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty-three.",
+  "startMs": 40680,
+  "endMs": 41300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Prices",
+  "startMs": 41525,
+  "endMs": 41956,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " drop,",
+  "startMs": 41965,
+  "endMs": 42280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 42495,
+  "endMs": 42658,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " go",
+  "startMs": 42705,
+  "endMs": 42873,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bust,",
+  "startMs": 42915,
+  "endMs": 43143,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 43335,
+  "endMs": 43521,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " somebody",
+  "startMs": 43535,
+  "endMs": 44006,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " opens",
+  "startMs": 44085,
+  "endMs": 44384,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 44385,
+  "endMs": 44545,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tank.",
+  "startMs": 44615,
+  "endMs": 44815,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Sea",
+  "startMs": 46040,
+  "endMs": 46360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " water.",
+  "startMs": 46360,
+  "endMs": 46850,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " For",
+  "startMs": 47075,
+  "endMs": 47325,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twelve",
+  "startMs": 47325,
+  "endMs": 47768,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " days.",
+  "startMs": 47775,
+  "endMs": 48115,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " True",
+  "startMs": 48340,
+  "endMs": 48690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " story.",
+  "startMs": 48690,
+  "endMs": 49180,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Tino",
+  "startMs": 49405,
+  "endMs": 49835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " De",
+  "startMs": 49845,
+  "endMs": 49925,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Angelis",
+  "startMs": 49925,
+  "endMs": 50511,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pleaded",
+  "startMs": 50515,
+  "endMs": 51003,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guilty",
+  "startMs": 51075,
+  "endMs": 51372,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 51375,
+  "endMs": 51495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fraud.",
+  "startMs": 51495,
+  "endMs": 51925,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Says",
+  "startMs": 52150,
+  "endMs": 52300,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " ninety",
+  "startMs": 52300,
+  "endMs": 52779,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " percent.",
+  "startMs": 52780,
+  "endMs": 53180,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Never",
+  "startMs": 53405,
+  "endMs": 53735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trust",
+  "startMs": 53735,
+  "endMs": 54085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 54085,
+  "endMs": 54263,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " receipt.",
+  "startMs": 54275,
+  "endMs": 54725,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Open",
+  "startMs": 54950,
+  "endMs": 55416,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 55420,
+  "endMs": 55520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tank.",
+  "startMs": 55520,
+  "endMs": 55960,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
