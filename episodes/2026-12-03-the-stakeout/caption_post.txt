@@ -1,0 +1,7 @@
+A hacker parked about 120,000 stolen bitcoin in one wallet anyone could watch. The keys were in his cloud.
+Keep your recovery words on paper, never in the cloud.
+Bitcoin's ledger is public: every wallet's balance and history can be looked up by anyone. About a fifth of the coins was laundered out through fake accounts; the other 94,000+ sat still until February 2022, when agents decrypted a file in the hacker's cloud account that held the private keys. The Justice Department seized them, worth over $3.6 billion then: its largest financial seizure ever. Ilya Lichtenstein pleaded guilty and was sentenced to five years in November 2024. As of 3 Dec 2026, the 94,643 BTC in that seizure address still haven't moved.
+The suit guy and his friend are made up, and so is the wallet's name. The numbers are real.
+Comment "WHALE" and Orca will DM you the breakdown.
+Not financial advice.
+#Bitcoin #CryptoNews #WhaleAlert #OnChain #Sonar

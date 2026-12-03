@@ -1,0 +1,7 @@
+Sources:
+US Department of Justice, "Two Arrested for Alleged Conspiracy to Launder $4.5 Billion in Stolen Cryptocurrency" (8 Feb 2022): https://www.justice.gov/opa/pr/two-arrested-alleged-conspiracy-launder-45-billion-stolen-cryptocurrency
+US Department of Justice, "Bitfinex Hacker Sentenced in Money Laundering Conspiracy Involving Billions in Stolen Cryptocurrency" (14 Nov 2024): https://www.justice.gov/archives/opa/pr/bitfinex-hacker-sentenced-money-laundering-conspiracy-involving-billions-stolen
+The Block, "US government seizes $3.6 billion in bitcoin tied to 2016 hack of crypto exchange Bitfinex" (8 Feb 2022): https://www.theblock.co/linked/133499/us-government-seizes-3-6-billion-in-bitcoin-tied-to-2016-hack-of-crypto-exchange-bitfinex
+CoinDesk, "US Officials Seize $3.6B in Bitcoin From 2016 Bitfinex Hack" (8 Feb 2022): https://coindesk.com/policy/2022/02/08/us-officials-seize-bitcoin-from-2016-bitfinex-hack
+SlowMist, analysis of the recovered funds and the seizure address (9 Feb 2022): https://slowmist.medium.com/analysis-of-the-3-6-billion-recovered-by-the-u-s-government-from-the-2016-bitifnex-hack-46abc296342d
+mempool.space, the seizure address (checked 3 Dec 2026): https://mempool.space/address/bc1qazcm763858nkj2dj986etajv6wquslv8uxwczt
