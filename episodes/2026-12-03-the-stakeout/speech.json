@@ -1,0 +1,164 @@
+[
+ {
+  "speaker": "narrator",
+  "text": "You're a federal agent, watching a wallet that holds a hundred and twenty thousand stolen bitcoin.",
+  "startMs": 80,
+  "endMs": 5830
+ },
+ {
+  "speaker": "stonks",
+  "text": "Anything?",
+  "startMs": 6055,
+  "endMs": 6605
+ },
+ {
+  "speaker": "suit",
+  "text": "Nothing.",
+  "startMs": 6860,
+  "endMs": 7650
+ },
+ {
+  "speaker": "narrator",
+  "text": "Twenty sixteen.",
+  "startMs": 7875,
+  "endMs": 8895
+ },
+ {
+  "speaker": "narrator",
+  "text": "A hacker breaks into Bitfinex, a crypto exchange, and moves the coins into this one wallet.",
+  "startMs": 9120,
+  "endMs": 15150
+ },
+ {
+  "speaker": "narrator",
+  "text": "Bitcoin's record book is public.",
+  "startMs": 15375,
+  "endMs": 17195
+ },
+ {
+  "speaker": "narrator",
+  "text": "Anyone can watch any wallet.",
+  "startMs": 17420,
+  "endMs": 19060
+ },
+ {
+  "speaker": "narrator",
+  "text": "Year two.",
+  "startMs": 20285,
+  "endMs": 21085
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your partner names the wallet.",
+  "startMs": 21310,
+  "endMs": 22990
+ },
+ {
+  "speaker": "stonks",
+  "text": "Morning, Gary.",
+  "startMs": 23215,
+  "endMs": 23995
+ },
+ {
+  "speaker": "narrator",
+  "text": "About a fifth sneaks out, laundered through fake accounts.",
+  "startMs": 24220,
+  "endMs": 27510
+ },
+ {
+  "speaker": "narrator",
+  "text": "Year six.",
+  "startMs": 27735,
+  "endMs": 28545
+ },
+ {
+  "speaker": "narrator",
+  "text": "Most of it still hasn't moved.",
+  "startMs": 28770,
+  "endMs": 30500
+ },
+ {
+  "speaker": "narrator",
+  "text": "Neither have you.",
+  "startMs": 30725,
+  "endMs": 31705
+ },
+ {
+  "speaker": "narrator",
+  "text": "A warrant opens the hacker's cloud storage.",
+  "startMs": 31930,
+  "endMs": 34520
+ },
+ {
+  "speaker": "narrator",
+  "text": "Inside: the private keys.",
+  "startMs": 34745,
+  "endMs": 36435
+ },
+ {
+  "speaker": "narrator",
+  "text": "The passwords to Gary.",
+  "startMs": 36660,
+  "endMs": 38040
+ },
+ {
+  "speaker": "suit",
+  "text": "Six years.",
+  "startMs": 38265,
+  "endMs": 39295
+ },
+ {
+  "speaker": "narrator",
+  "text": "February twenty twenty-two.",
+  "startMs": 39520,
+  "endMs": 41090
+ },
+ {
+  "speaker": "narrator",
+  "text": "Three point six billion dollars.",
+  "startMs": 41315,
+  "endMs": 43215
+ },
+ {
+  "speaker": "narrator",
+  "text": "The Justice Department's biggest financial seizure ever.",
+  "startMs": 43440,
+  "endMs": 46630
+ },
+ {
+  "speaker": "narrator",
+  "text": "The real hacker, Ilya Lichtenstein, got five years.",
+  "startMs": 46855,
+  "endMs": 50205
+ },
+ {
+  "speaker": "narrator",
+  "text": "Year ten.",
+  "startMs": 50430,
+  "endMs": 51170
+ },
+ {
+  "speaker": "narrator",
+  "text": "Gary sits in a government wallet, untouched.",
+  "startMs": 51395,
+  "endMs": 53945
+ },
+ {
+  "speaker": "stonks",
+  "text": "Morning, Gary.",
+  "startMs": 54170,
+  "endMs": 54950
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your recovery words are your keys.",
+  "startMs": 56175,
+  "endMs": 58065
+ },
+ {
+  "speaker": "narrator",
+  "text": "Write them on paper, never in the cloud.",
+  "startMs": 58290,
+  "endMs": 60730
+ }
+]

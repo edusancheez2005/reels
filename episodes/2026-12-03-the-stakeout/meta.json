@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-03-the-stakeout",
+  "channel": "sonar",
+  "topic": "Skit: the stakeout \u2014 the 2016 Bitfinex hack: ~120,000 BTC (119,754) sent to one public wallet; about 25,000 laundered out through fake accounts, the other 94,000+ sat still until Feb 2022, when agents decrypted a file in the hacker's cloud storage holding the private keys; DOJ seized them (over $3.6B, its largest financial seizure ever); Ilya Lichtenstein sentenced to five years (Nov 2024); on 3 Dec 2026 the 94,643 BTC seizure address (bc1qazcm\u2026) is still untouched; step: recovery words on paper, never in the cloud (stakeout, fast-forward)",
+  "produced_at": "2026-12-03T04:46:34+00:00",
+  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-stakeout.mp4",
+  "posted": false,
+  "story_urls": [
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-stakeout-story_1.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-stakeout-story_2.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-03-the-stakeout-story_3.jpg"
+  ],
+  "format": "skit",
+  "topic_source": "plan",
+  "genre": "stakeout",
+  "bit": "fast-forward",
+  "topic_origin": "backlog/sonar.md \"How trackers label wallets\" told through a real traced case (no plan row for Thu 3 Dec; rota Thursday = sonar; no fresh verified on-chain event; trend scout's ApeChain exploit failed the breaking bar)",
+  "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no Bitfinex reel ever"
+}

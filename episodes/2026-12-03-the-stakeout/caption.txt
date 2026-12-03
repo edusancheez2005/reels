@@ -1,0 +1,15 @@
+A hacker parked about 120,000 stolen bitcoin in one wallet anyone could watch. The keys were in his cloud.
+Keep your recovery words on paper, never in the cloud.
+Bitcoin's ledger is public: every wallet's balance and history can be looked up by anyone. About a fifth of the coins was laundered out through fake accounts; the other 94,000+ sat still until February 2022, when agents decrypted a file in the hacker's cloud account that held the private keys. The Justice Department seized them, worth over $3.6 billion then: its largest financial seizure ever. Ilya Lichtenstein pleaded guilty and was sentenced to five years in November 2024. As of 3 Dec 2026, the 94,643 BTC in that seizure address still haven't moved.
+The suit guy and his friend are made up, and so is the wallet's name. The numbers are real.
+Comment "WHALE" and Orca will DM you the breakdown.
+Not financial advice.
+#Bitcoin #CryptoNews #WhaleAlert #OnChain #Sonar
+
+Sources:
+US Department of Justice, "Two Arrested for Alleged Conspiracy to Launder $4.5 Billion in Stolen Cryptocurrency" (8 Feb 2022): https://www.justice.gov/opa/pr/two-arrested-alleged-conspiracy-launder-45-billion-stolen-cryptocurrency
+US Department of Justice, "Bitfinex Hacker Sentenced in Money Laundering Conspiracy Involving Billions in Stolen Cryptocurrency" (14 Nov 2024): https://www.justice.gov/archives/opa/pr/bitfinex-hacker-sentenced-money-laundering-conspiracy-involving-billions-stolen
+The Block, "US government seizes $3.6 billion in bitcoin tied to 2016 hack of crypto exchange Bitfinex" (8 Feb 2022): https://www.theblock.co/linked/133499/us-government-seizes-3-6-billion-in-bitcoin-tied-to-2016-hack-of-crypto-exchange-bitfinex
+CoinDesk, "US Officials Seize $3.6B in Bitcoin From 2016 Bitfinex Hack" (8 Feb 2022): https://coindesk.com/policy/2022/02/08/us-officials-seize-bitcoin-from-2016-bitfinex-hack
+SlowMist, analysis of the recovered funds and the seizure address (9 Feb 2022): https://slowmist.medium.com/analysis-of-the-3-6-billion-recovered-by-the-u-s-government-from-the-2016-bitifnex-hack-46abc296342d
+mempool.space, the seizure address (checked 3 Dec 2026): https://mempool.space/address/bc1qazcm763858nkj2dj986etajv6wquslv8uxwczt

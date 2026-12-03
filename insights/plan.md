@@ -124,3 +124,5 @@ Held back for now: the 2020 Twitter scam (politicians' accounts, a teenager's ca
 **Wed 2 Dec · morning** (no plan row; the rota said crypto): displaced by breaking news: Warren Buffett died on 1 Dec at 96 (episodes/2026-12-02-buffett, told straight). Next crypto morning goes back to backlog/skits.md ("Ten guesses" is next unmade).
 
 **Wed 2 Dec · evening** (no plan row): backlog/markets.md "Beanie Babies", told as a tearjerker custody drama (episodes/2026-12-02-the-custody-battle; bit: mock-tragedy). Next markets evening: "The salad oil" (con) is the next unchecked line.
+
+**Thu 3 Dec · morning** (no plan row; rota: sonar): trend scout's best was the ~$10M ApeChain exploit (crypto press only: fails the §0b bar); no fresh verified on-chain event. Made backlog/sonar.md "How trackers label wallets" as a skit through the Bitfinex coins (episodes/2026-12-03-the-stakeout; genre stakeout, bit fast-forward).
