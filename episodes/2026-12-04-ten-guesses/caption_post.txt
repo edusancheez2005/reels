@@ -1,0 +1,7 @@
+Two wrong passwords from losing 7,002 bitcoin forever: the IronKey with eight of its ten guesses used.
+Write your password down twice and keep the copies in two places.
+In 2011 programmer Stefan Thomas was given 7,002 BTC for making an animated video. The keys sit on an IronKey, an encrypted USB drive that erases its encryption key after ten wrong passwords; even its maker, Kingston, says it can't recover the data. He wrote the password on a piece of paper and lost it. By January 2021 he had used eight guesses. In 2023 a recovery firm, Unciphered, offered to crack it; he declined, saying he was already working with other experts. No recovery has been reported since.
+The suit guy and his friend are made up, and so are their password ideas. The numbers are real.
+Follow for crypto, explained simply.
+Not financial advice.
+#Bitcoin #Crypto #CryptoExplained #CryptoForBeginners #CryptoSecurity

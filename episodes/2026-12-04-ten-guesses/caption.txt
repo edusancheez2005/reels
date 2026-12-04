@@ -10,7 +10,7 @@ Sources:
 The New York Times via Deccan Herald, "Lost passwords lock millionaires out of their Bitcoin fortunes" (12 Jan 2021): https://www.deccanherald.com/world/lost-passwords-lock-millionaires-out-of-their-bitcoin-fortunes-938437.html
 Cointelegraph, "Programmer has two password guesses left before losing $266M in Bitcoin" (14 Jan 2021): https://cointelegraph.com/news/programmer-has-2-password-guesses-left-to-avoid-losing-266m-in-bitcoin
 TechRadar, Kingston on the IronKey (19 Jan 2021): https://www.techradar.com/news/ironkey-maker-couldnt-unlock-this-locked-dollar260m-bitcoin-wallet-even-if-it-wanted-to
-Cointelegraph, "Recovery firm offers to crack Ripple ex-CTO's bitcoin hard drive" (25 Oct 2023): https://cointelegraph.com/news/recovery-firm-cracking-ripple-cto-bitcoin-hard-drive
+Cointelegraph, on Unciphered's open letter to Stefan Thomas (25 Oct 2023): https://cointelegraph.com/news/recovery-firm-cracking-ripple-cto-bitcoin-hard-drive
 Unciphered, "An Open Letter To Stefan Thomas": https://unciphered.com/blog/openlettertostefanthomas
 TechSpot, Thomas declines the offer (Oct 2023): https://www.techspot.com/news/100605-security-firm-claims-can-unlock-ironkey-usb-drive.html
 Bitcoin.com News, no confirmed recovery by mid-2026 (17 Jul 2026): https://news.bitcoin.com/he-still-has-two-password-guesses-left-before-840-million-deletes-itself-forever-49201/

@@ -4,12 +4,25 @@
   "topic": "Skit: ten guesses \u2014 Stefan Thomas's IronKey: 7,002 BTC given in 2011 for an animated video; password on a lost piece of paper; 10 wrong guesses erase the key, 8 used by Jan 2021; Unciphered's 2023 offer declined; no recovery reported; step: write your password down twice, keep the copies in two places (bomb-disposal, narrator-loses-it)",
   "produced_at": "2026-12-04T04:29:43+00:00",
   "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-04-ten-guesses.mp4",
-  "posted": false,
+  "posted": true,
   "story_urls": [
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-04-ten-guesses-story_1.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-04-ten-guesses-story_2.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-04-ten-guesses-story_3.jpg"
   ],
   "format": "skit",
-  "topic_source": "plan"
+  "topic_source": "plan",
+  "auto_posted": true,
+  "posted_at": "2026-12-04T04:34:20+00:00",
+  "instagram_media_id": "17855343621697245",
+  "sources_comment_id": "17911729041599604",
+  "story_media_ids": [
+    "17975719257184994",
+    "18081947804743514",
+    "18031874894925940"
+  ],
+  "genre": "bomb-disposal",
+  "bit": "narrator-loses-it",
+  "topic_origin": "backlog/skits.md \"Ten guesses\" (no plan row for Fri 4 Dec; rota Friday = crypto; trend scout's DoorDash breach failed the breaking bar)",
+  "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no IronKey reel since 9 Nov"
 }
