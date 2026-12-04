@@ -128,3 +128,5 @@ Held back for now: the 2020 Twitter scam (politicians' accounts, a teenager's ca
 **Thu 3 Dec · morning** (no plan row; rota: sonar): trend scout's best was the ~$10M ApeChain exploit (crypto press only: fails the §0b bar); no fresh verified on-chain event. Made backlog/sonar.md "How trackers label wallets" as a skit through the Bitfinex coins (episodes/2026-12-03-the-stakeout; genre stakeout, bit fast-forward).
 
 **Thu 3 Dec · evening** (no plan row): backlog/markets.md "The salad oil", told as a con with Stonks as the inspector who never climbs the tank (episodes/2026-12-03-the-salad-oil; bit: bad-expert). Next markets evening: "Forty-five minutes" (horror) is the next unchecked line. Five new leads added to the backlog.
+
+**Fri 4 Dec · morning** (no plan row; rota: crypto): trend scout's best was DoorDash's AI-assisted data breach (BleepingComputer + one Reuters wire, no user count, off-crypto: fails the §0b bar). Made backlog/skits.md "Ten guesses" as a bomb-disposal skit (episodes/2026-12-04-ten-guesses; bit: narrator-loses-it). Next crypto morning: "The vanishing" (noir) is the next unmade skits line.

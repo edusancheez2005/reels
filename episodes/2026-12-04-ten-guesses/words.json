@@ -1,0 +1,976 @@
+[
+ {
+  "text": "You",
+  "startMs": 80,
+  "endMs": 273,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " have",
+  "startMs": 330,
+  "endMs": 500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 500,
+  "endMs": 787,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guesses",
+  "startMs": 820,
+  "endMs": 1150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 1150,
+  "endMs": 1493,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 1500,
+  "endMs": 1686,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " unlock",
+  "startMs": 1690,
+  "endMs": 2136,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 2140,
+  "endMs": 2328,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " USB",
+  "startMs": 2330,
+  "endMs": 3035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " drive",
+  "startMs": 3040,
+  "endMs": 3420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " holding",
+  "startMs": 3420,
+  "endMs": 3934,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 3970,
+  "endMs": 4060,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " keys",
+  "startMs": 4060,
+  "endMs": 4384,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 4390,
+  "endMs": 4570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 4570,
+  "endMs": 4962,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 5010,
+  "endMs": 5460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin.",
+  "startMs": 5460,
+  "endMs": 5990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nobody",
+  "startMs": 6215,
+  "endMs": 6875,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " breathe.",
+  "startMs": 6875,
+  "endMs": 7485,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " It's",
+  "startMs": 7710,
+  "endMs": 7954,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 8000,
+  "endMs": 8070,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " IronKey.",
+  "startMs": 8070,
+  "endMs": 8850,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ten",
+  "startMs": 9075,
+  "endMs": 9348,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wrong",
+  "startMs": 9365,
+  "endMs": 9621,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " passwords",
+  "startMs": 9685,
+  "endMs": 10235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 10235,
+  "endMs": 10415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 10415,
+  "endMs": 10575,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wipes",
+  "startMs": 10575,
+  "endMs": 10985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " itself.",
+  "startMs": 10985,
+  "endMs": 11465,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 11690,
+  "endMs": 11800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins",
+  "startMs": 11800,
+  "endMs": 12188,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stay",
+  "startMs": 12260,
+  "endMs": 12499,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " locked",
+  "startMs": 12500,
+  "endMs": 12850,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 12850,
+  "endMs": 13121,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " good.",
+  "startMs": 13180,
+  "endMs": 13370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Even",
+  "startMs": 13595,
+  "endMs": 13935,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 13935,
+  "endMs": 14069,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " maker",
+  "startMs": 14095,
+  "endMs": 14424,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can't",
+  "startMs": 14425,
+  "endMs": 14705,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " get",
+  "startMs": 14705,
+  "endMs": 14957,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in.",
+  "startMs": 14965,
+  "endMs": 15135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Eight",
+  "startMs": 15360,
+  "endMs": 15610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wrong",
+  "startMs": 15610,
+  "endMs": 15930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guesses.",
+  "startMs": 15930,
+  "endMs": 16470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Eight",
+  "startMs": 16695,
+  "endMs": 16985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " red",
+  "startMs": 16985,
+  "endMs": 17289,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lights.",
+  "startMs": 17295,
+  "endMs": 17735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Try",
+  "startMs": 17960,
+  "endMs": 18180,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " password.",
+  "startMs": 18180,
+  "endMs": 18840,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " No.",
+  "startMs": 19065,
+  "endMs": 19565,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Twenty",
+  "startMs": 20390,
+  "endMs": 20880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eleven.",
+  "startMs": 20880,
+  "endMs": 21370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 21595,
+  "endMs": 21755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fan",
+  "startMs": 21755,
+  "endMs": 22018,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pays",
+  "startMs": 22025,
+  "endMs": 22315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 22315,
+  "endMs": 22495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 22495,
+  "endMs": 22865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 22915,
+  "endMs": 23350,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 23355,
+  "endMs": 23531,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 23535,
+  "endMs": 23773,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin",
+  "startMs": 23775,
+  "endMs": 24257,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 24275,
+  "endMs": 24499,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 24535,
+  "endMs": 24625,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cartoon.",
+  "startMs": 24625,
+  "endMs": 25225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 25450,
+  "endMs": 25620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " write",
+  "startMs": 25620,
+  "endMs": 25920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 25920,
+  "endMs": 26020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " password",
+  "startMs": 26020,
+  "endMs": 26540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 26540,
+  "endMs": 26670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 26670,
+  "endMs": 26903,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " piece",
+  "startMs": 26910,
+  "endMs": 27206,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 27210,
+  "endMs": 27300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " paper.",
+  "startMs": 27300,
+  "endMs": 27690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 28715,
+  "endMs": 28915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lose",
+  "startMs": 28915,
+  "endMs": 29258,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 29275,
+  "endMs": 29393,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " piece",
+  "startMs": 29395,
+  "endMs": 29732,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 29735,
+  "endMs": 29805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " paper.",
+  "startMs": 29805,
+  "endMs": 30275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Birthday?",
+  "startMs": 30500,
+  "endMs": 31130,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Please",
+  "startMs": 31385,
+  "endMs": 31751,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stop",
+  "startMs": 31785,
+  "endMs": 32065,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " helping.",
+  "startMs": 32065,
+  "endMs": 32545,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Twenty",
+  "startMs": 32770,
+  "endMs": 33172,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-three.",
+  "startMs": 33190,
+  "endMs": 33860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 34085,
+  "endMs": 34270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " recovery",
+  "startMs": 34295,
+  "endMs": 34785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " firm",
+  "startMs": 34785,
+  "endMs": 35095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " offers",
+  "startMs": 35095,
+  "endMs": 35439,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 35445,
+  "endMs": 35624,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crack",
+  "startMs": 35625,
+  "endMs": 35925,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 35925,
+  "endMs": 36055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 36280,
+  "endMs": 36616,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thanks.",
+  "startMs": 36620,
+  "endMs": 37120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You've",
+  "startMs": 37345,
+  "endMs": 37575,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " got",
+  "startMs": 37575,
+  "endMs": 37895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " people.",
+  "startMs": 37895,
+  "endMs": 38355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Hi.",
+  "startMs": 38580,
+  "endMs": 39010,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Put.",
+  "startMs": 39235,
+  "endMs": 39715,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 39940,
+  "endMs": 40137,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fucking.",
+  "startMs": 40140,
+  "endMs": 40730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Keyboard.",
+  "startMs": 40955,
+  "endMs": 41635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Down.",
+  "startMs": 41860,
+  "endMs": 42450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Caps",
+  "startMs": 43675,
+  "endMs": 43905,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " lock?",
+  "startMs": 43905,
+  "endMs": 44355,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Real",
+  "startMs": 45410,
+  "endMs": 45797,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " case:",
+  "startMs": 45800,
+  "endMs": 46119,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 46380,
+  "endMs": 46570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " January",
+  "startMs": 46570,
+  "endMs": 47340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 47340,
+  "endMs": 47794,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-one,",
+  "startMs": 47810,
+  "endMs": 48502,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " programmer",
+  "startMs": 48830,
+  "endMs": 49400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Stefan",
+  "startMs": 49400,
+  "endMs": 49855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Thomas",
+  "startMs": 49920,
+  "endMs": 50306,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 50310,
+  "endMs": 50564,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 50570,
+  "endMs": 50820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guesses",
+  "startMs": 50820,
+  "endMs": 51208,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " left.",
+  "startMs": 51270,
+  "endMs": 51530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nobody",
+  "startMs": 51755,
+  "endMs": 52305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 52305,
+  "endMs": 52553,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " reported",
+  "startMs": 52555,
+  "endMs": 53155,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 53155,
+  "endMs": 53290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " open",
+  "startMs": 53295,
+  "endMs": 53658,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " since.",
+  "startMs": 53665,
+  "endMs": 53965,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Two",
+  "startMs": 54190,
+  "endMs": 54400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lights",
+  "startMs": 54400,
+  "endMs": 54857,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " left.",
+  "startMs": 54960,
+  "endMs": 55190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Write",
+  "startMs": 55415,
+  "endMs": 55752,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 55775,
+  "endMs": 55954,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " password",
+  "startMs": 55955,
+  "endMs": 56494,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " down",
+  "startMs": 56495,
+  "endMs": 56785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twice.",
+  "startMs": 56785,
+  "endMs": 57235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Keep",
+  "startMs": 57460,
+  "endMs": 57770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 57770,
+  "endMs": 57880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " copies",
+  "startMs": 57880,
+  "endMs": 58330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 58330,
+  "endMs": 58520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 58520,
+  "endMs": 58730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " places.",
+  "startMs": 58730,
+  "endMs": 59270,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
