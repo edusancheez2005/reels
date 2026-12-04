@@ -1,0 +1,950 @@
+[
+ {
+  "text": "Dead",
+  "startMs": 80,
+  "endMs": 300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " software",
+  "startMs": 300,
+  "endMs": 809,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " just",
+  "startMs": 810,
+  "endMs": 1174,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " woke",
+  "startMs": 1210,
+  "endMs": 1478,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " up",
+  "startMs": 1480,
+  "endMs": 1660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 1660,
+  "endMs": 1843,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 1870,
+  "endMs": 2000,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " server.",
+  "startMs": 2000,
+  "endMs": 2390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " In",
+  "startMs": 2615,
+  "endMs": 2802,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forty-five",
+  "startMs": 2805,
+  "endMs": 3550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " minutes,",
+  "startMs": 3555,
+  "endMs": 3986,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 4235,
+  "endMs": 4355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " will",
+  "startMs": 4355,
+  "endMs": 4609,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lose",
+  "startMs": 4615,
+  "endMs": 4921,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 4955,
+  "endMs": 5105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 5105,
+  "endMs": 5415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " four",
+  "startMs": 5415,
+  "endMs": 5731,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 5735,
+  "endMs": 6225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 6225,
+  "endMs": 6416,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty",
+  "startMs": 6425,
+  "endMs": 6853,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 6855,
+  "endMs": 7289,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 7395,
+  "endMs": 7725,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 7950,
+  "endMs": 8120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " run",
+  "startMs": 8120,
+  "endMs": 8380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 8380,
+  "endMs": 8560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " big",
+  "startMs": 8560,
+  "endMs": 8780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trading",
+  "startMs": 8780,
+  "endMs": 9280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " firm.",
+  "startMs": 9280,
+  "endMs": 9610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " New",
+  "startMs": 9835,
+  "endMs": 10085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " code",
+  "startMs": 10085,
+  "endMs": 10416,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " goes",
+  "startMs": 10425,
+  "endMs": 10735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " onto",
+  "startMs": 10735,
+  "endMs": 11125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 11125,
+  "endMs": 11335,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " servers.",
+  "startMs": 11335,
+  "endMs": 11835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 12060,
+  "endMs": 12252,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " technician",
+  "startMs": 12320,
+  "endMs": 12810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " does",
+  "startMs": 12810,
+  "endMs": 13085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seven.",
+  "startMs": 13090,
+  "endMs": 13470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nobody",
+  "startMs": 13695,
+  "endMs": 14275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " checks.",
+  "startMs": 14275,
+  "endMs": 14695,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " On",
+  "startMs": 14920,
+  "endMs": 15119,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 15170,
+  "endMs": 15252,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eighth",
+  "startMs": 15400,
+  "endMs": 15583,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sits",
+  "startMs": 15640,
+  "endMs": 15915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " old",
+  "startMs": 15950,
+  "endMs": 16246,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " code:",
+  "startMs": 16290,
+  "endMs": 16578,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Power",
+  "startMs": 16750,
+  "endMs": 17130,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Peg.",
+  "startMs": 17130,
+  "endMs": 17440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Unused",
+  "startMs": 17665,
+  "endMs": 18234,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 18235,
+  "endMs": 18519,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years.",
+  "startMs": 18595,
+  "endMs": 18875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Never",
+  "startMs": 19100,
+  "endMs": 19470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " deleted.",
+  "startMs": 19470,
+  "endMs": 20140,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Eight",
+  "startMs": 20365,
+  "endMs": 20725,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a.",
+  "startMs": 20775,
+  "endMs": 20995,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " m.",
+  "startMs": 21220,
+  "endMs": 21700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ninety-seven",
+  "startMs": 21925,
+  "endMs": 22801,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " emails",
+  "startMs": 22815,
+  "endMs": 23335,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " arrive.",
+  "startMs": 23335,
+  "endMs": 23745,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Each",
+  "startMs": 23970,
+  "endMs": 24220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 24220,
+  "endMs": 24546,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says:",
+  "startMs": 24570,
+  "endMs": 24803,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Power",
+  "startMs": 25020,
+  "endMs": 25379,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Peg",
+  "startMs": 25380,
+  "endMs": 25635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " disabled.",
+  "startMs": 25640,
+  "endMs": 26340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Mark",
+  "startMs": 26565,
+  "endMs": 26905,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " all",
+  "startMs": 26905,
+  "endMs": 27132,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " read.",
+  "startMs": 27135,
+  "endMs": 27415,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Nine",
+  "startMs": 27640,
+  "endMs": 28020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thirty.",
+  "startMs": 28020,
+  "endMs": 28480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 28705,
+  "endMs": 28835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " market",
+  "startMs": 28835,
+  "endMs": 29370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " opens.",
+  "startMs": 29405,
+  "endMs": 29835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Power",
+  "startMs": 30060,
+  "endMs": 30353,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Peg",
+  "startMs": 30370,
+  "endMs": 30588,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can't",
+  "startMs": 30590,
+  "endMs": 30881,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " count",
+  "startMs": 30910,
+  "endMs": 31234,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " what",
+  "startMs": 31290,
+  "endMs": 31468,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 31470,
+  "endMs": 31586,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 31600,
+  "endMs": 31720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " already",
+  "startMs": 31720,
+  "endMs": 32210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " traded,",
+  "startMs": 32210,
+  "endMs": 32759,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " so",
+  "startMs": 32910,
+  "endMs": 33229,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 33270,
+  "endMs": 33340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 33340,
+  "endMs": 33639,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stops.",
+  "startMs": 33720,
+  "endMs": 34050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Who's",
+  "startMs": 34275,
+  "endMs": 34675,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Power",
+  "startMs": 34675,
+  "endMs": 35232,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Peg?",
+  "startMs": 35235,
+  "endMs": 35615,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Your",
+  "startMs": 35870,
+  "endMs": 36050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " team",
+  "startMs": 36050,
+  "endMs": 36383,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " blames",
+  "startMs": 36390,
+  "endMs": 36830,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 36830,
+  "endMs": 36960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " new",
+  "startMs": 36990,
+  "endMs": 37120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " code",
+  "startMs": 37120,
+  "endMs": 37537,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 37540,
+  "endMs": 37640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " removes",
+  "startMs": 37640,
+  "endMs": 38240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 38240,
+  "endMs": 38370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " From",
+  "startMs": 38595,
+  "endMs": 38858,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 38865,
+  "endMs": 38985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 38985,
+  "endMs": 39383,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " good",
+  "startMs": 39385,
+  "endMs": 39595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " servers.",
+  "startMs": 39595,
+  "endMs": 40105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Power",
+  "startMs": 41330,
+  "endMs": 41655,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Peg",
+  "startMs": 41660,
+  "endMs": 41910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 41910,
+  "endMs": 42110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 42110,
+  "endMs": 42300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " those",
+  "startMs": 42300,
+  "endMs": 42630,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " too.",
+  "startMs": 42640,
+  "endMs": 42890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Now",
+  "startMs": 43115,
+  "endMs": 43389,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " all",
+  "startMs": 43395,
+  "endMs": 43664,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 43665,
+  "endMs": 43935,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 43935,
+  "endMs": 44144,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " awake.",
+  "startMs": 44145,
+  "endMs": 44555,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Put",
+  "startMs": 44780,
+  "endMs": 45156,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " it",
+  "startMs": 45160,
+  "endMs": 45344,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " back!",
+  "startMs": 45350,
+  "endMs": 45720,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " This",
+  "startMs": 45945,
+  "endMs": 46275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " happened.",
+  "startMs": 46275,
+  "endMs": 46855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Knight",
+  "startMs": 47080,
+  "endMs": 47370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Capital,",
+  "startMs": 47370,
+  "endMs": 47839,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " August",
+  "startMs": 48030,
+  "endMs": 48450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 48450,
+  "endMs": 48890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twelve.",
+  "startMs": 48970,
+  "endMs": 49240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Delete",
+  "startMs": 49465,
+  "endMs": 49865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " what",
+  "startMs": 49865,
+  "endMs": 50105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 50105,
+  "endMs": 50288,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " don't",
+  "startMs": 50345,
+  "endMs": 50641,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " use.",
+  "startMs": 50645,
+  "endMs": 50935,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 51160,
+  "endMs": 51290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " doesn't",
+  "startMs": 51290,
+  "endMs": 51750,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stay",
+  "startMs": 51750,
+  "endMs": 52078,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dead.",
+  "startMs": 52140,
+  "endMs": 52340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ninety-eight.",
+  "startMs": 53365,
+  "endMs": 54065,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ }
+]
