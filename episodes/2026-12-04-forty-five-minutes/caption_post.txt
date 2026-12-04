@@ -1,0 +1,7 @@
+A forgotten piece of old software cost a big US trading firm over $460 million in 45 minutes.
+Delete what you don't use. It doesn't stay dead.
+On 1 August 2012, Knight Capital put new code on eight servers and missed one. That one still held Power Peg, a feature unused since 2003. Before the market opened, the system sent 97 automatic emails reading "Power Peg disabled", and nobody acted on them. At 9:30 the old code started firing off orders it couldn't keep count of: over 4 million trades in 154 stocks. Staff then removed the new code from the seven good servers, which made it worse. The US regulator later put the loss at more than $460 million.
+The suit guy and his friend are made up. The numbers are real.
+Follow for money, explained simply.
+Not financial advice.
+#StockMarket #Finance #Money #FinanceMemes #Sonar
