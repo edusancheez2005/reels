@@ -1,0 +1,16 @@
+Satoshi Nakamoto invented bitcoin, sent one last email in April 2011, and vanished.
+Anyone can claim a name. Ask for proof, not a story.
+He left about a million coins thought to be his. His last forum post was in December 2010. His last email said "I've moved on to other things." In 2014 a magazine named a real man called Satoshi Nakamoto in California; he said he'd never heard of bitcoin. In 2016 another man said he was Satoshi; in 2024 London's High Court ruled he isn't, and found he forged documents to back the claim. The real Satoshi could prove it any time by signing a message with the keys to those early coins. Nobody has.
+The suit guy and his friend are made up. The dates and the ruling are real.
+Follow for crypto, explained simply.
+Not financial advice.
+#Bitcoin #Crypto #CryptoExplained #CryptoForBeginners #SatoshiNakamoto
+
+Sources:
+Cointelegraph, Satoshi's final email to Mike Hearn, 23 April 2011 (23 Apr 2024): https://cointelegraph.com/news/satoshi-nakamoto-final-email-revisited-after-13-years
+ForkLog, Satoshi's last BitcoinTalk post, 12 Dec 2010: https://forklog.com/en/fifteen-years-since-the-disappearance-of-bitcoins-creator-satoshi-nakamoto/
+Cointelegraph Magazine, does Satoshi own 1.1 million BTC? (22 Sep 2026): https://cointelegraph.com/magazine/big-questions-does-satoshi-actually-own-1-million-bitcoin
+NPR, Newsweek's report and the AP interview (6 Mar 2014): https://www.npr.org/sections/alltechconsidered/2014/03/06/286833324/4-things-to-take-away-from-newsweek-s-report-on-the-founder-of-bitcoin
+Al Jazeera / AP, "Face behind Bitcoin rejects magazine claim" (8 Mar 2014): https://www.aljazeera.com/news/2014/3/8/face-behind-bitcoin-rejects-magazine-claim
+High Court judgment, COPA v Wright [2024] EWHC 1198 (Ch): https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198
+Trezor, how signing a message proves you own an address: https://trezor.io/guides/trezor-suite/trezor-suite-desktop/sign-and-verify-messages-trezor-suite

@@ -1,0 +1,971 @@
+[
+ {
+  "text": "Bitcoin's",
+  "startMs": 80,
+  "endMs": 620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " inventor",
+  "startMs": 620,
+  "endMs": 1159,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " vanished",
+  "startMs": 1190,
+  "endMs": 1590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 1590,
+  "endMs": 1790,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 1790,
+  "endMs": 2237,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eleven,",
+  "startMs": 2240,
+  "endMs": 2681,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " leaving",
+  "startMs": 2930,
+  "endMs": 3379,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 3380,
+  "endMs": 3760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 3760,
+  "endMs": 3950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 3980,
+  "endMs": 4360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins",
+  "startMs": 4360,
+  "endMs": 4775,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thought",
+  "startMs": 4780,
+  "endMs": 5060,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 5060,
+  "endMs": 5280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 5280,
+  "endMs": 5536,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his.",
+  "startMs": 5540,
+  "endMs": 5790,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You're",
+  "startMs": 6015,
+  "endMs": 6235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 6235,
+  "endMs": 6386,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " detective.",
+  "startMs": 6445,
+  "endMs": 7055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It's",
+  "startMs": 7280,
+  "endMs": 7520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " raining.",
+  "startMs": 7520,
+  "endMs": 8080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Mostly",
+  "startMs": 8305,
+  "endMs": 8831,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 8835,
+  "endMs": 9025,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 9025,
+  "endMs": 9226,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " desk.",
+  "startMs": 9275,
+  "endMs": 9555,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Satoshi",
+  "startMs": 9780,
+  "endMs": 10300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nakamoto.",
+  "startMs": 10300,
+  "endMs": 11130,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 11355,
+  "endMs": 11724,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " face.",
+  "startMs": 11725,
+  "endMs": 12185,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Just",
+  "startMs": 12410,
+  "endMs": 12660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 12660,
+  "endMs": 12870,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " name",
+  "startMs": 12870,
+  "endMs": 13188,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 13190,
+  "endMs": 13350,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 13350,
+  "endMs": 13460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forum.",
+  "startMs": 13460,
+  "endMs": 13910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It's",
+  "startMs": 14135,
+  "endMs": 14275,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " me.",
+  "startMs": 14275,
+  "endMs": 14775,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " You",
+  "startMs": 15000,
+  "endMs": 15200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ignore",
+  "startMs": 15200,
+  "endMs": 15720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " him.",
+  "startMs": 15720,
+  "endMs": 16010,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " His",
+  "startMs": 16235,
+  "endMs": 16405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " last",
+  "startMs": 16405,
+  "endMs": 16835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " email",
+  "startMs": 16835,
+  "endMs": 17325,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says:",
+  "startMs": 17325,
+  "endMs": 17635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " I've",
+  "startMs": 17915,
+  "endMs": 18125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " moved",
+  "startMs": 18135,
+  "endMs": 18545,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 18545,
+  "endMs": 18755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 18775,
+  "endMs": 18935,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " other",
+  "startMs": 18935,
+  "endMs": 19245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " things.",
+  "startMs": 19305,
+  "endMs": 19595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " What",
+  "startMs": 19820,
+  "endMs": 20269,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " things?",
+  "startMs": 20270,
+  "endMs": 20830,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " He",
+  "startMs": 21085,
+  "endMs": 21305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 21385,
+  "endMs": 21615,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " said.",
+  "startMs": 21615,
+  "endMs": 21965,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Twenty",
+  "startMs": 22790,
+  "endMs": 23190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fourteen.",
+  "startMs": 23190,
+  "endMs": 23840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 24065,
+  "endMs": 24246,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " magazine",
+  "startMs": 24355,
+  "endMs": 24847,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " finds",
+  "startMs": 24855,
+  "endMs": 25265,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 25265,
+  "endMs": 25415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 25415,
+  "endMs": 25810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " man",
+  "startMs": 25815,
+  "endMs": 26051,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " named",
+  "startMs": 26055,
+  "endMs": 26355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Satoshi",
+  "startMs": 26355,
+  "endMs": 26893,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nakamoto.",
+  "startMs": 26895,
+  "endMs": 27615,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 27840,
+  "endMs": 28035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 28040,
+  "endMs": 28296,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he'd",
+  "startMs": 28300,
+  "endMs": 28540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 28540,
+  "endMs": 28883,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " heard",
+  "startMs": 28890,
+  "endMs": 29208,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 29220,
+  "endMs": 29320,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin.",
+  "startMs": 29320,
+  "endMs": 29860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He'd",
+  "startMs": 30085,
+  "endMs": 30245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 30245,
+  "endMs": 30551,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 30555,
+  "endMs": 30705,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " free",
+  "startMs": 30705,
+  "endMs": 30965,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lunch.",
+  "startMs": 30985,
+  "endMs": 31275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Me",
+  "startMs": 31500,
+  "endMs": 31805,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " too.",
+  "startMs": 31840,
+  "endMs": 32110,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Twenty",
+  "startMs": 32335,
+  "endMs": 32781,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixteen.",
+  "startMs": 32845,
+  "endMs": 33355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Another",
+  "startMs": 33580,
+  "endMs": 33986,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " man",
+  "startMs": 33990,
+  "endMs": 34230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 34230,
+  "endMs": 34510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he's",
+  "startMs": 34510,
+  "endMs": 34798,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Satoshi.",
+  "startMs": 34840,
+  "endMs": 35340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Also",
+  "startMs": 35565,
+  "endMs": 36010,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " me.",
+  "startMs": 36025,
+  "endMs": 36265,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Twenty",
+  "startMs": 36490,
+  "endMs": 36860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-four:",
+  "startMs": 36860,
+  "endMs": 37609,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 37840,
+  "endMs": 38010,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " London",
+  "startMs": 38010,
+  "endMs": 38420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " judge",
+  "startMs": 38420,
+  "endMs": 38787,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rules",
+  "startMs": 38790,
+  "endMs": 39140,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 39140,
+  "endMs": 39317,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " isn't.",
+  "startMs": 39320,
+  "endMs": 39670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " His",
+  "startMs": 39895,
+  "endMs": 40195,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " proof?",
+  "startMs": 40195,
+  "endMs": 40685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Forged.",
+  "startMs": 40940,
+  "endMs": 41680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Different",
+  "startMs": 42605,
+  "endMs": 43092,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " me.",
+  "startMs": 43105,
+  "endMs": 43335,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " The",
+  "startMs": 43560,
+  "endMs": 43679,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 43680,
+  "endMs": 44035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Satoshi",
+  "startMs": 44040,
+  "endMs": 44511,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " could",
+  "startMs": 44520,
+  "endMs": 44720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " prove",
+  "startMs": 44720,
+  "endMs": 45105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 45110,
+  "endMs": 45220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tonight.",
+  "startMs": 45220,
+  "endMs": 45640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 45865,
+  "endMs": 45989,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " secret",
+  "startMs": 45995,
+  "endMs": 46455,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " code",
+  "startMs": 46455,
+  "endMs": 46794,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 46795,
+  "endMs": 46975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 46975,
+  "endMs": 47227,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins",
+  "startMs": 47235,
+  "endMs": 47595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 47595,
+  "endMs": 47845,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sign",
+  "startMs": 47845,
+  "endMs": 48155,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 48155,
+  "endMs": 48342,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " message.",
+  "startMs": 48365,
+  "endMs": 48775,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nobody",
+  "startMs": 49000,
+  "endMs": 49635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " else",
+  "startMs": 49640,
+  "endMs": 49918,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can.",
+  "startMs": 49920,
+  "endMs": 50200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Case",
+  "startMs": 50425,
+  "endMs": 50765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " still",
+  "startMs": 50765,
+  "endMs": 51015,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " open.",
+  "startMs": 51015,
+  "endMs": 51515,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Still",
+  "startMs": 51740,
+  "endMs": 52110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " raining.",
+  "startMs": 52110,
+  "endMs": 52640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Anyone",
+  "startMs": 52865,
+  "endMs": 53311,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 53325,
+  "endMs": 53525,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " claim",
+  "startMs": 53525,
+  "endMs": 53865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 53865,
+  "endMs": 54036,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " name.",
+  "startMs": 54115,
+  "endMs": 54315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ask",
+  "startMs": 54540,
+  "endMs": 54728,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 54770,
+  "endMs": 54916,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " proof,",
+  "startMs": 54920,
+  "endMs": 55198,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 55300,
+  "endMs": 55620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 55620,
+  "endMs": 55760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " story.",
+  "startMs": 55760,
+  "endMs": 56090,
+  "timestampMs": null,
+  "confidence": null
+ }
+]

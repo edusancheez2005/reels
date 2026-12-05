@@ -21,6 +21,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("ep")
 ap.add_argument("--line", default="", help="teaser on the end card (default: meta story_line, else the topic)")
 ap.add_argument("--highlight", default="", help="START-END seconds for clip 2 (default: picked automatically)")
+ap.add_argument("--sub", default="The full answer is in today's reel", help="small line under the teaser on the end card")
 ap.add_argument("--max", type=float, default=9.0, help="longest hook clip in seconds")
 a = ap.parse_args()
 ep = Path(a.ep); ep = (ep if ep.is_absolute() else root / ep).resolve()
@@ -115,7 +116,7 @@ y += 66 + 56
 for l in big:
     d.text((W / 2, y + 46), l, font=f_big, fill="#ffffff", anchor="mm"); y += 100
 y += 36
-d.text((W / 2, y + 24), "The full answer is in today's reel", font=f_sub, fill="#d4dde8", anchor="mm"); y += 96
+d.text((W / 2, y + 24), a.sub, font=f_sub, fill="#d4dde8", anchor="mm"); y += 96
 d.text((W / 2, y + 24), handle, font=f_handle, fill=ACCENT, anchor="mm"); y += 70
 d.text((W / 2, y + 20), "Tap our profile → Reels", font=f_hint, fill="#9fb0c3", anchor="mm")
 card = ep / "story_3.jpg"
