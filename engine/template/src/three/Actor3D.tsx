@@ -46,7 +46,7 @@ import {CANVAS, Caption, Tags, canvasTex, clamp01, useCamera, type Cam, type Tag
  */
 type V3 = [number, number, number];
 type Tone = 'accent' | 'good' | 'alert' | 'warm' | 'muted' | 'white';
-type ActorDef = {id: string; model: string; at?: V3; yaw?: number; tall?: number; pose?: string; hidden?: boolean; look?: number};
+type ActorDef = {id: string; model: string; at?: V3; yaw?: number; tall?: number; pose?: string; hidden?: boolean; look?: number; hat?: {color?: string; band?: string; badge?: boolean}};
 type ScreenState = {head?: string; big?: string; sub?: string; tone?: Tone; chart?: 'up' | 'down'};
 type Mood = {wall: string; floor: string; key: number; fill: number; glow: string; glowI: number};
 type PropDef = {shape: 'box' | 'cyl' | 'ball' | 'cone' | 'plane'; at: V3; size?: number[]; color?: string; rot?: V3; glow?: number};
@@ -389,6 +389,28 @@ const Actor: React.FC<{def: ActorDef; evs: Ev[]; frame: number; fps: number; idx
     return g;
   }, []);
 
+  // a wide-brimmed hat that rides on the head bone (5 Dec 2026, the western skit): `hat: {color, band, badge}` on the actor
+  const hat = useMemo(() => {
+    const g = new THREE.Group();
+    if (!def.hat) { g.visible = false; return g; }
+    const felt = new THREE.MeshStandardMaterial({color: def.hat.color ?? '#6b4a2b', roughness: 0.85});
+    const brim = new THREE.Mesh(new THREE.CylinderGeometry(1.85, 1.85, 0.07, 40), felt);
+    const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.82, 1.0, 0.95, 32), felt);
+    crown.position.y = 0.5;
+    const band = new THREE.Mesh(new THREE.CylinderGeometry(1.02, 1.03, 0.2, 32), new THREE.MeshStandardMaterial({color: def.hat.band ?? '#2a1c12', roughness: 0.7}));
+    band.position.y = 0.16;
+    g.add(brim, crown, band);
+    if (def.hat.badge) {
+      const star = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.05, 5), new THREE.MeshStandardMaterial({color: '#ffc531', roughness: 0.35, metalness: 0.6, emissive: '#7a5a00'}));
+      star.rotation.x = Math.PI / 2;
+      star.position.set(0, 0.52, 0.95);
+      g.add(star);
+    }
+    g.traverse((o) => { (o as THREE.Mesh).castShadow = true; });
+    g.visible = false;
+    return g;
+  }, [def.hat?.color, def.hat?.band, def.hat?.badge]);
+
   useLayoutEffect(() => {
     if (!vrm) return;
     const h = vrm.humanoid;
@@ -538,6 +560,22 @@ const Actor: React.FC<{def: ActorDef; evs: Ev[]; frame: number; fps: number; idx
     h.update();
     vrm.scene.updateMatrixWorld(true);
 
+    // ---- the hat ----
+    if (def.hat) {
+      const hb = h.getRawBoneNode('head' as never);
+      const hn = bone('head');
+      hat.visible = vis && !!hb;
+      if (hb && hn) {
+        hb.updateWorldMatrix(true, false);
+        const q = hn.getWorldQuaternion(new THREE.Quaternion());
+        const upV = new THREE.Vector3(0, 1, 0).applyQuaternion(q);
+        const headUp = (vrm.scene.userData.headUp ?? 0.1) * k;
+        hat.position.copy(hb.getWorldPosition(new THREE.Vector3())).add(upV.multiplyScalar(headUp + R * 0.6));
+        hat.quaternion.copy(q);
+        hat.scale.setScalar(R);
+      }
+    }
+
     // ---- the phone ----
     const item = tBody > 0.5 ? b.item : a.item;
     phone.visible = vis && !!item;
@@ -568,6 +606,7 @@ const Actor: React.FC<{def: ActorDef; evs: Ev[]; frame: number; fps: number; idx
     <>
       <primitive object={vrm.scene} />
       <primitive object={phone} />
+      <primitive object={hat} />
     </>
   ) : null;
 };

@@ -293,6 +293,7 @@ Cameras that work (suit at the origin, facing +z):
 - first person at the screen `{pos: [0, 1.4, 0.07], look: [0, 0.92, 0.82], fov: 74}` with `"shift": 60` (his hands, the keyboard
   and the whole screen; hide the other actor). A landscape monitor can't be read over a shoulder in a vertical frame.
 - wide `{pos: [2.0, 1.55, 3.6], look: [0.2, 1.0, 0.25], fov: 40}`
+A hat (5 Dec 2026, the western skit): `"hat": {"color", "band", "badge": true}` on an actor puts a wide-brimmed hat on his head (it follows the head bone; `badge` adds a gold star). Avoid the `slump` pose in close-ups with a hat: the brim hides the face.
 Always `"moving": true`. Anchor a character's line with `{"word": n}` (from `print_words.py`) when the same word is also
 narrated. To add a character, see `public/models/README.md`.
 Sound (18 Nov 2026; Edu: "you can add like little sound effects... that'd be quite funny"): any scene can carry

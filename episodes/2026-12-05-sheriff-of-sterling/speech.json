@@ -1,0 +1,128 @@
+[
+ {
+  "speaker": "narrator",
+  "text": "Britain raised interest rates twice in one day to save the pound, and quit by dinner.",
+  "startMs": 80,
+  "endMs": 5080
+ },
+ {
+  "speaker": "narrator",
+  "text": "You're the sheriff of Sterling.",
+  "startMs": 5305,
+  "endMs": 6735
+ },
+ {
+  "speaker": "narrator",
+  "text": "Your promise, nailed up: the pound stays above a set price.",
+  "startMs": 6960,
+  "endMs": 10760
+ },
+ {
+  "speaker": "narrator",
+  "text": "Across the table: every currency trader on earth, in one hat.",
+  "startMs": 10985,
+  "endMs": 14655
+ },
+ {
+  "speaker": "narrator",
+  "text": "He thinks your pound's worth less, so he sells.",
+  "startMs": 14880,
+  "endMs": 17190
+ },
+ {
+  "speaker": "narrator",
+  "text": "To hold your price, you buy every pound, with the nation's savings.",
+  "startMs": 17415,
+  "endMs": 21125
+ },
+ {
+  "speaker": "narrator",
+  "text": "Then you raise.",
+  "startMs": 21350,
+  "endMs": 22360
+ },
+ {
+  "speaker": "narrator",
+  "text": "Interest rates, ten percent to twelve, so keeping pounds pays more.",
+  "startMs": 22585,
+  "endMs": 26635
+ },
+ {
+  "speaker": "stonks",
+  "text": "Call.",
+  "startMs": 26860,
+  "endMs": 27350
+ },
+ {
+  "speaker": "narrator",
+  "text": "After lunch, you raise again.",
+  "startMs": 27575,
+  "endMs": 29255
+ },
+ {
+  "speaker": "narrator",
+  "text": "Fifteen.",
+  "startMs": 29480,
+  "endMs": 30210
+ },
+ {
+  "speaker": "stonks",
+  "text": "Call.",
+  "startMs": 30435,
+  "endMs": 30925
+ },
+ {
+  "speaker": "narrator",
+  "text": "He hasn't looked at his cards.",
+  "startMs": 31950,
+  "endMs": 33480
+ },
+ {
+  "speaker": "suit",
+  "text": "Bollocks.",
+  "startMs": 33705,
+  "endMs": 34425
+ },
+ {
+  "speaker": "narrator",
+  "text": "That evening, you fold.",
+  "startMs": 34650,
+  "endMs": 35960
+ },
+ {
+  "speaker": "narrator",
+  "text": "The promise is off, and the pound drops.",
+  "startMs": 36185,
+  "endMs": 38665
+ },
+ {
+  "speaker": "narrator",
+  "text": "Fifteen percent, due tomorrow, is cancelled.",
+  "startMs": 38890,
+  "endMs": 41280
+ },
+ {
+  "speaker": "narrator",
+  "text": "Black Wednesday, September sixteenth, nineteen ninety-two.",
+  "startMs": 41505,
+  "endMs": 44735
+ },
+ {
+  "speaker": "narrator",
+  "text": "The Treasury's count: three point three billion pounds lost.",
+  "startMs": 44960,
+  "endMs": 48520
+ },
+ {
+  "speaker": "stonks",
+  "text": "Sign's wrong.",
+  "startMs": 48745,
+  "endMs": 49515
+ },
+ {
+  "speaker": "narrator",
+  "text": "If you have to buy it all day, that's not the price.",
+  "startMs": 50740,
+  "endMs": 53750
+ }
+]

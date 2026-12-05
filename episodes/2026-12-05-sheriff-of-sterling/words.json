@@ -1,0 +1,987 @@
+[
+ {
+  "text": "Britain",
+  "startMs": 80,
+  "endMs": 440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " raised",
+  "startMs": 440,
+  "endMs": 840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " interest",
+  "startMs": 840,
+  "endMs": 1376,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rates",
+  "startMs": 1450,
+  "endMs": 1690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twice",
+  "startMs": 1690,
+  "endMs": 2117,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 2120,
+  "endMs": 2300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 2300,
+  "endMs": 2549,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " day",
+  "startMs": 2550,
+  "endMs": 2796,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 2820,
+  "endMs": 2981,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " save",
+  "startMs": 3020,
+  "endMs": 3270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 3270,
+  "endMs": 3413,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pound,",
+  "startMs": 3480,
+  "endMs": 3784,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 4030,
+  "endMs": 4190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " quit",
+  "startMs": 4190,
+  "endMs": 4490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " by",
+  "startMs": 4490,
+  "endMs": 4760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dinner.",
+  "startMs": 4760,
+  "endMs": 5080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You're",
+  "startMs": 5305,
+  "endMs": 5475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 5475,
+  "endMs": 5645,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sheriff",
+  "startMs": 5645,
+  "endMs": 6054,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 6055,
+  "endMs": 6190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Sterling.",
+  "startMs": 6195,
+  "endMs": 6735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 6960,
+  "endMs": 7150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " promise,",
+  "startMs": 7150,
+  "endMs": 7657,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nailed",
+  "startMs": 7910,
+  "endMs": 8290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " up:",
+  "startMs": 8290,
+  "endMs": 8480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 8720,
+  "endMs": 8810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pound",
+  "startMs": 8810,
+  "endMs": 9240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stays",
+  "startMs": 9260,
+  "endMs": 9620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " above",
+  "startMs": 9630,
+  "endMs": 9937,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 9950,
+  "endMs": 10127,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " set",
+  "startMs": 10140,
+  "endMs": 10380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price.",
+  "startMs": 10430,
+  "endMs": 10760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Across",
+  "startMs": 10985,
+  "endMs": 11385,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 11385,
+  "endMs": 11475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " table:",
+  "startMs": 11475,
+  "endMs": 11917,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 12155,
+  "endMs": 12425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " currency",
+  "startMs": 12425,
+  "endMs": 12966,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trader",
+  "startMs": 12985,
+  "endMs": 13373,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 13375,
+  "endMs": 13548,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " earth,",
+  "startMs": 13575,
+  "endMs": 13781,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 13975,
+  "endMs": 14175,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 14175,
+  "endMs": 14415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hat.",
+  "startMs": 14415,
+  "endMs": 14655,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 14880,
+  "endMs": 15010,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thinks",
+  "startMs": 15010,
+  "endMs": 15300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 15300,
+  "endMs": 15510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pound's",
+  "startMs": 15510,
+  "endMs": 15878,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " worth",
+  "startMs": 15920,
+  "endMs": 16140,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " less,",
+  "startMs": 16200,
+  "endMs": 16350,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " so",
+  "startMs": 16560,
+  "endMs": 16760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 16760,
+  "endMs": 16928,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sells.",
+  "startMs": 16930,
+  "endMs": 17190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " To",
+  "startMs": 17415,
+  "endMs": 17585,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hold",
+  "startMs": 17585,
+  "endMs": 17929,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 17935,
+  "endMs": 18055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price,",
+  "startMs": 18055,
+  "endMs": 18442,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 18695,
+  "endMs": 18842,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 18845,
+  "endMs": 19070,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 19105,
+  "endMs": 19355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pound,",
+  "startMs": 19355,
+  "endMs": 19698,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 19925,
+  "endMs": 20098,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 20105,
+  "endMs": 20205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nation's",
+  "startMs": 20205,
+  "endMs": 20668,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " savings.",
+  "startMs": 20675,
+  "endMs": 21125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Then",
+  "startMs": 21350,
+  "endMs": 21680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 21680,
+  "endMs": 21939,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " raise.",
+  "startMs": 22030,
+  "endMs": 22360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Interest",
+  "startMs": 22585,
+  "endMs": 22975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rates,",
+  "startMs": 22975,
+  "endMs": 23395,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 23635,
+  "endMs": 23835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " percent",
+  "startMs": 23835,
+  "endMs": 24175,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 24175,
+  "endMs": 24435,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twelve,",
+  "startMs": 24435,
+  "endMs": 24784,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " so",
+  "startMs": 25055,
+  "endMs": 25245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " keeping",
+  "startMs": 25245,
+  "endMs": 25651,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pounds",
+  "startMs": 25655,
+  "endMs": 26055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pays",
+  "startMs": 26055,
+  "endMs": 26345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " more.",
+  "startMs": 26345,
+  "endMs": 26635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Call.",
+  "startMs": 26860,
+  "endMs": 27350,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " After",
+  "startMs": 27575,
+  "endMs": 27875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lunch,",
+  "startMs": 27875,
+  "endMs": 28235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 28475,
+  "endMs": 28655,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " raise",
+  "startMs": 28655,
+  "endMs": 28945,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " again.",
+  "startMs": 28945,
+  "endMs": 29255,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Fifteen.",
+  "startMs": 29480,
+  "endMs": 30210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Call.",
+  "startMs": 30435,
+  "endMs": 30925,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " He",
+  "startMs": 31950,
+  "endMs": 32114,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hasn't",
+  "startMs": 32120,
+  "endMs": 32496,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " looked",
+  "startMs": 32520,
+  "endMs": 32770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 32770,
+  "endMs": 32879,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 32880,
+  "endMs": 33098,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cards.",
+  "startMs": 33160,
+  "endMs": 33480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Bollocks.",
+  "startMs": 33705,
+  "endMs": 34425,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " That",
+  "startMs": 34650,
+  "endMs": 34868,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " evening,",
+  "startMs": 34870,
+  "endMs": 35250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 35470,
+  "endMs": 35530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fold.",
+  "startMs": 35530,
+  "endMs": 35960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 36185,
+  "endMs": 36285,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " promise",
+  "startMs": 36285,
+  "endMs": 36825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 36825,
+  "endMs": 36989,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " off,",
+  "startMs": 37055,
+  "endMs": 37190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 37455,
+  "endMs": 37660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 37665,
+  "endMs": 37765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pound",
+  "startMs": 37765,
+  "endMs": 38135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " drops.",
+  "startMs": 38135,
+  "endMs": 38665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Fifteen",
+  "startMs": 38890,
+  "endMs": 39250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " percent,",
+  "startMs": 39250,
+  "endMs": 39669,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " due",
+  "startMs": 39840,
+  "endMs": 40080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tomorrow,",
+  "startMs": 40080,
+  "endMs": 40553,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 40740,
+  "endMs": 40864,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cancelled.",
+  "startMs": 40920,
+  "endMs": 41280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Black",
+  "startMs": 41505,
+  "endMs": 41774,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Wednesday,",
+  "startMs": 41775,
+  "endMs": 42205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " September",
+  "startMs": 42415,
+  "endMs": 42905,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixteenth,",
+  "startMs": 42905,
+  "endMs": 43443,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 43555,
+  "endMs": 44143,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ninety-two.",
+  "startMs": 44145,
+  "endMs": 44735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 44960,
+  "endMs": 45050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Treasury's",
+  "startMs": 45050,
+  "endMs": 45610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " count:",
+  "startMs": 45610,
+  "endMs": 46041,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 46290,
+  "endMs": 46560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 46560,
+  "endMs": 46994,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 47000,
+  "endMs": 47310,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " billion",
+  "startMs": 47310,
+  "endMs": 47757,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pounds",
+  "startMs": 47760,
+  "endMs": 48202,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lost.",
+  "startMs": 48220,
+  "endMs": 48520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Sign's",
+  "startMs": 48745,
+  "endMs": 49207,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " wrong.",
+  "startMs": 49235,
+  "endMs": 49515,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " If",
+  "startMs": 50740,
+  "endMs": 50865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 50870,
+  "endMs": 51054,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " have",
+  "startMs": 51140,
+  "endMs": 51304,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 51310,
+  "endMs": 51480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 51480,
+  "endMs": 51740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 51740,
+  "endMs": 51840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " all",
+  "startMs": 51840,
+  "endMs": 52090,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " day,",
+  "startMs": 52090,
+  "endMs": 52370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that's",
+  "startMs": 52620,
+  "endMs": 52910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 52910,
+  "endMs": 53248,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 53250,
+  "endMs": 53374,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price.",
+  "startMs": 53430,
+  "endMs": 53750,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
