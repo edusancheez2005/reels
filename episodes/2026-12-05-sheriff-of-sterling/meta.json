@@ -1,15 +1,27 @@
 {
-  "id": "2026-12-05-sheriff-of-sterling",
-  "channel": "markets",
-  "topic": "The sheriff of Sterling: Black Wednesday, 16 September 1992 \u2014 the pound had to stay above DM 2.778; the Bank of England bought pounds with the reserves; rates 10% to 12%, then 15% announced for the next day; membership suspended that evening and the 15% cancelled; the Treasury later put the loss at \u00a33.3bn (backlog/markets.md; western, literal)",
-  "produced_at": "2026-12-05T17:57:45+00:00",
-  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling.mp4",
-  "posted": false,
-  "story_urls": [
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling-story_1.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling-story_2.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling-story_3.jpg"
-  ],
-  "format": "skit",
-  "topic_source": "plan"
+ "id": "2026-12-05-sheriff-of-sterling",
+ "channel": "markets",
+ "topic": "The sheriff of Sterling: Black Wednesday, 16 September 1992 \u2014 the pound had to stay above DM 2.778; the Bank of England bought pounds with the reserves; rates 10% to 12%, then 15% announced for the next day; membership suspended that evening and the 15% cancelled; the Treasury later put the loss at \u00a33.3bn (backlog/markets.md; western, literal)",
+ "produced_at": "2026-12-05T17:57:45+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling.mp4",
+ "posted": true,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-05-sheriff-of-sterling-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "auto_posted": true,
+ "posted_at": "2026-12-05T18:02:39Z",
+ "genre": "western",
+ "bit": "literal",
+ "instagram_media_id": "18132445759865115",
+ "sources_comment_id": "18111597244960928",
+ "story_media_ids": [
+  "18121647440284005",
+  "18459772783133964",
+  "18134997779491465"
+ ],
+ "live_check": "Windsor reads paused (free plan, 2 accounts); duplicate check done against the repo after git pull"
 }
