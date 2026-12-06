@@ -1,15 +1,27 @@
 {
-  "id": "2026-12-06-mr-five-percent",
-  "channel": "markets",
-  "topic": "Mr Five Percent: Yasuo Hamanaka, Sumitomo's head copper trader \u2014 off-the-books copper trades from 1985 kept in personal notebooks, superiors' signatures forged, found out in 1996 when one deal went through normal paperwork; $2.6 billion lost; eight years for fraud and forgery in March 1998 (backlog/markets.md; superhero, office-hero)",
-  "produced_at": "2026-12-06T18:01:57+00:00",
-  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent.mp4",
-  "posted": false,
-  "story_urls": [
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent-story_1.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent-story_2.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent-story_3.jpg"
-  ],
-  "format": "skit",
-  "topic_source": "plan"
+ "id": "2026-12-06-mr-five-percent",
+ "channel": "markets",
+ "topic": "Mr Five Percent: Yasuo Hamanaka, Sumitomo's head copper trader \u2014 off-the-books copper trades from 1985 kept in personal notebooks, superiors' signatures forged, found out in 1996 when one deal went through normal paperwork; $2.6 billion lost; eight years for fraud and forgery in March 1998 (backlog/markets.md; superhero, office-hero)",
+ "produced_at": "2026-12-06T18:01:57+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent.mp4",
+ "posted": true,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-mr-five-percent-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "auto_posted": true,
+ "posted_at": "2026-12-06T18:06:49Z",
+ "genre": "superhero",
+ "bit": "office-hero",
+ "instagram_media_id": "18245141239316189",
+ "sources_comment_id": "18116919608176742",
+ "story_media_ids": [
+  "18200559430398394",
+  "18655052212039659",
+  "18105051338559541"
+ ],
+ "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no Hamanaka/Sumitomo/copper reel before"
 }
