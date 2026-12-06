@@ -1,0 +1,943 @@
+[
+ {
+  "text": "A",
+  "startMs": 80,
+  "endMs": 260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Tokyo",
+  "startMs": 260,
+  "endMs": 840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trader",
+  "startMs": 840,
+  "endMs": 1230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hid",
+  "startMs": 1230,
+  "endMs": 1520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 1520,
+  "endMs": 1800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 1800,
+  "endMs": 2187,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 2210,
+  "endMs": 2420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " billion",
+  "startMs": 2420,
+  "endMs": 2840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 2840,
+  "endMs": 3399,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 3400,
+  "endMs": 3527,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " losses",
+  "startMs": 3580,
+  "endMs": 3890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 3890,
+  "endMs": 4165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 4170,
+  "endMs": 4420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years.",
+  "startMs": 4420,
+  "endMs": 4740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Every",
+  "startMs": 4965,
+  "endMs": 5265,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hero",
+  "startMs": 5265,
+  "endMs": 5685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 5685,
+  "endMs": 5905,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 5905,
+  "endMs": 6105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " name.",
+  "startMs": 6215,
+  "endMs": 6405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Yours:",
+  "startMs": 6630,
+  "endMs": 7008,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Mr",
+  "startMs": 7260,
+  "endMs": 7638,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Five",
+  "startMs": 7640,
+  "endMs": 7950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Percent,",
+  "startMs": 7950,
+  "endMs": 8394,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " said",
+  "startMs": 8650,
+  "endMs": 8898,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 8900,
+  "endMs": 9070,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " control",
+  "startMs": 9070,
+  "endMs": 9650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 9650,
+  "endMs": 9968,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " percent",
+  "startMs": 10010,
+  "endMs": 10409,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 10410,
+  "endMs": 10535,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 10540,
+  "endMs": 10660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " world's",
+  "startMs": 10660,
+  "endMs": 11050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " copper.",
+  "startMs": 11050,
+  "endMs": 11480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 11705,
+  "endMs": 12035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cape.",
+  "startMs": 12035,
+  "endMs": 12465,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 12690,
+  "endMs": 12880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lanyard.",
+  "startMs": 12880,
+  "endMs": 13530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 13755,
+  "endMs": 13943,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " boss",
+  "startMs": 13945,
+  "endMs": 14194,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " keeps",
+  "startMs": 14215,
+  "endMs": 14570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 14575,
+  "endMs": 14735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " poster",
+  "startMs": 14735,
+  "endMs": 15197,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " up.",
+  "startMs": 15215,
+  "endMs": 15385,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " My",
+  "startMs": 15610,
+  "endMs": 15820,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " hero.",
+  "startMs": 15820,
+  "endMs": 16350,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Every",
+  "startMs": 16575,
+  "endMs": 16855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hero",
+  "startMs": 16855,
+  "endMs": 17245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 17245,
+  "endMs": 17465,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 17465,
+  "endMs": 17635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " secret.",
+  "startMs": 17635,
+  "endMs": 18085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Yours:",
+  "startMs": 18310,
+  "endMs": 18708,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " losing",
+  "startMs": 18970,
+  "endMs": 19437,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bets",
+  "startMs": 19440,
+  "endMs": 19768,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 19770,
+  "endMs": 19960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " copper's",
+  "startMs": 19960,
+  "endMs": 20410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " price",
+  "startMs": 20410,
+  "endMs": 20829,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " since",
+  "startMs": 20830,
+  "endMs": 21150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 21150,
+  "endMs": 21757,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eighty-five.",
+  "startMs": 21760,
+  "endMs": 22420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Not",
+  "startMs": 22645,
+  "endMs": 22935,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 22935,
+  "endMs": 23152,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 23155,
+  "endMs": 23278,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company's",
+  "startMs": 23345,
+  "endMs": 23848,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " books.",
+  "startMs": 23885,
+  "endMs": 24165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " In",
+  "startMs": 24390,
+  "endMs": 24590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 24590,
+  "endMs": 24780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " notebooks.",
+  "startMs": 24780,
+  "endMs": 25410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " New",
+  "startMs": 25635,
+  "endMs": 25901,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trading",
+  "startMs": 25905,
+  "endMs": 26375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " accounts",
+  "startMs": 26375,
+  "endMs": 26964,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " need",
+  "startMs": 26965,
+  "endMs": 27295,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 27295,
+  "endMs": 27429,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " boss's",
+  "startMs": 27525,
+  "endMs": 27825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " signature.",
+  "startMs": 27825,
+  "endMs": 28425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Autograph?",
+  "startMs": 28650,
+  "endMs": 29270,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " You",
+  "startMs": 29525,
+  "endMs": 29791,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sign.",
+  "startMs": 29795,
+  "endMs": 30235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " His",
+  "startMs": 30460,
+  "endMs": 30710,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " name.",
+  "startMs": 30710,
+  "endMs": 31230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nice",
+  "startMs": 32055,
+  "endMs": 32325,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " handwriting.",
+  "startMs": 32325,
+  "endMs": 33005,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Every",
+  "startMs": 33230,
+  "endMs": 33530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hero",
+  "startMs": 33530,
+  "endMs": 33954,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 33960,
+  "endMs": 34196,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 34200,
+  "endMs": 34377,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " weakness.",
+  "startMs": 34430,
+  "endMs": 34860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Yours",
+  "startMs": 35085,
+  "endMs": 35535,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 35535,
+  "endMs": 35685,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " filing.",
+  "startMs": 35685,
+  "endMs": 36215,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " One",
+  "startMs": 36440,
+  "endMs": 36690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " secret",
+  "startMs": 36690,
+  "endMs": 37190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " deal",
+  "startMs": 37190,
+  "endMs": 37560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " goes",
+  "startMs": 37560,
+  "endMs": 37780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " through",
+  "startMs": 37780,
+  "endMs": 38150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " normal",
+  "startMs": 38150,
+  "endMs": 38745,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " paperwork.",
+  "startMs": 38750,
+  "endMs": 39470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Accounting",
+  "startMs": 39695,
+  "endMs": 40288,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " reads",
+  "startMs": 40295,
+  "endMs": 40683,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 40695,
+  "endMs": 40815,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Not",
+  "startMs": 41040,
+  "endMs": 41486,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " accounting!",
+  "startMs": 41490,
+  "endMs": 42290,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " True",
+  "startMs": 42915,
+  "endMs": 43229,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " story:",
+  "startMs": 43255,
+  "endMs": 43669,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Yasuo",
+  "startMs": 43925,
+  "endMs": 44475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Hamanaka,",
+  "startMs": 44475,
+  "endMs": 45239,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " copper",
+  "startMs": 45495,
+  "endMs": 45867,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " chief",
+  "startMs": 45905,
+  "endMs": 46215,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 46215,
+  "endMs": 46370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Japanese",
+  "startMs": 46375,
+  "endMs": 47055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trading",
+  "startMs": 47055,
+  "endMs": 47563,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " giant",
+  "startMs": 47565,
+  "endMs": 48015,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Sumitomo,",
+  "startMs": 48015,
+  "endMs": 48882,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " caught",
+  "startMs": 49135,
+  "endMs": 49445,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 49445,
+  "endMs": 49635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 49635,
+  "endMs": 50201,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ninety-six.",
+  "startMs": 50205,
+  "endMs": 50955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Eight",
+  "startMs": 51180,
+  "endMs": 51430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years",
+  "startMs": 51430,
+  "endMs": 51745,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 51750,
+  "endMs": 51997,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fraud",
+  "startMs": 52000,
+  "endMs": 52370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 52370,
+  "endMs": 52560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forgery.",
+  "startMs": 52560,
+  "endMs": 53190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Still",
+  "startMs": 53415,
+  "endMs": 53693,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " my",
+  "startMs": 53775,
+  "endMs": 53915,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " hero.",
+  "startMs": 53915,
+  "endMs": 54305,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " The",
+  "startMs": 55130,
+  "endMs": 55263,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " star",
+  "startMs": 55320,
+  "endMs": 55663,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nobody",
+  "startMs": 55670,
+  "endMs": 56263,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " checks",
+  "startMs": 56340,
+  "endMs": 56660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 56660,
+  "endMs": 56730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 56730,
+  "endMs": 56880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 56880,
+  "endMs": 57197,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 57200,
+  "endMs": 57397,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " check.",
+  "startMs": 57420,
+  "endMs": 57730,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
