@@ -59,7 +59,7 @@ const SelectBox: React.FC<{p: number; color: string}> = ({p, color}) => {
   );
 };
 
-const PageView: React.FC<{page: Page; dark: boolean}> = ({page, dark}) => {
+const PageView: React.FC<{page: Page; dark: boolean; scrim?: boolean}> = ({page, dark, scrim}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const nowMs = page.startMs + (frame / fps) * 1000;
@@ -89,6 +89,8 @@ const PageView: React.FC<{page: Page; dark: boolean}> = ({page, dark}) => {
         fontSize: SIZE,
         lineHeight: 1.12,
         letterSpacing: -1.5,
+        // captionScrim (6 Dec 2026): a soft panel behind the words for busy 3D backgrounds (bright tiles, props) so every word reads
+        ...(scrim ? {background: dark ? 'rgba(9,9,11,0.72)' : 'rgba(255,255,255,0.82)', padding: '18px 26px', borderRadius: 30} : {}),
       }}
     >
       {(() => {
@@ -146,14 +148,14 @@ const PageView: React.FC<{page: Page; dark: boolean}> = ({page, dark}) => {
 };
 
 /** Caption ink follows the scene on screen in each frame, so a page that crosses a light/dark cut stays readable. */
-const ThemedPage: React.FC<{page: Page; fromFrame: number; themeAt: (ms: number) => string}> = ({page, fromFrame, themeAt}) => {
+const ThemedPage: React.FC<{page: Page; fromFrame: number; themeAt: (ms: number) => string; scrim?: boolean}> = ({page, fromFrame, themeAt, scrim}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const ms = ((fromFrame + frame) / fps) * 1000;
-  return <PageView page={page} dark={themeAt(ms) !== 'light'} />;
+  return <PageView page={page} dark={themeAt(ms) !== 'light'} scrim={scrim} />;
 };
 
-export const KineticCaptions: React.FC<{captions: KCaption[]; themeAt: (ms: number) => string}> = ({captions, themeAt}) => {
+export const KineticCaptions: React.FC<{captions: KCaption[]; themeAt: (ms: number) => string; scrim?: boolean}> = ({captions, themeAt, scrim}) => {
   const {fps} = useVideoConfig();
   const pages = useMemo(() => paginateK(captions), [captions]);
   return (
@@ -165,7 +167,7 @@ export const KineticCaptions: React.FC<{captions: KCaption[]; themeAt: (ms: numb
         const dur = Math.max(1, Math.round((endMs / 1000) * fps) - from);
         return (
           <Sequence key={i} from={Math.max(0, from)} durationInFrames={dur} layout="none">
-            <ThemedPage page={page} fromFrame={Math.max(0, from)} themeAt={themeAt} />
+            <ThemedPage page={page} fromFrame={Math.max(0, from)} themeAt={themeAt} scrim={scrim} />
           </Sequence>
         );
       })}

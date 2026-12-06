@@ -337,6 +337,8 @@ def main():
         timeline["header"] = sb["header"]
     if sb.get("captionY"):
         timeline["captionY"] = sb["captionY"]
+    if sb.get("captionScrim"):
+        timeline["captionScrim"] = True
 
     audio = next((p for p in [ep / "voice.mp3", ep / "voice.wav"] if p.is_file()), None)
     if not audio:

@@ -31,6 +31,7 @@ export type Timeline = {
   sfx?: {name: string; from: number; durationInFrames: number; volume?: number; loop?: boolean}[];
   captionStyle?: 'kinetic' | 'band' | 'pill' | 'none';
   captionY?: number;
+  captionScrim?: boolean;
   header?: Header;
   chapters?: Chapter[];
   captions: KCaption[];
@@ -66,7 +67,7 @@ export const Reel: React.FC<{timeline: Timeline}> = ({timeline}) => {
           </Sequence>
         );
       })}
-      {style === 'kinetic' ? <KineticCaptions captions={timeline.captions} themeAt={themeAt} /> : null}
+      {style === 'kinetic' ? <KineticCaptions captions={timeline.captions} themeAt={themeAt} scrim={timeline.captionScrim} /> : null}
       {style === 'band' ? <Captions captions={timeline.captions} /> : null}
       {style === 'pill' ? <PillCaptions captions={timeline.captions} y={timeline.captionY} /> : null}
       {timeline.chapters && timeline.chapters.length ? <ChapterBar header={timeline.header} chapters={timeline.chapters} durationInFrames={timeline.durationInFrames} /> : null}

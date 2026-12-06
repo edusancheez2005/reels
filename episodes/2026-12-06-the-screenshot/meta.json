@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-06-the-screenshot",
+ "channel": "crypto",
+ "topic": "Skit: the screenshot \u2014 SparkCat (Kaspersky, 5 Feb 2025): apps on the App Store and Google Play read photo galleries with OCR for crypto recovery phrases and sent matching photos to attackers; over 242,000 Google Play downloads; first found in the food delivery app ComeCome, which asked for photo access in its support chat; new variant April 2026; step: write the words on paper, delete every photo of them (spy-thriller, polite-villain)",
+ "produced_at": "2026-12-06T04:58:25+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-the-screenshot.mp4",
+ "posted": false,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-the-screenshot-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-the-screenshot-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-06-the-screenshot-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "genre": "spy-thriller",
+ "bit": "polite-villain",
+ "topic_origin": "backlog/skits.md \"The screenshot\" (no plan row for Sun 6 Dec; rota Sunday = crypto; trend scout's old-bitcoin-moving story failed the breaking bar)"
+}

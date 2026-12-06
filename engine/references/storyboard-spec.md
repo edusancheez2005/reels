@@ -26,6 +26,7 @@
 | `tail` | Seconds held after the last word (default 0.5). ~0.9 gives the ending room. |
 | `emphasis` | Phrases whose caption words get the selection box (all occurrences). Consecutive words share one box. |
 | `captionStyle` | `"kinetic"` (in-frame phrase at the top), `"pill"` (small dark pill near the bottom, words light up as spoken, emphasis in the accent colour: the breakdown look), `"band"` (v1 bottom captions) or `"none"`. `captionY` moves the pill (default 1330). |
+| `captionScrim` | `true` puts a soft dark (or, on light scenes, white) panel behind each kinetic caption page. Use it when 3D sets put bright, busy detail (photo walls, signs) behind the caption band at y ≈ 250 (6 Dec 2026: the-screenshot failed review on unreadable captions over a tile wall). |
 | `header` | `{"title", "date"}`: fixed line at the top of every frame, e.g. `{"title": "THE $6.3B BINANCE HACK", "date": "29 OCT 2026"}`. |
 | `chapters` | `[{"anchor", "label"}]`, 4–6 one-word labels: the chapter bar under the header, with a dot that travels as the story goes (Edu, 30 Oct 2026, after watcher.guru's Binance reel). Not a "timeline" in the Ruler sense. |
 | `defs` | Shared props, used by a scene with `"props": {"$use": "<key>", ...overrides}`. One Iso3D world defined once, used by several scenes. |
