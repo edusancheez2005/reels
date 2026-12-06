@@ -1,0 +1,5 @@
+Sources:
+Kaspersky press release, SparkCat in the App Store and Google Play (5 Feb 2025): https://kaspersky.com/about/press-releases/kaspersky-discovers-new-crypto-stealing-trojan-in-appstore-and-google-play
+Kaspersky blog, how SparkCat reads photos and the ComeCome app (Feb 2025): https://www.kaspersky.com/blog/ios-android-ocr-stealer-sparkcat/52980/
+The Hacker News, SparkCat uses OCR to steal recovery phrases (Feb 2025): https://thehackernews.com/2025/02/sparkcat-malware-uses-ocr-to-extract.html
+Kaspersky press release, new SparkCat variant in both stores (2 Apr 2026): https://www.kaspersky.com/about/press-releases/kaspersky-discovers-new-sparkcat-variant-bypassing-app-store-and-google-play-security
