@@ -1,0 +1,981 @@
+[
+ {
+  "text": "A",
+  "startMs": 80,
+  "endMs": 254,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fake",
+  "startMs": 260,
+  "endMs": 540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " livestream",
+  "startMs": 540,
+  "endMs": 1180,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " promised",
+  "startMs": 1180,
+  "endMs": 1707,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 1720,
+  "endMs": 1880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " double",
+  "startMs": 1880,
+  "endMs": 2220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " people's",
+  "startMs": 2220,
+  "endMs": 2690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto.",
+  "startMs": 2690,
+  "endMs": 3160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " One",
+  "startMs": 3385,
+  "endMs": 3643,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto",
+  "startMs": 3645,
+  "endMs": 4158,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " app",
+  "startMs": 4235,
+  "endMs": 4351,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " blocked",
+  "startMs": 4355,
+  "endMs": 4801,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " four",
+  "startMs": 4805,
+  "endMs": 5015,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 5015,
+  "endMs": 5510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 5555,
+  "endMs": 5895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 5895,
+  "endMs": 6347,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 6355,
+  "endMs": 6797,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 6805,
+  "endMs": 6925,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 6925,
+  "endMs": 7055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Welcome",
+  "startMs": 7280,
+  "endMs": 7723,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 7780,
+  "endMs": 7913,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Double",
+  "startMs": 7920,
+  "endMs": 8293,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It.",
+  "startMs": 8300,
+  "endMs": 8420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Tonight's",
+  "startMs": 8645,
+  "endMs": 9115,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " host:",
+  "startMs": 9115,
+  "endMs": 9512,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 9765,
+  "endMs": 9835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " famous",
+  "startMs": 9835,
+  "endMs": 10379,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tech",
+  "startMs": 10385,
+  "endMs": 10627,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " boss.",
+  "startMs": 10635,
+  "endMs": 10875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Well,",
+  "startMs": 11100,
+  "endMs": 11316,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 11530,
+  "endMs": 11690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " computer-made",
+  "startMs": 11690,
+  "endMs": 12503,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " copy",
+  "startMs": 12540,
+  "endMs": 12827,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 12830,
+  "endMs": 12934,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 12940,
+  "endMs": 13150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " face.",
+  "startMs": 13150,
+  "endMs": 13420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 13645,
+  "endMs": 13755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rules:",
+  "startMs": 13755,
+  "endMs": 14098,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " scan",
+  "startMs": 14325,
+  "endMs": 14605,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 14605,
+  "endMs": 14675,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " QR",
+  "startMs": 14675,
+  "endMs": 15165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " code,",
+  "startMs": 15165,
+  "endMs": 15513,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " send",
+  "startMs": 15745,
+  "endMs": 16023,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto,",
+  "startMs": 16025,
+  "endMs": 16476,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " get",
+  "startMs": 16755,
+  "endMs": 16929,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " double",
+  "startMs": 16945,
+  "endMs": 17269,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " back.",
+  "startMs": 17285,
+  "endMs": 17495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Half",
+  "startMs": 17720,
+  "endMs": 17956,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 17960,
+  "endMs": 18110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 18110,
+  "endMs": 18547,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " watching.",
+  "startMs": 18670,
+  "endMs": 19020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Our",
+  "startMs": 19245,
+  "endMs": 19385,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " contestant",
+  "startMs": 19385,
+  "endMs": 20065,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " types",
+  "startMs": 20065,
+  "endMs": 20365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 20365,
+  "endMs": 20565,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 20565,
+  "endMs": 20785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " savings.",
+  "startMs": 20845,
+  "endMs": 21225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " And",
+  "startMs": 21450,
+  "endMs": 21694,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Mum's.",
+  "startMs": 21740,
+  "endMs": 22100,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Bonus",
+  "startMs": 22925,
+  "endMs": 23395,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " round!",
+  "startMs": 23395,
+  "endMs": 23895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " His",
+  "startMs": 24120,
+  "endMs": 24330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " app",
+  "startMs": 24330,
+  "endMs": 24569,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " freezes",
+  "startMs": 24570,
+  "endMs": 25050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 25050,
+  "endMs": 25180,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money.",
+  "startMs": 25180,
+  "endMs": 25530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Its",
+  "startMs": 25755,
+  "endMs": 25935,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " robot",
+  "startMs": 25935,
+  "endMs": 26425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 26425,
+  "endMs": 26670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 26675,
+  "endMs": 26975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " questions.",
+  "startMs": 26975,
+  "endMs": 27585,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Why",
+  "startMs": 27810,
+  "endMs": 28022,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " would",
+  "startMs": 28090,
+  "endMs": 28234,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 28240,
+  "endMs": 28393,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " billionaire",
+  "startMs": 28400,
+  "endMs": 28920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " need",
+  "startMs": 28920,
+  "endMs": 29187,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 29200,
+  "endMs": 29320,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto?",
+  "startMs": 29320,
+  "endMs": 29770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Generosity.",
+  "startMs": 30025,
+  "endMs": 30855,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Why",
+  "startMs": 31080,
+  "endMs": 31331,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " does",
+  "startMs": 31370,
+  "endMs": 31580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 31580,
+  "endMs": 31708,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " offer",
+  "startMs": 31710,
+  "endMs": 31950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " end",
+  "startMs": 31950,
+  "endMs": 32210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tonight?",
+  "startMs": 32260,
+  "endMs": 32650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Exclusivity.",
+  "startMs": 32905,
+  "endMs": 33785,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Once",
+  "startMs": 34010,
+  "endMs": 34250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 34250,
+  "endMs": 34350,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sent,",
+  "startMs": 34350,
+  "endMs": 34652,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 34840,
+  "endMs": 35047,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 35050,
+  "endMs": 35245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " undo",
+  "startMs": 35250,
+  "endMs": 35540,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it?",
+  "startMs": 35540,
+  "endMs": 35640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 36595,
+  "endMs": 36725,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " host?",
+  "startMs": 36725,
+  "endMs": 37205,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " The",
+  "startMs": 37460,
+  "endMs": 37607,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " host",
+  "startMs": 37610,
+  "endMs": 38047,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 38050,
+  "endMs": 38170,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " software.",
+  "startMs": 38170,
+  "endMs": 38780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 39005,
+  "endMs": 39315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " refunds.",
+  "startMs": 39315,
+  "endMs": 39995,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 41020,
+  "endMs": 41147,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " happened",
+  "startMs": 41150,
+  "endMs": 41590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 41590,
+  "endMs": 41780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " YouTube",
+  "startMs": 41780,
+  "endMs": 42295,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 42300,
+  "endMs": 42486,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " November",
+  "startMs": 42490,
+  "endMs": 43030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 43030,
+  "endMs": 43500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-six.",
+  "startMs": 43500,
+  "endMs": 44270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Coinbase's",
+  "startMs": 44495,
+  "endMs": 45225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " AI",
+  "startMs": 45225,
+  "endMs": 45625,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " held",
+  "startMs": 45625,
+  "endMs": 45955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " back",
+  "startMs": 45955,
+  "endMs": 46224,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " four",
+  "startMs": 46225,
+  "endMs": 46556,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 46595,
+  "endMs": 46915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seven",
+  "startMs": 46915,
+  "endMs": 47354,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 47355,
+  "endMs": 47715,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 47715,
+  "endMs": 48285,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Our",
+  "startMs": 48510,
+  "endMs": 48753,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " contestant",
+  "startMs": 48820,
+  "endMs": 49423,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " goes",
+  "startMs": 49430,
+  "endMs": 49727,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " home",
+  "startMs": 49730,
+  "endMs": 50030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " with",
+  "startMs": 50030,
+  "endMs": 50214,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tonight's",
+  "startMs": 50220,
+  "endMs": 50700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " prize:",
+  "startMs": 50700,
+  "endMs": 51066,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 51210,
+  "endMs": 51553,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " savings.",
+  "startMs": 51560,
+  "endMs": 52040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " And",
+  "startMs": 52265,
+  "endMs": 52495,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Mum's.",
+  "startMs": 52495,
+  "endMs": 53005,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nobody",
+  "startMs": 53230,
+  "endMs": 53770,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " doubles",
+  "startMs": 53770,
+  "endMs": 54196,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 54200,
+  "endMs": 54370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto.",
+  "startMs": 54370,
+  "endMs": 54860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Never",
+  "startMs": 55085,
+  "endMs": 55355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " send",
+  "startMs": 55355,
+  "endMs": 55711,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money",
+  "startMs": 55715,
+  "endMs": 56024,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 56065,
+  "endMs": 56212,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " get",
+  "startMs": 56215,
+  "endMs": 56415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money.",
+  "startMs": 56415,
+  "endMs": 56775,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
