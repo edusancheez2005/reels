@@ -1,15 +1,28 @@
 {
-  "id": "2026-12-07-double-it",
-  "channel": "crypto",
-  "topic": "Skit: double it \u2014 a fake YouTube livestream (Nov 2026) showed a computer-made copy of a famous tech boss at a car company's demo, a QR code and a promise to send back double any crypto; 500,000+ watched; in about two hours hundreds of Coinbase customers tried to send millions; Coinbase's AI agent questioned them and blocked about 91% of attempted transfers, about $4.7M; nobody was hacked; step: nobody doubles your crypto, never send money to get money (game-show, red-flags-as-perks)",
-  "produced_at": "2026-12-07T04:43:31+00:00",
-  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it.mp4",
-  "posted": false,
-  "story_urls": [
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it-story_1.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it-story_2.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it-story_3.jpg"
-  ],
-  "format": "skit",
-  "topic_source": "plan"
+ "id": "2026-12-07-double-it",
+ "channel": "crypto",
+ "topic": "Skit: double it \u2014 a fake YouTube livestream (Nov 2026) showed a computer-made copy of a famous tech boss at a car company's demo, a QR code and a promise to send back double any crypto; 500,000+ watched; in about two hours hundreds of Coinbase customers tried to send millions; Coinbase's AI agent questioned them and blocked about 91% of attempted transfers, about $4.7M; nobody was hacked; step: nobody doubles your crypto, never send money to get money (game-show, red-flags-as-perks)",
+ "produced_at": "2026-12-07T04:43:31+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it.mp4",
+ "posted": true,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-07-double-it-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "auto_posted": true,
+ "posted_at": "2026-12-07T04:47:40+00:00",
+ "genre": "game-show",
+ "bit": "red-flags-as-perks",
+ "topic_origin": "backlog/skits.md \"The free money\" (no plan row for Mon 7 Dec; rota Monday = crypto; trend scout's BN254/Tornado Cash warning failed the breaking bar)",
+ "instagram_media_id": "18168962182492645",
+ "sources_comment_id": "18122550877778455",
+ "story_media_ids": [
+  "18120310550607564",
+  "18045913289837632",
+  "18122271019790966"
+ ],
+ "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no giveaway/doubling reel in the last 7 days"
 }

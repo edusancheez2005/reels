@@ -1,0 +1,5 @@
+Sources:
+BleepingComputer, Coinbase blocks $4.7 million in transfers to deepfake giveaway livestream (18 Nov 2026): https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/
+The Block, Coinbase AI defense blocks $4.7 million (17 Nov 2026): https://www.theblock.co/news/defi/2026-11-17-coinbase-ai-defense-deepfake-elon-musk-442918
+Coin Edition, Coinbase stops $4.7 million scam using a fake Tesla demo (19 Nov 2026): https://coinedition.com/coinbase-stops-4-7-million-scam-using-fake-elon-musk-and-tesla-demo/
+FTC Data Spotlight, crypto giveaway scams (May 2021): https://www.ftc.gov/system/files/attachments/blog_posts/Cryptocurrency%20buzz%20drives%20record%20investment%20scam%20losses/cryptocurrency_spotlight.pdf
