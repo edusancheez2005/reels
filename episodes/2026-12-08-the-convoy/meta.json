@@ -4,7 +4,7 @@
  "topic": "Skit: the convoy \u2014 on 6 Dec 2026 (block 979,022) someone moved 47,581.89 BTC (~$2.19B) in one transfer to a brand-new address for a 111-sat (~5 cent) fee; bitcoin fees pay for space in a block, not the amount; $2.2B in $100 notes weighs ~22 tonnes; step: a percentage fee to send bitcoin is the app's cut, check the fee before you send (mission-briefing, overkill)",
  "produced_at": "2026-12-08T04:49:06+00:00",
  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-08-the-convoy.mp4",
- "posted": false,
+ "posted": true,
  "story_urls": [
   "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-08-the-convoy-story_1.mp4",
   "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-08-the-convoy-story_2.mp4",
@@ -15,5 +15,14 @@
  "genre": "mission-briefing",
  "bit": "overkill",
  "topic_origin": "fresh verified on-chain transfer (sonar rule: fresh event first), told through backlog/sonar.md \"Why moving $300M of bitcoin can cost less than a coffee\" (no plan row for Tue 8 Dec; rota Tuesday = sonar; trend scout's DoorDash breach failed the breaking bar)",
- "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no fee or big-transfer reel in the last 7 days"
+ "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no fee or big-transfer reel in the last 7 days",
+ "auto_posted": true,
+ "posted_at": "2026-12-08T04:53:12+00:00",
+ "instagram_media_id": "18320889106303836",
+ "sources_comment_id": "18294718780295313",
+ "story_media_ids": [
+  "18184786888439368",
+  "18381836185211735",
+  "17983698591131762"
+ ]
 }
