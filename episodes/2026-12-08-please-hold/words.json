@@ -1,0 +1,980 @@
+[
+ {
+  "text": "In",
+  "startMs": 80,
+  "endMs": 277,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 430,
+  "endMs": 800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty,",
+  "startMs": 800,
+  "endMs": 1330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thirty",
+  "startMs": 1590,
+  "endMs": 1988,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 1990,
+  "endMs": 2480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " people",
+  "startMs": 2480,
+  "endMs": 2975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gave",
+  "startMs": 2980,
+  "endMs": 3304,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 3340,
+  "endMs": 3490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Boston",
+  "startMs": 3490,
+  "endMs": 3960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " man",
+  "startMs": 3960,
+  "endMs": 4220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 4220,
+  "endMs": 4620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fifteen",
+  "startMs": 4620,
+  "endMs": 5147,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 5150,
+  "endMs": 5600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 5600,
+  "endMs": 6068,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 6100,
+  "endMs": 6330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " postal",
+  "startMs": 6330,
+  "endMs": 6858,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coupons.",
+  "startMs": 6890,
+  "endMs": 7450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You're",
+  "startMs": 7675,
+  "endMs": 7895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 7895,
+  "endMs": 8192,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 8195,
+  "endMs": 8305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " them.",
+  "startMs": 8305,
+  "endMs": 8635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 8860,
+  "endMs": 9030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " want",
+  "startMs": 9030,
+  "endMs": 9370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " yours",
+  "startMs": 9370,
+  "endMs": 9856,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " back.",
+  "startMs": 9880,
+  "endMs": 10140,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 10365,
+  "endMs": 10555,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 10565,
+  "endMs": 10695,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " caller",
+  "startMs": 10695,
+  "endMs": 11125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thirty",
+  "startMs": 11125,
+  "endMs": 11465,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand.",
+  "startMs": 11465,
+  "endMs": 12015,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " For",
+  "startMs": 12240,
+  "endMs": 12450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fifty",
+  "startMs": 12450,
+  "endMs": 12800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " percent",
+  "startMs": 12800,
+  "endMs": 13230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " profit",
+  "startMs": 13230,
+  "endMs": 13714,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 13750,
+  "endMs": 13840,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forty-five",
+  "startMs": 13840,
+  "endMs": 14599,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " days,",
+  "startMs": 14700,
+  "endMs": 14893,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " press",
+  "startMs": 15100,
+  "endMs": 15340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 15340,
+  "endMs": 15660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " One!",
+  "startMs": 15885,
+  "endMs": 16345,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Press",
+  "startMs": 16570,
+  "endMs": 16860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 16860,
+  "endMs": 17118,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 17140,
+  "endMs": 17360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " how",
+  "startMs": 17360,
+  "endMs": 17606,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 17630,
+  "endMs": 17720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " works:",
+  "startMs": 17720,
+  "endMs": 18093,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " we",
+  "startMs": 18340,
+  "endMs": 18520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 18520,
+  "endMs": 18680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coupons",
+  "startMs": 18680,
+  "endMs": 19310,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cheap",
+  "startMs": 19310,
+  "endMs": 19640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " abroad",
+  "startMs": 19640,
+  "endMs": 20100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 20100,
+  "endMs": 20287,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " swap",
+  "startMs": 20290,
+  "endMs": 20560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " them",
+  "startMs": 20560,
+  "endMs": 20860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " here",
+  "startMs": 20860,
+  "endMs": 21140,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 21140,
+  "endMs": 21360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stamps",
+  "startMs": 21360,
+  "endMs": 21810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " worth",
+  "startMs": 21810,
+  "endMs": 22100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " more.",
+  "startMs": 22100,
+  "endMs": 22420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " To",
+  "startMs": 22645,
+  "endMs": 22805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " see",
+  "startMs": 22805,
+  "endMs": 22995,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 22995,
+  "endMs": 23129,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coupons,",
+  "startMs": 23185,
+  "endMs": 23612,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " press",
+  "startMs": 23835,
+  "endMs": 24085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three.",
+  "startMs": 24085,
+  "endMs": 24365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Three.",
+  "startMs": 24590,
+  "endMs": 25310,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Option",
+  "startMs": 26535,
+  "endMs": 27022,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 27025,
+  "endMs": 27370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 27375,
+  "endMs": 27510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " unavailable.",
+  "startMs": 27565,
+  "endMs": 28345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 28570,
+  "endMs": 28764,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money",
+  "startMs": 28770,
+  "endMs": 29089,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 29090,
+  "endMs": 29190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " important",
+  "startMs": 29190,
+  "endMs": 29910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 29910,
+  "endMs": 30126,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " us.",
+  "startMs": 30130,
+  "endMs": 30320,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 30545,
+  "endMs": 30635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 30635,
+  "endMs": 30781,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " currently",
+  "startMs": 30795,
+  "endMs": 31365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " paying",
+  "startMs": 31365,
+  "endMs": 31723,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " caller",
+  "startMs": 31725,
+  "endMs": 32075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " number",
+  "startMs": 32075,
+  "endMs": 32429,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 32475,
+  "endMs": 32665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Again!",
+  "startMs": 32890,
+  "endMs": 33420,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Please",
+  "startMs": 33645,
+  "endMs": 33975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " enjoy",
+  "startMs": 33975,
+  "endMs": 34438,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 34495,
+  "endMs": 34615,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " free",
+  "startMs": 34615,
+  "endMs": 34875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sandwich.",
+  "startMs": 34875,
+  "endMs": 35475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Any",
+  "startMs": 35700,
+  "endMs": 35973,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " mustard?",
+  "startMs": 35990,
+  "endMs": 36450,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " This",
+  "startMs": 36705,
+  "endMs": 36955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " call",
+  "startMs": 36955,
+  "endMs": 37277,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " may",
+  "startMs": 37295,
+  "endMs": 37525,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 37525,
+  "endMs": 37765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " recorded",
+  "startMs": 37765,
+  "endMs": 38420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 38425,
+  "endMs": 38547,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " evidence.",
+  "startMs": 38595,
+  "endMs": 39055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 39880,
+  "endMs": 40000,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " call",
+  "startMs": 40000,
+  "endMs": 40397,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 40400,
+  "endMs": 40545,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " invented.",
+  "startMs": 40550,
+  "endMs": 41210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 41435,
+  "endMs": 41575,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " offer",
+  "startMs": 41575,
+  "endMs": 41855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 41855,
+  "endMs": 42082,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 42085,
+  "endMs": 42225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sandwiches",
+  "startMs": 42225,
+  "endMs": 43015,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 43015,
+  "endMs": 43233,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real.",
+  "startMs": 43235,
+  "endMs": 43665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Charles",
+  "startMs": 43890,
+  "endMs": 44330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ponzi",
+  "startMs": 44330,
+  "endMs": 44818,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pleaded",
+  "startMs": 44820,
+  "endMs": 45313,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " guilty",
+  "startMs": 45340,
+  "endMs": 45630,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 45630,
+  "endMs": 45870,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mail",
+  "startMs": 45870,
+  "endMs": 46110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fraud.",
+  "startMs": 46110,
+  "endMs": 46550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " His",
+  "startMs": 46775,
+  "endMs": 46965,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " biographer",
+  "startMs": 46965,
+  "endMs": 47765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 47775,
+  "endMs": 47975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 47975,
+  "endMs": 48125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " audit",
+  "startMs": 48125,
+  "endMs": 48485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " found",
+  "startMs": 48485,
+  "endMs": 48915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty-one",
+  "startMs": 48915,
+  "endMs": 49675,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 49675,
+  "endMs": 50135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 50135,
+  "endMs": 50225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coupons.",
+  "startMs": 50225,
+  "endMs": 50865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " If",
+  "startMs": 51090,
+  "endMs": 51209,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 51210,
+  "endMs": 51328,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " profit",
+  "startMs": 51330,
+  "endMs": 51803,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " isn't",
+  "startMs": 51810,
+  "endMs": 52160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 52160,
+  "endMs": 52398,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 52400,
+  "endMs": 52470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " product,",
+  "startMs": 52470,
+  "endMs": 53052,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it's",
+  "startMs": 53240,
+  "endMs": 53450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 53450,
+  "endMs": 53587,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " next",
+  "startMs": 53690,
+  "endMs": 53900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " caller.",
+  "startMs": 53900,
+  "endMs": 54300,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Please",
+  "startMs": 54525,
+  "endMs": 54915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hold.",
+  "startMs": 54915,
+  "endMs": 55395,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
