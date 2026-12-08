@@ -4,12 +4,23 @@
   "topic": "Please hold: Charles Ponzi and the postal coupons, Boston, 1920 (backlog: The stamp)",
   "produced_at": "2026-12-08T18:09:34+00:00",
   "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-08-please-hold.mp4",
-  "posted": false,
+  "posted": true,
   "story_urls": [
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-08-please-hold-story_1.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-08-please-hold-story_2.mp4",
     "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-08-please-hold-story_3.jpg"
   ],
   "format": "skit",
-  "topic_source": "plan"
+  "topic_source": "plan",
+  "auto_posted": true,
+  "posted_at": "2026-12-08T18:14:22Z",
+  "genre": "call-centre",
+  "bit": "phone-menu",
+  "instagram_media_id": "18120640151079950",
+  "sources_comment_id": "18457563535123760",
+  "story_media_ids": [
+    "18000569757022222",
+    "17899332135617175",
+    "18020004467970644"
+  ]
 }
