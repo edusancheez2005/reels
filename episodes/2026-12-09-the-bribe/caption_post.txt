@@ -1,0 +1,7 @@
+In August 2010, one payment turned half a bitcoin into 184 billion bitcoin. Only 21 million can ever exist.
+The fix was a software update. Update your wallet app today.
+A bug in the check that money out can't be more than money in: the two amounts were so big the total wrapped round to a minus number, so the check passed. Developer Jeff Garzik spotted it on the Bitcoin forum that evening, a fix came within five hours, and by the next morning the payment had been erased from the chain. Nobody knows who sent it.
+The suit guy and his friend are made up, and so is the yacht. The numbers are real.
+Follow for crypto, explained simply.
+Not financial advice.
+#Bitcoin #Crypto #CryptoExplained #CryptoHistory #CryptoForBeginners

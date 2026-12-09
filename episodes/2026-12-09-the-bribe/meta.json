@@ -4,7 +4,7 @@
  "topic": "Skit: the bribe \u2014 the 2010 value overflow bug: one payment turned 0.5 BTC into 184,467,440,737 BTC (92.2B to each of two addresses) in block 74,638 on 15 Aug 2010; the check summed outputs and wrapped to a negative total; Jeff Garzik spotted it that evening, a fix (0.3.10) came within five hours, and by the next morning the good chain had erased it; step: the fix was an update, update your wallet app (lottery-win, argues-back)",
  "produced_at": "2026-12-09T04:56:34+00:00",
  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-09-the-bribe.mp4",
- "posted": false,
+ "posted": true,
  "story_urls": [
   "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-09-the-bribe-story_1.mp4",
   "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-09-the-bribe-story_2.mp4",
@@ -14,5 +14,15 @@
  "topic_source": "plan",
  "genre": "lottery-win",
  "bit": "argues-back",
- "topic_origin": "backlog/skits.md \"The bank error\" (no plan row for Wed 9 Dec; rota Wednesday = crypto; trend scout's AI/ECC-weakness story is a continuation of 3 Dec's \"The warning\": fails the \u00a70b bar)"
+ "topic_origin": "backlog/skits.md \"The bank error\" (no plan row for Wed 9 Dec; rota Wednesday = crypto; trend scout's AI/ECC-weakness story is a continuation of 3 Dec's \"The warning\": fails the \u00a70b bar)",
+ "auto_posted": true,
+ "posted_at": "2026-12-09T05:01:10+00:00",
+ "instagram_media_id": "18124962056073381",
+ "sources_comment_id": "18047366588650797",
+ "story_media_ids": [
+  "18353066449284339",
+  "18112354166186453",
+  "18400484356163839"
+ ],
+ "live_check": "Windsor reads paused (free plan, 2 accounts connected); duplicate check done against the repo after git pull: no overflow-bug reel in the last 7 days (the explainer ran 1 Nov)"
 }

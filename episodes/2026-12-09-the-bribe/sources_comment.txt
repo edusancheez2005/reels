@@ -1,0 +1,5 @@
+Sources:
+Bitcoin Wiki, "Value overflow incident" (CVE-2010-5139): https://en.bitcoin.it/wiki/CVE-2010-5139
+Jeff Garzik, "Strange block 74638", Bitcoin Forum, 15 Aug 2010: https://bitcointalk.org/index.php?topic=822
+"overflow bug SERIOUS" thread, with Satoshi's patch notes, Bitcoin Forum, 15 Aug 2010: https://bitcointalk.org/index.php?topic=823
+Decrypt, "The Day Someone Created 184 Billion Bitcoin" (26 Aug 2020): https://decrypt.co/39750/184-billion-bitcoin-anonymous-creator
