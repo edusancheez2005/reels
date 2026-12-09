@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-09-the-bribe",
+ "channel": "crypto",
+ "topic": "Skit: the bribe \u2014 the 2010 value overflow bug: one payment turned 0.5 BTC into 184,467,440,737 BTC (92.2B to each of two addresses) in block 74,638 on 15 Aug 2010; the check summed outputs and wrapped to a negative total; Jeff Garzik spotted it that evening, a fix (0.3.10) came within five hours, and by the next morning the good chain had erased it; step: the fix was an update, update your wallet app (lottery-win, argues-back)",
+ "produced_at": "2026-12-09T04:56:34+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-09-the-bribe.mp4",
+ "posted": false,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-09-the-bribe-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-09-the-bribe-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-09-the-bribe-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "genre": "lottery-win",
+ "bit": "argues-back",
+ "topic_origin": "backlog/skits.md \"The bank error\" (no plan row for Wed 9 Dec; rota Wednesday = crypto; trend scout's AI/ECC-weakness story is a continuation of 3 Dec's \"The warning\": fails the \u00a70b bar)"
+}

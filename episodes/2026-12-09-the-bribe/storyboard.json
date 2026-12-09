@@ -1,0 +1,8111 @@
+{
+ "slug": "the-bribe",
+ "format": "skit",
+ "genre": "lottery-win",
+ "bit": "argues-back",
+ "topic_source": "plan",
+ "theme": "dark",
+ "tail": 1.8,
+ "captionScrim": true,
+ "emphasis": [
+  "half a bitcoin",
+  "one hundred and eighty-four billion bitcoin.",
+  "Congratulations.",
+  "two wallets.",
+  "Yacht's booked.",
+  "twenty-one million",
+  "nine thousand times",
+  "Ten billion.",
+  "No.",
+  "more than you put in.",
+  "a minus number.",
+  "Check passed.",
+  "Twenty billion.",
+  "Jeff Garzik",
+  "quite strange.",
+  "Delete that.",
+  "five hours,",
+  "erase your payment.",
+  "August twenty ten.",
+  "Deal.",
+  "Update your wallet app"
+ ],
+ "scenes": [
+  {
+   "anchor": {
+    "word": 0
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 0
+    },
+    {
+     "word": 6
+    },
+    {
+     "word": 13
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.35,
+       1.45,
+       4.6
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.2975,
+       1.45,
+       3.8999999999999995
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": 0,
+      "dur": 150
+     }
+    ],
+    "actions": [
+     "label:0+suit:type",
+     "cam",
+     "suit:proud"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "win",
+    "screenTurn": 3.141592653589793,
+    "tags": [
+     {
+      "text": "184 BILLION BTC",
+      "x": 520,
+      "y": 560,
+      "size": 66,
+      "pill": true,
+      "tone": "good"
+     }
+    ]
+   },
+   "long": true
+  },
+  {
+   "anchor": {
+    "word": 16
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 16
+    },
+    {
+     "word": 19
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.3,
+       1.52,
+       2.35
+      ],
+      "look": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 30,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.285,
+       1.52,
+       2.15
+      ],
+      "look": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 30,
+      "beat": 0,
+      "dur": 50
+     }
+    ],
+    "actions": [
+     "suit:proud",
+     "suit:cheer"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "win",
+    "screenTurn": 3.141592653589793
+   },
+   "sfx": [
+    {
+     "name": "applause",
+     "beat": 1,
+     "offset": 0.5,
+     "gain": 0.3,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "anchor": {
+    "word": 20
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 20
+    },
+    {
+     "word": 25
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.3
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.0
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": 0,
+      "dur": 60
+     }
+    ],
+    "actions": [
+     "screen:two",
+     "cam"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "two",
+    "screenTurn": 3.141592653589793
+   }
+  },
+  {
+   "anchor": {
+    "word": 27,
+    "plus": -0.15
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 27,
+     "plus": -0.15
+    },
+    {
+     "word": 28,
+     "at": "end",
+     "plus": 0.1
+    }
+   ],
+   "theme": "light",
+   "props": {
+    "set": "studio",
+    "mood": "teal",
+    "backdrop": "sky",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       30.0,
+       0.0,
+       1.5
+      ],
+      "size": [
+       14,
+       0.06,
+       3.0
+      ],
+      "color": "#a07a4c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       24.0,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       25.1,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       26.2,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       27.3,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       28.4,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       29.5,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.6,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       31.700000000000003,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       32.8,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       33.9,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       35.0,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       36.1,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.0,
+       0.008,
+       -99
+      ],
+      "size": [
+       300,
+       0.012,
+       198
+      ],
+      "color": "#2d9ccf"
+     },
+     {
+      "shape": "box",
+      "at": [
+       23.0,
+       0.02,
+       -1.5
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       25.1,
+       0.02,
+       -3.7
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       27.2,
+       0.02,
+       -5.9
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       29.3,
+       0.02,
+       -1.5
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       31.4,
+       0.02,
+       -3.7
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       33.5,
+       0.02,
+       -5.9
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       35.6,
+       0.02,
+       -1.5
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       37.7,
+       0.02,
+       -3.7
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       28.4,
+       0.5,
+       0.1
+      ],
+      "size": [
+       0.08,
+       1.1
+      ],
+      "color": "#6b4a2b"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       32.2,
+       0.5,
+       0.1
+      ],
+      "size": [
+       0.08,
+       1.1
+      ],
+      "color": "#6b4a2b"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.9,
+       0.45,
+       -11.0
+      ],
+      "size": [
+       6.4,
+       1.1,
+       1.9
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       34.449999999999996,
+       0.45,
+       -11.0
+      ],
+      "size": [
+       0.95,
+       1.4
+      ],
+      "color": "#ffffff",
+      "rot": [
+       0,
+       0,
+       -90
+      ]
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.9,
+       0.12,
+       -10.04
+      ],
+      "size": [
+       6.4,
+       0.18,
+       0.02
+      ],
+      "color": "#1f3b73"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.5,
+       1.35,
+       -11.0
+      ],
+      "size": [
+       4.0,
+       0.7,
+       1.6
+      ],
+      "color": "#f4f6f8"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.5,
+       1.35,
+       -10.19
+      ],
+      "size": [
+       3.8,
+       0.28,
+       0.02
+      ],
+      "color": "#1a2333",
+      "glow": 0.2
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.099999999999998,
+       1.95,
+       -11.0
+      ],
+      "size": [
+       2.4,
+       0.5,
+       1.4
+      ],
+      "color": "#f4f6f8"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.099999999999998,
+       1.95,
+       -10.29
+      ],
+      "size": [
+       2.2,
+       0.22,
+       0.02
+      ],
+      "color": "#1a2333",
+      "glow": 0.2
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       30.299999999999997,
+       2.5,
+       -11.0
+      ],
+      "size": [
+       0.04,
+       0.6
+      ],
+      "color": "#cfd5dd"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       30.299999999999997,
+       2.85,
+       -11.0
+      ],
+      "size": [
+       0.14
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       27.65,
+       1.2,
+       -11.0
+      ],
+      "size": [
+       0.03,
+       0.6,
+       0.03
+      ],
+      "color": "#cfd5dd"
+     },
+     {
+      "shape": "box",
+      "at": [
+       27.65,
+       1.45,
+       -10.85
+      ],
+      "size": [
+       0.02,
+       0.25,
+       0.35
+      ],
+      "color": "#e34b4b"
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       30.15,
+       2.0,
+       6.4
+      ],
+      "look": [
+       30.2,
+       1.2,
+       -3.0
+      ],
+      "fov": 44,
+      "beat": -1
+     },
+     {
+      "pos": [
+       30.154999999999998,
+       2.0,
+       6.0
+      ],
+      "look": [
+       30.2,
+       1.2,
+       -3.0
+      ],
+      "fov": 44,
+      "beat": 0,
+      "dur": 50
+     }
+    ],
+    "actions": [
+     "stonks:phone+stonks:talk:1.0",
+     "stonks:proud"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       28.6,
+       0.06,
+       1.0
+      ],
+      "yaw": 0.4,
+      "pose": "relax",
+      "hidden": true
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       29.85,
+       0.06,
+       1.7
+      ],
+      "yaw": 0.15,
+      "pose": "phone"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "cash",
+     "beat": 1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "anchor": {
+    "word": 29
+   },
+   "component": "Actor3D",
+   "transition": "whip",
+   "moving": true,
+   "beats": [
+    {
+     "word": 29
+    },
+    {
+     "word": 36
+    },
+    {
+     "word": 41
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.3
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.0
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": 0,
+      "dur": 110
+     }
+    ],
+    "actions": [
+     "screen:limit",
+     "screen:times",
+     "suit:genius"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "limit",
+    "screenTurn": 3.141592653589793
+   },
+   "long": true
+  },
+  {
+   "anchor": {
+    "word": 43,
+    "plus": -0.15
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 43,
+     "plus": -0.15
+    },
+    {
+     "word": 44
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -0.15,
+       1.55,
+       2.4
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": -1
+     },
+     {
+      "pos": [
+       -0.14625,
+       1.55,
+       2.25
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": 0,
+      "dur": 50
+     }
+    ],
+    "actions": [
+     "suit:point+suit:talk:2.0",
+     "suit:point"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "times",
+    "screenTurn": 3.141592653589793
+   }
+  },
+  {
+   "anchor": {
+    "word": 46
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 46
+    },
+    {
+     "word": 47
+    },
+    {
+     "word": 57
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.3
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.0
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": 0,
+      "dur": 90
+     }
+    ],
+    "actions": [
+     "suit:slump",
+     "screen:rule",
+     "cam"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "times",
+    "screenTurn": 3.141592653589793
+   },
+   "sfx": [
+    {
+     "name": "buzzer",
+     "beat": 0,
+     "offset": 0.25,
+     "gain": 0.22
+    }
+   ],
+   "long": true
+  },
+  {
+   "anchor": {
+    "word": 58
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 58
+    },
+    {
+     "word": 66
+    },
+    {
+     "word": 71
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.3
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.0,
+       1.12,
+       2.9
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": 0,
+      "dur": 120
+     }
+    ],
+    "actions": [
+     "screen:sum",
+     "cam",
+     "screen:minus+shake"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "sum",
+    "screenTurn": 3.141592653589793
+   },
+   "long": true
+  },
+  {
+   "anchor": {
+    "word": 73
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 73
+    },
+    {
+     "word": 80
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.35,
+       1.45,
+       4.6
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.31999999999999995,
+       1.45,
+       4.199999999999999
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": 0,
+      "dur": 70
+     }
+    ],
+    "actions": [
+     "suit:think",
+     "screen:pass+stamp"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "minus",
+    "screenTurn": 3.141592653589793,
+    "stamp": {
+     "text": "PASSED",
+     "x": 540,
+     "y": 1440,
+     "size": 150,
+     "tone": "good",
+     "rot": -6
+    }
+   }
+  },
+  {
+   "anchor": {
+    "word": 82,
+    "plus": -0.12
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 82,
+     "plus": -0.12
+    },
+    {
+     "word": 83,
+     "at": "end",
+     "plus": 0.15
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -0.15,
+       1.55,
+       2.4
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": -1
+     },
+     {
+      "pos": [
+       -0.145,
+       1.55,
+       2.1999999999999997
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": 0,
+      "dur": 60
+     }
+    ],
+    "actions": [
+     "suit:point+suit:talk:1.0",
+     "suit:beg"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "pass",
+    "screenTurn": 3.141592653589793
+   },
+   "sfx": [
+    {
+     "name": "crickets",
+     "beat": 1,
+     "gain": 0.35,
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "anchor": {
+    "word": 84
+   },
+   "component": "Shot",
+   "theme": "light",
+   "transition": "zoom",
+   "beats": [
+    {
+     "word": 84
+    },
+    {
+     "word": 87
+    }
+   ],
+   "props": {
+    "src": "garzik-post.png",
+    "chrome": "browser",
+    "width": 940,
+    "url": "bitcointalk.org/index.php?topic=822",
+    "source": "Bitcoin Forum, 15 Aug 2010",
+    "cam": [
+     {
+      "x": 0.3,
+      "y": 0.18,
+      "zoom": 1.4
+     },
+     {
+      "x": 0.35,
+      "y": 0.2,
+      "zoom": 1.7
+     }
+    ],
+    "marks": [
+     {
+      "beat": 1,
+      "kind": "box",
+      "x": 300,
+      "y": 222,
+      "w": 320,
+      "h": 62
+     }
+    ]
+   }
+  },
+  {
+   "anchor": {
+    "word": 90
+   },
+   "component": "Shot",
+   "theme": "light",
+   "transition": "cut",
+   "beats": [
+    {
+     "word": 90
+    },
+    {
+     "word": 97
+    }
+   ],
+   "props": {
+    "src": "garzik-post.png",
+    "chrome": "browser",
+    "width": 940,
+    "url": "bitcointalk.org/index.php?topic=822",
+    "source": "Bitcoin Forum, 15 Aug 2010",
+    "cam": [
+     {
+      "x": 0.42,
+      "y": 0.3,
+      "zoom": 1.6
+     },
+     {
+      "x": 0.45,
+      "y": 0.31,
+      "zoom": 1.9
+     }
+    ],
+    "marks": [
+     {
+      "beat": 0,
+      "kind": "box",
+      "x": 236,
+      "y": 378,
+      "w": 630,
+      "h": 54
+     }
+    ]
+   }
+  },
+  {
+   "anchor": {
+    "word": 99,
+    "plus": -0.12
+   },
+   "component": "Actor3D",
+   "transition": "whip",
+   "moving": true,
+   "beats": [
+    {
+     "word": 99,
+     "plus": -0.12
+    },
+    {
+     "word": 100
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -0.15,
+       1.55,
+       2.4
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": -1
+     },
+     {
+      "pos": [
+       -0.14625,
+       1.55,
+       2.25
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": 0,
+      "dur": 40
+     }
+    ],
+    "actions": [
+     "suit:panic+suit:talk:0.9",
+     "suit:point"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "pass",
+    "screenTurn": 3.141592653589793
+   }
+  },
+  {
+   "anchor": {
+    "word": 101
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 101
+    },
+    {
+     "word": 106
+    },
+    {
+     "word": 108
+    }
+   ],
+   "theme": "dark",
+   "props": {
+    "set": "desk",
+    "mood": "pink",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#1b2a5c",
+      "glow": 0.5
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "ball",
+      "at": [
+       1.5,
+       2.08,
+       -1.27
+      ],
+      "size": [
+       0.07
+      ],
+      "color": "#fff6d8",
+      "glow": 1
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.0,
+       1.12,
+       3.3
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.0,
+       1.12,
+       2.9499999999999997
+      ],
+      "look": [
+       0.0,
+       1.02,
+       0.7
+      ],
+      "fov": 30,
+      "beat": 0,
+      "dur": 110
+     }
+    ],
+    "actions": [
+     "screen:fix",
+     "cam",
+     "screen:erased+suit:slump"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "fix",
+    "screenTurn": 3.141592653589793
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "beat": 2,
+     "gain": 0.3
+    }
+   ],
+   "long": true
+  },
+  {
+   "anchor": {
+    "word": 111
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 111
+    },
+    {
+     "word": 116
+    }
+   ],
+   "theme": "light",
+   "props": {
+    "set": "studio",
+    "mood": "day",
+    "backdrop": "sky",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       30.0,
+       0.0,
+       1.5
+      ],
+      "size": [
+       14,
+       0.06,
+       3.0
+      ],
+      "color": "#a07a4c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       24.0,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       25.1,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       26.2,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       27.3,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       28.4,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       29.5,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.6,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       31.700000000000003,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       32.8,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       33.9,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       35.0,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       36.1,
+       0.035,
+       1.5
+      ],
+      "size": [
+       0.04,
+       0.01,
+       3.0
+      ],
+      "color": "#7a5a36"
+     },
+     {
+      "shape": "box",
+      "at": [
+       30.0,
+       0.008,
+       -99
+      ],
+      "size": [
+       300,
+       0.012,
+       198
+      ],
+      "color": "#2d9ccf"
+     },
+     {
+      "shape": "box",
+      "at": [
+       23.0,
+       0.02,
+       -1.5
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       25.1,
+       0.02,
+       -3.7
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       27.2,
+       0.02,
+       -5.9
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       29.3,
+       0.02,
+       -1.5
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       31.4,
+       0.02,
+       -3.7
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       33.5,
+       0.02,
+       -5.9
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       35.6,
+       0.02,
+       -1.5
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "box",
+      "at": [
+       37.7,
+       0.02,
+       -3.7
+      ],
+      "size": [
+       0.9,
+       0.01,
+       0.05
+      ],
+      "color": "#bfe9ff",
+      "glow": 0.4
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       28.4,
+       0.5,
+       0.1
+      ],
+      "size": [
+       0.08,
+       1.1
+      ],
+      "color": "#6b4a2b"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       32.2,
+       0.5,
+       0.1
+      ],
+      "size": [
+       0.08,
+       1.1
+      ],
+      "color": "#6b4a2b"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       30.55,
+       0.0,
+       -0.5
+      ],
+      "size": [
+       0.3,
+       0.14
+      ],
+      "color": "#ff7a1a"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       30.55,
+       0.01,
+       -0.5
+      ],
+      "size": [
+       0.15,
+       0.15
+      ],
+      "color": "#2d9ccf"
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       30.15,
+       2.0,
+       6.4
+      ],
+      "look": [
+       30.2,
+       1.2,
+       -3.0
+      ],
+      "fov": 44,
+      "beat": -1
+     },
+     {
+      "pos": [
+       30.154999999999998,
+       2.0,
+       6.0
+      ],
+      "look": [
+       30.2,
+       1.2,
+       -3.0
+      ],
+      "fov": 44,
+      "beat": 0,
+      "dur": 60
+     }
+    ],
+    "actions": [
+     "stonks:phone",
+     "stonks:shrug"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       28.6,
+       0.06,
+       1.0
+      ],
+      "yaw": 0.4,
+      "pose": "relax",
+      "hidden": true
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       29.85,
+       0.06,
+       1.7
+      ],
+      "yaw": 0.15,
+      "pose": "phone"
+     }
+    ],
+    "tags": [
+     {
+      "text": "0.5 BTC",
+      "x": 520,
+      "y": 560,
+      "size": 100,
+      "pill": true,
+      "tone": "warm"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": {
+    "word": 119
+   },
+   "component": "Shot",
+   "theme": "light",
+   "transition": "cut",
+   "beats": [
+    {
+     "word": 119
+    },
+    {
+     "word": 122
+    }
+   ],
+   "props": {
+    "src": "garzik-post.png",
+    "chrome": "browser",
+    "width": 940,
+    "url": "bitcointalk.org/index.php?topic=822",
+    "source": "Bitcoin Forum, 15 Aug 2010",
+    "cam": [
+     {
+      "x": 0.45,
+      "y": 0.75,
+      "zoom": 1.3
+     },
+     {
+      "x": 0.5,
+      "y": 0.86,
+      "zoom": 1.6
+     }
+    ],
+    "marks": [
+     {
+      "beat": 1,
+      "kind": "box",
+      "x": 236,
+      "y": 1118,
+      "w": 300,
+      "h": 46
+     }
+    ]
+   }
+  },
+  {
+   "anchor": {
+    "word": 125,
+    "plus": -0.12
+   },
+   "component": "Actor3D",
+   "transition": "whip",
+   "moving": true,
+   "beats": [
+    {
+     "word": 125,
+     "plus": -0.12
+    },
+    {
+     "word": 127,
+     "at": "end",
+     "plus": 0.1
+    }
+   ],
+   "theme": "light",
+   "props": {
+    "set": "desk",
+    "mood": "day",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#ffe9a8",
+      "glow": 0.9
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -0.15,
+       1.55,
+       2.4
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": -1
+     },
+     {
+      "pos": [
+       -0.145,
+       1.55,
+       2.1999999999999997
+      ],
+      "look": [
+       -0.05,
+       1.5,
+       -0.18
+      ],
+      "fov": 28,
+      "beat": 0,
+      "dur": 60
+     }
+    ],
+    "actions": [
+     "suit:beg+suit:talk:1.3",
+     "suit:look:10"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "half",
+    "screenTurn": 3.141592653589793
+   }
+  },
+  {
+   "anchor": {
+    "word": 128
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 128
+    },
+    {
+     "word": 128,
+     "at": "end",
+     "plus": 0.2
+    }
+   ],
+   "theme": "light",
+   "props": {
+    "set": "desk",
+    "mood": "day",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#ffe9a8",
+      "glow": 0.9
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.35,
+       1.45,
+       4.6
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.32749999999999996,
+       1.45,
+       4.3
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": 0,
+      "dur": 40
+     }
+    ],
+    "actions": [
+     "suit:cheer",
+     "stamp"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "half",
+    "screenTurn": 3.141592653589793,
+    "stamp": {
+     "text": "DEAL",
+     "x": 540,
+     "y": 1440,
+     "size": 170,
+     "tone": "good",
+     "rot": -5
+    }
+   },
+   "sfx": [
+    {
+     "name": "cash",
+     "beat": 1,
+     "offset": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "anchor": {
+    "word": 129
+   },
+   "component": "Actor3D",
+   "transition": "cut",
+   "moving": true,
+   "beats": [
+    {
+     "word": 129
+    },
+    {
+     "word": 135
+    }
+   ],
+   "theme": "light",
+   "props": {
+    "set": "desk",
+    "mood": "day",
+    "backdrop": "wall",
+    "props": [
+     {
+      "shape": "box",
+      "at": [
+       0,
+       0.0,
+       0.4
+      ],
+      "size": [
+       7,
+       0.04,
+       6
+      ],
+      "color": "#3a2c3f"
+     },
+     {
+      "shape": "box",
+      "at": [
+       0,
+       1.6,
+       -1.35
+      ],
+      "size": [
+       7,
+       3.2,
+       0.1
+      ],
+      "color": "#5a3f6e"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.4,
+       1.6,
+       0.4
+      ],
+      "size": [
+       0.1,
+       3.2,
+       3.6
+      ],
+      "color": "#4b335c"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.29
+      ],
+      "size": [
+       1.05,
+       0.85,
+       0.02
+      ],
+      "color": "#ffe9a8",
+      "glow": 0.9
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.85,
+       -1.27
+      ],
+      "size": [
+       0.06,
+       0.93,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       2.29,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.25,
+       1.41,
+       -1.27
+      ],
+      "size": [
+       1.13,
+       0.06,
+       0.03
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.95,
+       -1.29
+      ],
+      "size": [
+       0.6,
+       0.85,
+       0.02
+      ],
+      "color": "#ff7a59"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.0,
+       1.9,
+       -1.27
+      ],
+      "size": [
+       0.1,
+       0.45,
+       0.02
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       -1.0,
+       2.2,
+       -1.27
+      ],
+      "size": [
+       0.07,
+       0.16
+      ],
+      "color": "#f6efdc"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.2,
+       0.2
+      ],
+      "size": [
+       1.0,
+       0.4,
+       2.0
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.47,
+       0.2
+      ],
+      "size": [
+       0.95,
+       0.16,
+       1.95
+      ],
+      "color": "#f0f0f0"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.57,
+       0.45
+      ],
+      "size": [
+       0.97,
+       0.06,
+       1.4
+      ],
+      "color": "#3b6fb5"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.75,
+       0.6,
+       -0.55
+      ],
+      "size": [
+       0.6,
+       0.12,
+       0.35
+      ],
+      "color": "#ffffff"
+     },
+     {
+      "shape": "box",
+      "at": [
+       -1.65,
+       0.63,
+       0.5
+      ],
+      "size": [
+       0.42,
+       0.05,
+       0.42
+      ],
+      "color": "#e8d3a6"
+     },
+     {
+      "shape": "box",
+      "at": [
+       2.0,
+       0.9,
+       -0.6
+      ],
+      "size": [
+       0.5,
+       0.05,
+       0.5
+      ],
+      "color": "#8a6a43"
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       2.0,
+       1.1,
+       -0.6
+      ],
+      "size": [
+       0.03,
+       0.35
+      ],
+      "color": "#15171d"
+     },
+     {
+      "shape": "cone",
+      "at": [
+       2.0,
+       1.32,
+       -0.6
+      ],
+      "size": [
+       0.14,
+       0.18
+      ],
+      "color": "#ffd27a",
+      "glow": 0.8
+     },
+     {
+      "shape": "cyl",
+      "at": [
+       1.4,
+       0.18,
+       0.7
+      ],
+      "size": [
+       0.15,
+       0.36
+      ],
+      "color": "#2b2f38"
+     },
+     {
+      "shape": "box",
+      "at": [
+       1.4,
+       0.38,
+       0.7
+      ],
+      "size": [
+       0.12,
+       0.05,
+       0.08
+      ],
+      "color": "#e34b4b",
+      "rot": [
+       0,
+       30,
+       10
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.35,
+       1.45,
+       4.6
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": -1
+     },
+     {
+      "pos": [
+       0.3125,
+       1.45,
+       4.1
+      ],
+      "look": [
+       0.05,
+       1.05,
+       0.0
+      ],
+      "fov": 40,
+      "beat": 0,
+      "dur": 150
+     }
+    ],
+    "actions": [
+     "screen:update+suit:type",
+     "label:0"
+    ],
+    "actors": [
+     {
+      "id": "suit",
+      "model": "Bizdude.vrm",
+      "tall": 1.75,
+      "at": [
+       -0.05,
+       0,
+       -0.18
+      ],
+      "yaw": 0.05,
+      "pose": "type"
+     },
+     {
+      "id": "stonks",
+      "model": "StonksReporter.vrm",
+      "tall": 1.6,
+      "at": [
+       0.9,
+       0,
+       -0.5
+      ],
+      "yaw": -0.3,
+      "pose": "relax",
+      "hidden": true
+     }
+    ],
+    "screens": {
+     "win": {
+      "head": "YOUR WALLET \u00b7 15 AUG 2010",
+      "big": "184B",
+      "sub": "BITCOIN",
+      "tone": "good"
+     },
+     "two": {
+      "head": "TWO WALLETS",
+      "big": "92B \u00d72",
+      "sub": "BITCOIN EACH",
+      "tone": "good"
+     },
+     "limit": {
+      "head": "BITCOIN'S RULES",
+      "big": "21M",
+      "sub": "BITCOIN, EVER",
+      "tone": "warm"
+     },
+     "times": {
+      "head": "YOU HAVE",
+      "big": "\u00d78,784",
+      "sub": "THE LIMIT",
+      "tone": "alert"
+     },
+     "rule": {
+      "head": "THE CHECK",
+      "big": "OUT \u2264 IN",
+      "sub": "IN: 0.5 BTC",
+      "tone": "warm"
+     },
+     "sum": {
+      "head": "TOTAL OUT",
+      "big": "92B+92B",
+      "sub": "ADDING UP...",
+      "tone": "warm"
+     },
+     "minus": {
+      "head": "TOTAL OUT",
+      "big": "MINUS",
+      "sub": "THE SUM WRAPPED ROUND",
+      "tone": "alert"
+     },
+     "pass": {
+      "head": "THE CHECK",
+      "big": "PASSED",
+      "sub": "MINUS < 0.5 BTC",
+      "tone": "good"
+     },
+     "fix": {
+      "head": "VERSION 0.3.10",
+      "big": "FIX",
+      "sub": "WITHIN 5 HOURS",
+      "tone": "good"
+     },
+     "erased": {
+      "head": "YOUR PAYMENT",
+      "big": "ERASED",
+      "sub": "16 AUG 2010",
+      "tone": "alert"
+     },
+     "half": {
+      "head": "YOUR WALLET",
+      "big": "0.5",
+      "sub": "BITCOIN",
+      "tone": "warm"
+     },
+     "update": {
+      "head": "WALLET APP",
+      "big": "UPDATE",
+      "sub": "INSTALL IT",
+      "tone": "good"
+     }
+    },
+    "screen": "update",
+    "screenTurn": 3.141592653589793,
+    "tags": [
+     {
+      "text": "UPDATE YOUR WALLET",
+      "x": 520,
+      "y": 560,
+      "size": 56,
+      "pill": true,
+      "tone": "good"
+     }
+    ]
+   },
+   "long": true
+  }
+ ]
+}
