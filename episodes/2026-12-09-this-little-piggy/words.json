@@ -1,0 +1,1076 @@
+[
+ {
+  "text": "In",
+  "startMs": 80,
+  "endMs": 263,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 410,
+  "endMs": 760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-three,",
+  "startMs": 760,
+  "endMs": 1545,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 1790,
+  "endMs": 1970,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " grocer",
+  "startMs": 1970,
+  "endMs": 2400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bought",
+  "startMs": 2400,
+  "endMs": 2705,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nearly",
+  "startMs": 2710,
+  "endMs": 3071,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 3120,
+  "endMs": 3370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " share",
+  "startMs": 3370,
+  "endMs": 3610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 3610,
+  "endMs": 3740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " his",
+  "startMs": 3740,
+  "endMs": 3940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " own",
+  "startMs": 3940,
+  "endMs": 4230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company",
+  "startMs": 4230,
+  "endMs": 4719,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 4720,
+  "endMs": 4900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " beat",
+  "startMs": 4900,
+  "endMs": 5208,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Wall",
+  "startMs": 5210,
+  "endMs": 5513,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Street.",
+  "startMs": 5530,
+  "endMs": 5940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 6165,
+  "endMs": 6305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ruined",
+  "startMs": 6305,
+  "endMs": 6805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " him.",
+  "startMs": 6805,
+  "endMs": 7095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Piggies!",
+  "startMs": 7320,
+  "endMs": 7870,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " This",
+  "startMs": 8095,
+  "endMs": 8305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " little",
+  "startMs": 8305,
+  "endMs": 8595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " piggy",
+  "startMs": 8595,
+  "endMs": 8884,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " went",
+  "startMs": 8885,
+  "endMs": 9145,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 9145,
+  "endMs": 9285,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " market.",
+  "startMs": 9285,
+  "endMs": 9725,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 9950,
+  "endMs": 10130,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " grocery",
+  "startMs": 10130,
+  "endMs": 10610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " chain,",
+  "startMs": 10610,
+  "endMs": 11027,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Piggly",
+  "startMs": 11260,
+  "endMs": 11620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Wiggly,",
+  "startMs": 11620,
+  "endMs": 11984,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " joins",
+  "startMs": 12220,
+  "endMs": 12640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 12640,
+  "endMs": 12730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stock",
+  "startMs": 12730,
+  "endMs": 13120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " market.",
+  "startMs": 13120,
+  "endMs": 13600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " This",
+  "startMs": 13825,
+  "endMs": 14025,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " little",
+  "startMs": 14025,
+  "endMs": 14418,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " piggy",
+  "startMs": 14465,
+  "endMs": 14715,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 14735,
+  "endMs": 14952,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " roast",
+  "startMs": 14995,
+  "endMs": 15308,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " beef.",
+  "startMs": 15355,
+  "endMs": 15605,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Traders",
+  "startMs": 15830,
+  "endMs": 16280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sell",
+  "startMs": 16280,
+  "endMs": 16570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " borrowed",
+  "startMs": 16570,
+  "endMs": 17100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Piggly",
+  "startMs": 17100,
+  "endMs": 17500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares,",
+  "startMs": 17500,
+  "endMs": 17864,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " betting",
+  "startMs": 18130,
+  "endMs": 18510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " they'll",
+  "startMs": 18510,
+  "endMs": 18783,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 18800,
+  "endMs": 19046,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " them",
+  "startMs": 19110,
+  "endMs": 19290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " back",
+  "startMs": 19290,
+  "endMs": 19560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cheaper.",
+  "startMs": 19560,
+  "endMs": 20030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 20255,
+  "endMs": 20395,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " borrow",
+  "startMs": 20395,
+  "endMs": 20950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 21035,
+  "endMs": 21365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 21365,
+  "endMs": 21644,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 21645,
+  "endMs": 22131,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 22135,
+  "endMs": 22615,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 22615,
+  "endMs": 22795,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 22795,
+  "endMs": 23103,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nearly",
+  "startMs": 23105,
+  "endMs": 23520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " every",
+  "startMs": 23535,
+  "endMs": 23825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " share.",
+  "startMs": 23825,
+  "endMs": 24145,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " They",
+  "startMs": 24370,
+  "endMs": 24600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " owe",
+  "startMs": 24600,
+  "endMs": 24846,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares",
+  "startMs": 24860,
+  "endMs": 25190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " back.",
+  "startMs": 25190,
+  "endMs": 25560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Only",
+  "startMs": 25785,
+  "endMs": 26205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 26205,
+  "endMs": 26415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " have",
+  "startMs": 26415,
+  "endMs": 26665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " any.",
+  "startMs": 26665,
+  "endMs": 26975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Those",
+  "startMs": 27200,
+  "endMs": 27530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " piggies",
+  "startMs": 27530,
+  "endMs": 27940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 27940,
+  "endMs": 28218,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " none.",
+  "startMs": 28220,
+  "endMs": 28490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Oink.",
+  "startMs": 28715,
+  "endMs": 29415,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " The",
+  "startMs": 30140,
+  "endMs": 30259,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stock",
+  "startMs": 30310,
+  "endMs": 30590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " exchange",
+  "startMs": 30590,
+  "endMs": 31210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " halts",
+  "startMs": 31210,
+  "endMs": 31600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trading,",
+  "startMs": 31600,
+  "endMs": 32101,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 32330,
+  "endMs": 32500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gives",
+  "startMs": 32500,
+  "endMs": 32810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 32810,
+  "endMs": 32900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " traders",
+  "startMs": 32900,
+  "endMs": 33360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 33360,
+  "endMs": 33705,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " days,",
+  "startMs": 33710,
+  "endMs": 34002,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 34240,
+  "endMs": 34537,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one,",
+  "startMs": 34560,
+  "endMs": 34775,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 35010,
+  "endMs": 35190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " find",
+  "startMs": 35190,
+  "endMs": 35547,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 35550,
+  "endMs": 35660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " last",
+  "startMs": 35660,
+  "endMs": 35960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " few.",
+  "startMs": 35960,
+  "endMs": 36260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " They",
+  "startMs": 36485,
+  "endMs": 36755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " do.",
+  "startMs": 36755,
+  "endMs": 37165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 37390,
+  "endMs": 37520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ten",
+  "startMs": 37520,
+  "endMs": 37790,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 37790,
+  "endMs": 38240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 38240,
+  "endMs": 38457,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 38460,
+  "endMs": 38657,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " loan.",
+  "startMs": 38750,
+  "endMs": 38990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " There",
+  "startMs": 39215,
+  "endMs": 39375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " goes",
+  "startMs": 39375,
+  "endMs": 39794,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Piggly",
+  "startMs": 39825,
+  "endMs": 40135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Wiggly.",
+  "startMs": 40135,
+  "endMs": 40565,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " And",
+  "startMs": 40790,
+  "endMs": 40988,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 41050,
+  "endMs": 41170,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pink",
+  "startMs": 41170,
+  "endMs": 41517,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mansion.",
+  "startMs": 41520,
+  "endMs": 41980,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " And",
+  "startMs": 42205,
+  "endMs": 42389,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " this",
+  "startMs": 42485,
+  "endMs": 42634,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " little",
+  "startMs": 42665,
+  "endMs": 43002,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " piggy",
+  "startMs": 43015,
+  "endMs": 43305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " went",
+  "startMs": 43305,
+  "endMs": 43615,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " \"oh",
+  "startMs": 43615,
+  "endMs": 43800,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shit,",
+  "startMs": 43805,
+  "endMs": 44045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oh",
+  "startMs": 44295,
+  "endMs": 44445,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shit,",
+  "startMs": 44445,
+  "endMs": 44720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " oh",
+  "startMs": 44965,
+  "endMs": 45115,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shit\"",
+  "startMs": 45115,
+  "endMs": 45345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " all",
+  "startMs": 45345,
+  "endMs": 45640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 45645,
+  "endMs": 45763,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " way",
+  "startMs": 45765,
+  "endMs": 46008,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " home.",
+  "startMs": 46115,
+  "endMs": 46315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Language.",
+  "startMs": 46540,
+  "endMs": 47160,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " True",
+  "startMs": 47885,
+  "endMs": 48169,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " story:",
+  "startMs": 48175,
+  "endMs": 48568,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Clarence",
+  "startMs": 48795,
+  "endMs": 49235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Saunders,",
+  "startMs": 49235,
+  "endMs": 49705,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 49935,
+  "endMs": 50045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Memphis.",
+  "startMs": 50045,
+  "endMs": 50445,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " His",
+  "startMs": 50670,
+  "endMs": 50917,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " next",
+  "startMs": 51000,
+  "endMs": 51286,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shops:",
+  "startMs": 51380,
+  "endMs": 51656,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " \"Clarence",
+  "startMs": 51900,
+  "endMs": 52396,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Saunders,",
+  "startMs": 52400,
+  "endMs": 52889,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Sole",
+  "startMs": 53080,
+  "endMs": 53400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Owner",
+  "startMs": 53400,
+  "endMs": 53752,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 53760,
+  "endMs": 53875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " My",
+  "startMs": 53880,
+  "endMs": 54120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Name\".",
+  "startMs": 54120,
+  "endMs": 54430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 55255,
+  "endMs": 55415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 55415,
+  "endMs": 55753,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 55865,
+  "endMs": 56037,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 56055,
+  "endMs": 56179,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares.",
+  "startMs": 56235,
+  "endMs": 56535,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 56760,
+  "endMs": 56960,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can't",
+  "startMs": 56960,
+  "endMs": 57240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 57240,
+  "endMs": 57600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 57600,
+  "endMs": 57740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rules.",
+  "startMs": 57770,
+  "endMs": 58160,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
