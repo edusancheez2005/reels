@@ -1,0 +1,1026 @@
+[
+ {
+  "text": "In",
+  "startMs": 80,
+  "endMs": 250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " August,",
+  "startMs": 250,
+  "endMs": 712,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 960,
+  "endMs": 1154,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " black",
+  "startMs": 1160,
+  "endMs": 1469,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hole",
+  "startMs": 1470,
+  "endMs": 1785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sent",
+  "startMs": 1790,
+  "endMs": 2100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 2100,
+  "endMs": 2280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto",
+  "startMs": 2280,
+  "endMs": 2796,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company",
+  "startMs": 2850,
+  "endMs": 3240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 3240,
+  "endMs": 3440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " billion",
+  "startMs": 3440,
+  "endMs": 3930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto",
+  "startMs": 3930,
+  "endMs": 4430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 4430,
+  "endMs": 4880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Then",
+  "startMs": 5105,
+  "endMs": 5357,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twice",
+  "startMs": 5365,
+  "endMs": 5715,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " more,",
+  "startMs": 5715,
+  "endMs": 6050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 6255,
+  "endMs": 6492,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " under",
+  "startMs": 6495,
+  "endMs": 6755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 6755,
+  "endMs": 6933,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hour.",
+  "startMs": 6975,
+  "endMs": 7185,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Contact.",
+  "startMs": 7410,
+  "endMs": 8340,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " You",
+  "startMs": 8565,
+  "endMs": 8772,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " run",
+  "startMs": 8775,
+  "endMs": 9045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 9045,
+  "endMs": 9185,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " observatory.",
+  "startMs": 9185,
+  "endMs": 10155,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 10380,
+  "endMs": 10490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " black",
+  "startMs": 10490,
+  "endMs": 10830,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hole",
+  "startMs": 10830,
+  "endMs": 11150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 11150,
+  "endMs": 11280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real:",
+  "startMs": 11280,
+  "endMs": 11667,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 11920,
+  "endMs": 12050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " address",
+  "startMs": 12050,
+  "endMs": 12400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " where",
+  "startMs": 12400,
+  "endMs": 12697,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " new",
+  "startMs": 12700,
+  "endMs": 12950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto",
+  "startMs": 12950,
+  "endMs": 13470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins",
+  "startMs": 13510,
+  "endMs": 13856,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 13900,
+  "endMs": 14049,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " minted.",
+  "startMs": 14050,
+  "endMs": 14500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 14725,
+  "endMs": 14845,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins",
+  "startMs": 14845,
+  "endMs": 15255,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " are",
+  "startMs": 15255,
+  "endMs": 15457,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " USDT:",
+  "startMs": 15465,
+  "endMs": 16455,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto",
+  "startMs": 16725,
+  "endMs": 17253,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 17255,
+  "endMs": 17719,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 17795,
+  "endMs": 17985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Tether,",
+  "startMs": 17995,
+  "endMs": 18318,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " which",
+  "startMs": 18585,
+  "endMs": 18915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 18915,
+  "endMs": 19183,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " each",
+  "startMs": 19195,
+  "endMs": 19505,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 19505,
+  "endMs": 19648,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " backed",
+  "startMs": 19655,
+  "endMs": 19981,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " by",
+  "startMs": 20015,
+  "endMs": 20245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 20245,
+  "endMs": 20445,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 20445,
+  "endMs": 20825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollar.",
+  "startMs": 20825,
+  "endMs": 21245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Is",
+  "startMs": 21470,
+  "endMs": 21593,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " it",
+  "startMs": 21620,
+  "endMs": 21690,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " for",
+  "startMs": 21690,
+  "endMs": 21960,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " me?",
+  "startMs": 21960,
+  "endMs": 22210,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Your",
+  "startMs": 23065,
+  "endMs": 23270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " friend",
+  "startMs": 23275,
+  "endMs": 23681,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 23705,
+  "endMs": 23954,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " already",
+  "startMs": 23955,
+  "endMs": 24502,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " posted",
+  "startMs": 24505,
+  "endMs": 24955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " \"money",
+  "startMs": 24955,
+  "endMs": 25365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " printer",
+  "startMs": 25365,
+  "endMs": 25870,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on\".",
+  "startMs": 25885,
+  "endMs": 26075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " With",
+  "startMs": 26300,
+  "endMs": 26515,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 26520,
+  "endMs": 26660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " siren.",
+  "startMs": 26660,
+  "endMs": 27230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 27455,
+  "endMs": 27595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " trace",
+  "startMs": 27595,
+  "endMs": 28025,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 28025,
+  "endMs": 28152,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money",
+  "startMs": 28155,
+  "endMs": 28468,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 28475,
+  "endMs": 28658,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Tether's",
+  "startMs": 28665,
+  "endMs": 28925,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " own",
+  "startMs": 28925,
+  "endMs": 29255,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wallet,",
+  "startMs": 29255,
+  "endMs": 29672,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 29925,
+  "endMs": 30025,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Tether",
+  "startMs": 30025,
+  "endMs": 30345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Treasury.",
+  "startMs": 30345,
+  "endMs": 30875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Tether's",
+  "startMs": 31100,
+  "endMs": 31500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " boss",
+  "startMs": 31500,
+  "endMs": 31769,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 31770,
+  "endMs": 32030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " called",
+  "startMs": 32030,
+  "endMs": 32438,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mints",
+  "startMs": 32550,
+  "endMs": 32839,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " like",
+  "startMs": 32840,
+  "endMs": 33170,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " this",
+  "startMs": 33170,
+  "endMs": 33440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " \"authorized",
+  "startMs": 33440,
+  "endMs": 34177,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " but",
+  "startMs": 34180,
+  "endMs": 34440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " not",
+  "startMs": 34440,
+  "endMs": 34779,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " issued\".",
+  "startMs": 34780,
+  "endMs": 35180,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Stock",
+  "startMs": 35405,
+  "endMs": 35765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 35765,
+  "endMs": 35945,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 35945,
+  "endMs": 36065,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shelf,",
+  "startMs": 36065,
+  "endMs": 36432,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 36675,
+  "endMs": 36805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " customers'",
+  "startMs": 36805,
+  "endMs": 37455,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " future",
+  "startMs": 37455,
+  "endMs": 37942,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " orders.",
+  "startMs": 38025,
+  "endMs": 38365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Rude.",
+  "startMs": 38590,
+  "endMs": 39090,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Humanity's",
+  "startMs": 39315,
+  "endMs": 40065,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " first",
+  "startMs": 40065,
+  "endMs": 40457,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " message",
+  "startMs": 40475,
+  "endMs": 40901,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 40905,
+  "endMs": 41085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 41085,
+  "endMs": 41282,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " void",
+  "startMs": 41335,
+  "endMs": 41595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 41595,
+  "endMs": 41725,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 41725,
+  "endMs": 41917,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " delivery",
+  "startMs": 41955,
+  "endMs": 42485,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " note.",
+  "startMs": 42485,
+  "endMs": 42805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Oh,",
+  "startMs": 43030,
+  "endMs": 43298,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " fuck",
+  "startMs": 43690,
+  "endMs": 44012,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " off.",
+  "startMs": 44020,
+  "endMs": 44280,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " On",
+  "startMs": 45105,
+  "endMs": 45265,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 45265,
+  "endMs": 45373,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " record:",
+  "startMs": 45375,
+  "endMs": 45694,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " three",
+  "startMs": 45905,
+  "endMs": 46135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mints,",
+  "startMs": 46135,
+  "endMs": 46498,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " August",
+  "startMs": 46695,
+  "endMs": 47087,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 47095,
+  "endMs": 47425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-six.",
+  "startMs": 47425,
+  "endMs": 48105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 48330,
+  "endMs": 48520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " friend",
+  "startMs": 48520,
+  "endMs": 48913,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 48920,
+  "endMs": 49042,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " selling",
+  "startMs": 49060,
+  "endMs": 49430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " \"money",
+  "startMs": 49430,
+  "endMs": 49755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " printer",
+  "startMs": 49800,
+  "endMs": 50208,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on\"",
+  "startMs": 50210,
+  "endMs": 50402,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " T-shirts.",
+  "startMs": 50410,
+  "endMs": 51050,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 52075,
+  "endMs": 52225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mint",
+  "startMs": 52225,
+  "endMs": 52543,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 52545,
+  "endMs": 52660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stock",
+  "startMs": 52685,
+  "endMs": 52985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 52985,
+  "endMs": 53187,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 53195,
+  "endMs": 53362,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shelf.",
+  "startMs": 53395,
+  "endMs": 53655,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It's",
+  "startMs": 53880,
+  "endMs": 54065,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " only",
+  "startMs": 54070,
+  "endMs": 54430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " money",
+  "startMs": 54430,
+  "endMs": 54740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " once",
+  "startMs": 54740,
+  "endMs": 55010,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " someone",
+  "startMs": 55010,
+  "endMs": 55470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pays",
+  "startMs": 55470,
+  "endMs": 55790,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 55800,
+  "endMs": 56037,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 56040,
+  "endMs": 56160,
+  "timestampMs": null,
+  "confidence": null
+ }
+]

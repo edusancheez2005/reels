@@ -1,0 +1,12 @@
+On 21 August, a "black hole" on the Tron network sent Tether 1 billion USDT. Then twice more, in under an hour.
+That black hole is real: TRONSCAN labels the address new USDT comes from "Black Hole Address". Tether's CEO has called mints like this "authorized but not issued": stock kept for future customer orders, not money anyone has bought yet.
+The suit guy and his friend are made up, and so are the T-shirts. The numbers are real.
+Comment "WHALE" and Orca will DM you the breakdown.
+Not financial advice.
+#Bitcoin #CryptoNews #WhaleAlert #OnChain #Sonar
+
+Sources:
+TRONSCAN, mint 1 of 3 (21 Aug 2026, 13:57 UTC): https://tronscan.org/#/transaction/64ea9c58fed2f97ec7b1d374771ba04916eaf317f8505d064ee0808f8a2d557e
+TRONSCAN, mints 2 and 3 (14:55 UTC): https://tronscan.org/#/transaction/24b45554e4cf2c450518e46c7b8cb9a4fb54fdb23f68ba150e8dbe2d5431f50d and https://tronscan.org/#/transaction/8330cbe9378786736b45caeefdb0f39d321def9486ce6d40f9ad2307349a8d26
+IBTimes, "Tether Mints 'Authorized But Not Issued' $1B USDT To Replenish Inventory" (26 Dec 2023): https://www.ibtimes.com/tether-made-similar-move-september-3721231
+Cointelegraph, "What is Tether (USDt)?": https://cointelegraph.com/explained/what-is-tether-usdt-and-how-does-it-work
