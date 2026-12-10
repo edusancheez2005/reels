@@ -14,5 +14,6 @@
  "topic_source": "plan",
  "genre": "thriller",
  "bit": "library-rules",
- "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on this story in the last 7 days"
+ "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on this story in the last 7 days",
+ "post_blocked": "2026-12-10 ~19:00 London: gate PASS, but Instagram rejected the post twice through Windsor: 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.' Reconnect Instagram in Windsor.ai, then post (the reel, the sources comment, 3 story clips)."
 }
