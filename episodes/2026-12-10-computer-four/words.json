@@ -1,0 +1,1068 @@
+[
+ {
+  "text": "In",
+  "startMs": 80,
+  "endMs": 240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 240,
+  "endMs": 510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand,",
+  "startMs": 510,
+  "endMs": 1027,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 1280,
+  "endMs": 1380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " student's",
+  "startMs": 1380,
+  "endMs": 2099,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fake",
+  "startMs": 2120,
+  "endMs": 2415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " press",
+  "startMs": 2460,
+  "endMs": 2730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " release",
+  "startMs": 2730,
+  "endMs": 3170,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wiped",
+  "startMs": 3170,
+  "endMs": 3550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 3550,
+  "endMs": 3803,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 3880,
+  "endMs": 4182,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 4220,
+  "endMs": 4380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " billion",
+  "startMs": 4380,
+  "endMs": 4876,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 4880,
+  "endMs": 5318,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " off",
+  "startMs": 5320,
+  "endMs": 5500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 5500,
+  "endMs": 5696,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company",
+  "startMs": 5720,
+  "endMs": 6200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 6200,
+  "endMs": 6390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixteen",
+  "startMs": 6390,
+  "endMs": 6958,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " minutes.",
+  "startMs": 6960,
+  "endMs": 7400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You're",
+  "startMs": 7625,
+  "endMs": 7835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 7835,
+  "endMs": 7985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mastermind.",
+  "startMs": 7985,
+  "endMs": 8855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 9080,
+  "endMs": 9258,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lair:",
+  "startMs": 9260,
+  "endMs": 9494,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 9730,
+  "endMs": 9908,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " computer",
+  "startMs": 9910,
+  "endMs": 10450,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 10450,
+  "endMs": 10618,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 10620,
+  "endMs": 10796,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " community",
+  "startMs": 10840,
+  "endMs": 11420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " college.",
+  "startMs": 11420,
+  "endMs": 11920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " One",
+  "startMs": 12145,
+  "endMs": 12403,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " hour",
+  "startMs": 12405,
+  "endMs": 12662,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " max.",
+  "startMs": 12665,
+  "endMs": 12985,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " You've",
+  "startMs": 13210,
+  "endMs": 13390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bet",
+  "startMs": 13390,
+  "endMs": 13580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 13580,
+  "endMs": 13880,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares",
+  "startMs": 13880,
+  "endMs": 14160,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 14160,
+  "endMs": 14329,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 14330,
+  "endMs": 14497,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tech",
+  "startMs": 14500,
+  "endMs": 14721,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company,",
+  "startMs": 14770,
+  "endMs": 15169,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Emulex,",
+  "startMs": 15320,
+  "endMs": 15952,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " will",
+  "startMs": 16200,
+  "endMs": 16340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fall.",
+  "startMs": 16340,
+  "endMs": 16680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " They're",
+  "startMs": 16905,
+  "endMs": 17205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rising.",
+  "startMs": 17205,
+  "endMs": 17845,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 18070,
+  "endMs": 18315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 18340,
+  "endMs": 18498,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " write",
+  "startMs": 18600,
+  "endMs": 18680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Emulex's",
+  "startMs": 18680,
+  "endMs": 19538,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " next",
+  "startMs": 19540,
+  "endMs": 19890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " press",
+  "startMs": 19890,
+  "endMs": 20210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " release",
+  "startMs": 20210,
+  "endMs": 20630,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " yourself.",
+  "startMs": 20630,
+  "endMs": 21190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 21415,
+  "endMs": 21525,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 21525,
+  "endMs": 21825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 21825,
+  "endMs": 21985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " boss",
+  "startMs": 21985,
+  "endMs": 22274,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 22305,
+  "endMs": 22561,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " quit",
+  "startMs": 22565,
+  "endMs": 22915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 22915,
+  "endMs": 23133,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 23135,
+  "endMs": 23277,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " profit",
+  "startMs": 23345,
+  "endMs": 23845,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 23845,
+  "endMs": 24064,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " really",
+  "startMs": 24065,
+  "endMs": 24494,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 24495,
+  "endMs": 24709,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " loss.",
+  "startMs": 24715,
+  "endMs": 24995,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 25220,
+  "endMs": 25390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " email",
+  "startMs": 25390,
+  "endMs": 25798,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 25800,
+  "endMs": 25914,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 25920,
+  "endMs": 26030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 26030,
+  "endMs": 26260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " press",
+  "startMs": 26260,
+  "endMs": 26490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " release",
+  "startMs": 26490,
+  "endMs": 26910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " service.",
+  "startMs": 26910,
+  "endMs": 27360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Your",
+  "startMs": 27585,
+  "endMs": 27803,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " old",
+  "startMs": 27805,
+  "endMs": 28165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " employer.",
+  "startMs": 28195,
+  "endMs": 28745,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 28970,
+  "endMs": 29150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " left",
+  "startMs": 29150,
+  "endMs": 29517,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " last",
+  "startMs": 29520,
+  "endMs": 29830,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " week.",
+  "startMs": 29830,
+  "endMs": 30200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Untraceable.",
+  "startMs": 30425,
+  "endMs": 31535,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " News",
+  "startMs": 32360,
+  "endMs": 32680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " services",
+  "startMs": 32680,
+  "endMs": 33256,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " run",
+  "startMs": 33260,
+  "endMs": 33512,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 33520,
+  "endMs": 33640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 33865,
+  "endMs": 33992,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares",
+  "startMs": 34055,
+  "endMs": 34305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lose",
+  "startMs": 34305,
+  "endMs": 34625,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " more",
+  "startMs": 34625,
+  "endMs": 34945,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " than",
+  "startMs": 34995,
+  "endMs": 35136,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " half",
+  "startMs": 35145,
+  "endMs": 35390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " their",
+  "startMs": 35395,
+  "endMs": 35580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " value.",
+  "startMs": 35585,
+  "endMs": 36025,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " By",
+  "startMs": 36250,
+  "endMs": 36460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " evening,",
+  "startMs": 36460,
+  "endMs": 36857,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " they're",
+  "startMs": 37080,
+  "endMs": 37299,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " back.",
+  "startMs": 37300,
+  "endMs": 37520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 37745,
+  "endMs": 37920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " make",
+  "startMs": 37965,
+  "endMs": 38210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nearly",
+  "startMs": 38245,
+  "endMs": 38560,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 38565,
+  "endMs": 38625,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " quarter",
+  "startMs": 38625,
+  "endMs": 39200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 39205,
+  "endMs": 39315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 39315,
+  "endMs": 39490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 39495,
+  "endMs": 39898,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 39945,
+  "endMs": 40305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Flawless.",
+  "startMs": 40530,
+  "endMs": 41360,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " The",
+  "startMs": 41585,
+  "endMs": 41709,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " FBI",
+  "startMs": 41715,
+  "endMs": 42330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " traces",
+  "startMs": 42395,
+  "endMs": 42815,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 42815,
+  "endMs": 42945,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " email.",
+  "startMs": 42945,
+  "endMs": 43385,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Computer",
+  "startMs": 43610,
+  "endMs": 44180,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " four.",
+  "startMs": 44180,
+  "endMs": 44470,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Within",
+  "startMs": 45295,
+  "endMs": 45593,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 45635,
+  "endMs": 45742,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " week,",
+  "startMs": 45875,
+  "endMs": 45990,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you're",
+  "startMs": 46185,
+  "endMs": 46338,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " arrested.",
+  "startMs": 46395,
+  "endMs": 46735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 46960,
+  "endMs": 47076,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 47080,
+  "endMs": 47420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mastermind,",
+  "startMs": 47420,
+  "endMs": 48122,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Mark",
+  "startMs": 48380,
+  "endMs": 48700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Jakob,",
+  "startMs": 48700,
+  "endMs": 49110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " got",
+  "startMs": 49340,
+  "endMs": 49630,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " forty-four",
+  "startMs": 49630,
+  "endMs": 50330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " months",
+  "startMs": 50330,
+  "endMs": 50640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 50640,
+  "endMs": 50830,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fraud.",
+  "startMs": 50830,
+  "endMs": 51260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 51485,
+  "endMs": 51635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gave",
+  "startMs": 51635,
+  "endMs": 51924,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 51935,
+  "endMs": 52005,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " all",
+  "startMs": 52005,
+  "endMs": 52245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " back,",
+  "startMs": 52245,
+  "endMs": 52472,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " plus",
+  "startMs": 52665,
+  "endMs": 52965,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 52965,
+  "endMs": 53131,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fine.",
+  "startMs": 53195,
+  "endMs": 53405,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Late",
+  "startMs": 53630,
+  "endMs": 53900,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " fees.",
+  "startMs": 53900,
+  "endMs": 54350,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Before",
+  "startMs": 55175,
+  "endMs": 55566,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 55575,
+  "endMs": 55734,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " act",
+  "startMs": 55755,
+  "endMs": 55955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 55955,
+  "endMs": 56065,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " news,",
+  "startMs": 56065,
+  "endMs": 56404,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ask",
+  "startMs": 56625,
+  "endMs": 56851,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 56865,
+  "endMs": 57074,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sent",
+  "startMs": 57075,
+  "endMs": 57353,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 57355,
+  "endMs": 57465,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
