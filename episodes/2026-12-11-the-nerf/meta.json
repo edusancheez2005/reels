@@ -14,5 +14,6 @@
  "topic_source": "plan",
  "genre": "revenge",
  "bit": "petty-epic",
- "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on Ethereum's origin or Buterin, ever"
+ "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on Ethereum's origin or Buterin, ever",
+ "post_blocked": "2026-12-11 ~05:20 London: gate PASS, reviewer PASS WITH NOTES, but Instagram rejected the post twice through Windsor: 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.' Reconnect Instagram in Windsor.ai, then post (the reel, the sources comment, 3 story clips)."
 }
