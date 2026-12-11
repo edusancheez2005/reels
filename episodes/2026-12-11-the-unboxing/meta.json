@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-11-the-unboxing",
+ "channel": "markets",
+ "topic": "The first share \u2014 origin \u2014 Amsterdam, 1602",
+ "produced_at": "2026-12-11T17:52:32+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-11-the-unboxing.mp4",
+ "posted": false,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-11-the-unboxing-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-11-the-unboxing-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-11-the-unboxing-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "genre": "unboxing",
+ "bit": "one-star-review",
+ "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on this story in the last 7 days"
+}
