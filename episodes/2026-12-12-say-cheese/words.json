@@ -1,0 +1,984 @@
+[
+ {
+  "text": "A",
+  "startMs": 80,
+  "endMs": 273,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-four-year-old",
+  "startMs": 280,
+  "endMs": 1610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 1610,
+  "endMs": 1700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Kodak",
+  "startMs": 1700,
+  "endMs": 2200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " built",
+  "startMs": 2200,
+  "endMs": 2500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 2500,
+  "endMs": 2650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " first",
+  "startMs": 2650,
+  "endMs": 3020,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " digital",
+  "startMs": 3020,
+  "endMs": 3618,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " camera,",
+  "startMs": 3620,
+  "endMs": 4004,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 4260,
+  "endMs": 4440,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 4440,
+  "endMs": 5030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seventy-five.",
+  "startMs": 5030,
+  "endMs": 5870,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " He",
+  "startMs": 6095,
+  "endMs": 6245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " couldn't",
+  "startMs": 6245,
+  "endMs": 6675,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " talk",
+  "startMs": 6675,
+  "endMs": 7033,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 7035,
+  "endMs": 7365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 7365,
+  "endMs": 7525,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " outside",
+  "startMs": 7525,
+  "endMs": 8034,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Kodak",
+  "startMs": 8045,
+  "endMs": 8472,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " until",
+  "startMs": 8475,
+  "endMs": 8845,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 8845,
+  "endMs": 9095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 9095,
+  "endMs": 9595,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 9595,
+  "endMs": 9785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one.",
+  "startMs": 9785,
+  "endMs": 10035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It's",
+  "startMs": 10260,
+  "endMs": 10360,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 10360,
+  "endMs": 10667,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 10670,
+  "endMs": 10870,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " desk",
+  "startMs": 10910,
+  "endMs": 11209,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " now.",
+  "startMs": 11210,
+  "endMs": 11480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You've",
+  "startMs": 11705,
+  "endMs": 11941,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seen",
+  "startMs": 11965,
+  "endMs": 12236,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 12265,
+  "endMs": 12345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " future.",
+  "startMs": 12345,
+  "endMs": 12825,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 13050,
+  "endMs": 13190,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " weighs",
+  "startMs": 13190,
+  "endMs": 13510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 13510,
+  "endMs": 13750,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pounds.",
+  "startMs": 13750,
+  "endMs": 14340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Cheese!",
+  "startMs": 14565,
+  "endMs": 15105,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Saving",
+  "startMs": 15330,
+  "endMs": 15720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 15720,
+  "endMs": 15943,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " photo",
+  "startMs": 15970,
+  "endMs": 16332,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " takes",
+  "startMs": 16370,
+  "endMs": 16666,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-three",
+  "startMs": 16670,
+  "endMs": 17330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seconds.",
+  "startMs": 17330,
+  "endMs": 17780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Onto",
+  "startMs": 18005,
+  "endMs": 18389,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 18395,
+  "endMs": 18581,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cassette",
+  "startMs": 18585,
+  "endMs": 18895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " tape.",
+  "startMs": 18895,
+  "endMs": 19285,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Still",
+  "startMs": 21110,
+  "endMs": 21370,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " cheese.",
+  "startMs": 21370,
+  "endMs": 21830,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Black",
+  "startMs": 22055,
+  "endMs": 22375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 22375,
+  "endMs": 22627,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " white.",
+  "startMs": 22735,
+  "endMs": 22985,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " On",
+  "startMs": 23210,
+  "endMs": 23394,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 23450,
+  "endMs": 23570,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " television.",
+  "startMs": 23570,
+  "endMs": 24250,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 24475,
+  "endMs": 24713,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " show",
+  "startMs": 24715,
+  "endMs": 25030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 25035,
+  "endMs": 25189,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bosses.",
+  "startMs": 25265,
+  "endMs": 25665,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 25890,
+  "endMs": 26030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " call",
+  "startMs": 26030,
+  "endMs": 26406,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 26410,
+  "endMs": 26500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " filmless",
+  "startMs": 26500,
+  "endMs": 27051,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " photography.",
+  "startMs": 27060,
+  "endMs": 27760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " We",
+  "startMs": 27985,
+  "endMs": 28265,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " sell",
+  "startMs": 28265,
+  "endMs": 28655,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " film.",
+  "startMs": 28655,
+  "endMs": 29205,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Ready",
+  "startMs": 29430,
+  "endMs": 29810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " when?",
+  "startMs": 29810,
+  "endMs": 30210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Fifteen",
+  "startMs": 30465,
+  "endMs": 30900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 30985,
+  "endMs": 31064,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 31105,
+  "endMs": 31444,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years,",
+  "startMs": 31445,
+  "endMs": 31716,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you",
+  "startMs": 31935,
+  "endMs": 32075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " say.",
+  "startMs": 32075,
+  "endMs": 32315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 32540,
+  "endMs": 33025,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " rush.",
+  "startMs": 33030,
+  "endMs": 33510,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Your",
+  "startMs": 33735,
+  "endMs": 33909,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " words,",
+  "startMs": 33915,
+  "endMs": 34258,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years",
+  "startMs": 34495,
+  "endMs": 34782,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " later:",
+  "startMs": 34795,
+  "endMs": 35131,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " they",
+  "startMs": 35365,
+  "endMs": 35535,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 35535,
+  "endMs": 35695,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " convinced",
+  "startMs": 35695,
+  "endMs": 36236,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 36315,
+  "endMs": 36465,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 36465,
+  "endMs": 36675,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 36675,
+  "endMs": 36934,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " would",
+  "startMs": 36985,
+  "endMs": 37165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ever",
+  "startMs": 37165,
+  "endMs": 37399,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " want",
+  "startMs": 37415,
+  "endMs": 37690,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 37695,
+  "endMs": 37865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " look",
+  "startMs": 37895,
+  "endMs": 38075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 38075,
+  "endMs": 38205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " their",
+  "startMs": 38205,
+  "endMs": 38385,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " pictures",
+  "startMs": 38385,
+  "endMs": 38854,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 38855,
+  "endMs": 39028,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 39035,
+  "endMs": 39203,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " television",
+  "startMs": 39245,
+  "endMs": 39805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " set.",
+  "startMs": 39805,
+  "endMs": 40075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " They",
+  "startMs": 41100,
+  "endMs": 41290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " were",
+  "startMs": 41290,
+  "endMs": 41558,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " right.",
+  "startMs": 41680,
+  "endMs": 41940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You're",
+  "startMs": 42165,
+  "endMs": 42355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " watching",
+  "startMs": 42355,
+  "endMs": 42855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 42855,
+  "endMs": 43045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 43045,
+  "endMs": 43125,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " phone.",
+  "startMs": 43125,
+  "endMs": 43555,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " This",
+  "startMs": 43780,
+  "endMs": 43980,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " happened",
+  "startMs": 43980,
+  "endMs": 44407,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 44470,
+  "endMs": 44578,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Steven",
+  "startMs": 44580,
+  "endMs": 45033,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Sasson,",
+  "startMs": 45100,
+  "endMs": 45375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Rochester,",
+  "startMs": 45600,
+  "endMs": 46173,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " New",
+  "startMs": 46400,
+  "endMs": 46600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " York.",
+  "startMs": 46600,
+  "endMs": 46970,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " In",
+  "startMs": 47195,
+  "endMs": 47377,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 47395,
+  "endMs": 47735,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twelve,",
+  "startMs": 47735,
+  "endMs": 48165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Kodak",
+  "startMs": 48405,
+  "endMs": 48832,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " files",
+  "startMs": 48835,
+  "endMs": 49196,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 49245,
+  "endMs": 49425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bankruptcy.",
+  "startMs": 49425,
+  "endMs": 50105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Cheese?",
+  "startMs": 50330,
+  "endMs": 50870,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " The",
+  "startMs": 51125,
+  "endMs": 51235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " future",
+  "startMs": 51235,
+  "endMs": 51625,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " turns",
+  "startMs": 51625,
+  "endMs": 52045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " up",
+  "startMs": 52045,
+  "endMs": 52205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " heavy,",
+  "startMs": 52205,
+  "endMs": 52505,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " slow,",
+  "startMs": 52625,
+  "endMs": 53023,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 53255,
+  "endMs": 53425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 53425,
+  "endMs": 53555,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " black",
+  "startMs": 53555,
+  "endMs": 53875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 53875,
+  "endMs": 54055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " white.",
+  "startMs": 54055,
+  "endMs": 54345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Don't",
+  "startMs": 54570,
+  "endMs": 55016,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " laugh",
+  "startMs": 55060,
+  "endMs": 55313,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " at",
+  "startMs": 55360,
+  "endMs": 55460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 55460,
+  "endMs": 55610,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
