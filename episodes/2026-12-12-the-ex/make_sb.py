@@ -223,7 +223,7 @@ RECEIPT = {"src": "receipt.png", "chrome": "browser", "width": 1000, "url": "the
 
 scenes = [
     # 1 In twenty twenty-one, China dumped its bitcoin miners,
-    sc(W(0), [W(0), W(4)], F_ON, ["label:0+suit:proud", "suit:panic"], cam(*C_F_WIDE, push=0.9, dur=90), N, DT, F_SOLO,
+    sc(W(0), [W(0), W(4)], F_ON, ["label:0+suit:proud", "suit:panic"], cam([0.5, 1.7, 6.6], [-0.2, 1.3, -1.0], 36, push=0.9, dur=90), "blue", DT, F_SOLO,
        tags=[tag("38% WENT DARK", 72, y=1440)]),
     # 2 and over a third of all mining switched off in a month.
     sc(W(8), [W(8), W(15)], F_OFF, ["suit:panic", "suit:slump"], cam(*C_F_RACK, push=0.6, dur=80), N, DT, [at(YOU, pose="panic"), F_STO_HID]),

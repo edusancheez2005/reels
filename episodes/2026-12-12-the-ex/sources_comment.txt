@@ -1,0 +1,8 @@
+Sources:
+Reuters via Euronews, China's State Council committee vows a crackdown on bitcoin mining (21 May 2021): https://www.euronews.com/2021/05/21/us-china-finance-regulation
+Reuters via Euronews, Sichuan orders 26 mining projects shut (19 Jun 2021): https://www.euronews.com/2021/06/19/uk-china-cryptocurrency-sichuan
+The Block, "Bitcoin network undergoes largest difficulty drop ever by nearly 28%" (3 Jul 2021): https://www.theblock.co/post/110425/bitcoin-largest-difficulty-drop-ever
+CoinDesk, "Bitcoin Mining Difficulty Records Largest Drop in History": https://coindesk.com/bitcoin-mining-difficulty-largest-drop-in-history
+Cambridge Judge Business School, Geographic shift (13 Oct 2021): https://www.jbs.cam.ac.uk/insight/2021/geographic-shift/
+Cambridge Judge Business School, new mining data: China's surprising resurgence (17 May 2022): https://www.jbs.cam.ac.uk/insight/2022/bitcoin-mining-new-data-reveal-a-surprising-resurgence
+Vice, how Bit Digital moved its machines out of China (21 Apr 2022): https://vice.com/en/article/how-bitcoin-mines-were-airlifted-from-china-to-the-us
