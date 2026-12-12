@@ -1,15 +1,17 @@
 {
-  "id": "2026-12-12-say-cheese",
-  "channel": "markets",
-  "topic": "The camera in the drawer \u2014 Steven Sasson's digital camera at Kodak, 1975 (backlog/markets.md), told as a time-travel skit",
-  "produced_at": "2026-12-12T17:54:06+00:00",
-  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese.mp4",
-  "posted": false,
-  "story_urls": [
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese-story_1.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese-story_2.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese-story_3.jpg"
-  ],
-  "format": "skit",
-  "topic_source": "plan"
+ "id": "2026-12-12-say-cheese",
+ "channel": "markets",
+ "topic": "The camera in the drawer \u2014 Steven Sasson's digital camera at Kodak, 1975 (backlog/markets.md), told as a time-travel skit",
+ "produced_at": "2026-12-12T17:54:06+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese.mp4",
+ "posted": false,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-12-say-cheese-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on this story in the last 7 days",
+ "post_blocked": "2026-12-12 ~18:10 London: gate PASS, but Instagram rejected the post through Windsor: 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.' Reconnect Instagram in Windsor.ai, then post (the reel, the sources comment, 3 story clips)."
 }
