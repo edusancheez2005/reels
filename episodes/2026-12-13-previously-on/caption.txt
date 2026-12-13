@@ -1,0 +1,15 @@
+Someone rented over half of a blockchain's computing power and rewrote its past. An exchange lost $5.6 million.
+On a small blockchain, the majority is for rent: a payment isn't final until it's buried deep.
+Ethereum Classic, August 2020: about 807,000 ETC double-spent on OKEx with roughly $192,000 of rented mining power. It happened twice more that month, and Coinbase made ETC deposits wait about two weeks.
+The suit guy and his friend are made up. The numbers are real.
+Follow for crypto, explained simply.
+Not financial advice.
+#EthereumClassic #Crypto #CryptoExplained #CryptoForBeginners #Blockchain
+
+Sources:
+Decrypt, How the Ethereum Classic hacker stole $5.6 million from OKEx (17 Aug 2020): https://decrypt.co/38957/how-the-ethereum-classic-hacker-stole-5-6-million-from-okex
+The Block, exchanges and the ETC attacks (17 Aug 2020): https://www.theblock.co/news/business/2020-08-17-crypto-exchanges-ethereum-classic-attacks-75117
+Cointelegraph, 51% attack bleeds more than $5M from Ethereum Classic: https://cointelegraph.com/news/51-attack-bleeds-more-than-5m-from-ethereum-classic
+CoinDesk via Nasdaq, third 51% attack in a month: https://www.nasdaq.com/articles/ethereum-classic-hit-by-third-51-attack-in-a-month-2020-08-29
+CryptoSlate, Coinbase delays ETC deposits (~2 weeks): https://cryptoslate.com/coinbase-delays-ethereum-classic-transactions-after-two-51-attacks/
+Bitcoin whitepaper, §4 (longest chain): https://www.strategy.com/pl/media/articles/bitcoin-whitepaper

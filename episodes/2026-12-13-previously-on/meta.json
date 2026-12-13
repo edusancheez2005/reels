@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-13-previously-on",
+  "channel": "crypto",
+  "topic": "Skit: previously on \u2014 the Ethereum Classic 51% attacks, Aug 2020: a customer deposited ~807,260 ETC at OKEx, swapped and withdrew another coin, while a secret longer chain (mined with ~$192,000 of rented NiceHash power, over half the network) erased the deposit; ~$5.6M lost; two more attacks that month; Coinbase made ETC deposits wait ~2 weeks (soap-opera, soap-twists)",
+  "produced_at": "2026-12-13T04:43:07+00:00",
+  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-previously-on.mp4",
+  "posted": false,
+  "story_urls": [
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-previously-on-story_1.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-previously-on-story_2.mp4",
+    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-previously-on-story_3.jpg"
+  ],
+  "format": "skit",
+  "topic_source": "plan"
+}

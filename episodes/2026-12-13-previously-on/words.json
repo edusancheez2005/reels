@@ -1,0 +1,973 @@
+[
+ {
+  "text": "Someone",
+  "startMs": 80,
+  "endMs": 519,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rewrote",
+  "startMs": 520,
+  "endMs": 958,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 960,
+  "endMs": 1146,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " blockchain's",
+  "startMs": 1180,
+  "endMs": 1898,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " past,",
+  "startMs": 1900,
+  "endMs": 2212,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 2460,
+  "endMs": 2520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 2520,
+  "endMs": 2776,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " exchange",
+  "startMs": 2780,
+  "endMs": 3466,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lost",
+  "startMs": 3500,
+  "endMs": 3779,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 3780,
+  "endMs": 4080,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " point",
+  "startMs": 4080,
+  "endMs": 4469,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 4480,
+  "endMs": 4700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " million",
+  "startMs": 4700,
+  "endMs": 5100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 5100,
+  "endMs": 5660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Previously,",
+  "startMs": 5885,
+  "endMs": 6549,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on",
+  "startMs": 6755,
+  "endMs": 6925,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ethereum",
+  "startMs": 6925,
+  "endMs": 7635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Classic:",
+  "startMs": 7635,
+  "endMs": 8058,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 8405,
+  "endMs": 8481,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " exchange.",
+  "startMs": 8545,
+  "endMs": 9145,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 9370,
+  "endMs": 9490,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " customer",
+  "startMs": 9490,
+  "endMs": 10040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " deposits",
+  "startMs": 10040,
+  "endMs": 10710,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eight",
+  "startMs": 10710,
+  "endMs": 10950,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 10950,
+  "endMs": 11480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 11480,
+  "endMs": 11991,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins,",
+  "startMs": 12020,
+  "endMs": 12375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " swaps",
+  "startMs": 12610,
+  "endMs": 13078,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " them,",
+  "startMs": 13130,
+  "endMs": 13334,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 13590,
+  "endMs": 13720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " withdraws",
+  "startMs": 13720,
+  "endMs": 14357,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 14360,
+  "endMs": 14549,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " different",
+  "startMs": 14550,
+  "endMs": 15010,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coin.",
+  "startMs": 15010,
+  "endMs": 15380,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Lovely",
+  "startMs": 15605,
+  "endMs": 16225,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " man.",
+  "startMs": 16225,
+  "endMs": 16645,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " In",
+  "startMs": 16870,
+  "endMs": 17000,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " secret,",
+  "startMs": 17000,
+  "endMs": 17508,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 17740,
+  "endMs": 17910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " writes",
+  "startMs": 17910,
+  "endMs": 18220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 18220,
+  "endMs": 18430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " version",
+  "startMs": 18430,
+  "endMs": 18841,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 18850,
+  "endMs": 18957,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " history",
+  "startMs": 18960,
+  "endMs": 19420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " where",
+  "startMs": 19420,
+  "endMs": 19650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 19650,
+  "endMs": 19826,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 19830,
+  "endMs": 20110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " paid",
+  "startMs": 20110,
+  "endMs": 20406,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you.",
+  "startMs": 20410,
+  "endMs": 20580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " An",
+  "startMs": 20805,
+  "endMs": 20905,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " evil",
+  "startMs": 20905,
+  "endMs": 21255,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " twin!",
+  "startMs": 21255,
+  "endMs": 21595,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " On",
+  "startMs": 22620,
+  "endMs": 22794,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 22800,
+  "endMs": 22969,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " blockchain,",
+  "startMs": 23080,
+  "endMs": 23608,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 23840,
+  "endMs": 23957,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " longest",
+  "startMs": 24010,
+  "endMs": 24422,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " version",
+  "startMs": 24450,
+  "endMs": 24829,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wins.",
+  "startMs": 24830,
+  "endMs": 25120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Whoever",
+  "startMs": 25345,
+  "endMs": 25755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 25755,
+  "endMs": 25925,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " most",
+  "startMs": 25925,
+  "endMs": 26345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 26345,
+  "endMs": 26475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 26475,
+  "endMs": 26597,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " computing",
+  "startMs": 26605,
+  "endMs": 27145,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " power",
+  "startMs": 27145,
+  "endMs": 27550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " writes",
+  "startMs": 27555,
+  "endMs": 27805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fastest.",
+  "startMs": 27805,
+  "endMs": 28385,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 28610,
+  "endMs": 28843,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 28870,
+  "endMs": 29018,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rents",
+  "startMs": 29100,
+  "endMs": 29330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " over",
+  "startMs": 29330,
+  "endMs": 29659,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " half,",
+  "startMs": 29660,
+  "endMs": 29892,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 30120,
+  "endMs": 30358,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 30360,
+  "endMs": 30707,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 30720,
+  "endMs": 30910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 30910,
+  "endMs": 31406,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 31410,
+  "endMs": 31872,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 31950,
+  "endMs": 32280,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Then",
+  "startMs": 32505,
+  "endMs": 32772,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 32775,
+  "endMs": 32895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " publishes.",
+  "startMs": 32895,
+  "endMs": 33575,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " His",
+  "startMs": 33800,
+  "endMs": 34040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " longer",
+  "startMs": 34040,
+  "endMs": 34480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " version",
+  "startMs": 34480,
+  "endMs": 34982,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wins.",
+  "startMs": 35050,
+  "endMs": 35330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " All",
+  "startMs": 35555,
+  "endMs": 35755,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " a",
+  "startMs": 35755,
+  "endMs": 35959,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " dream!",
+  "startMs": 35965,
+  "endMs": 36305,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " His",
+  "startMs": 36530,
+  "endMs": 36816,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " deposit",
+  "startMs": 36840,
+  "endMs": 37420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " never",
+  "startMs": 37420,
+  "endMs": 37819,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " happened.",
+  "startMs": 37820,
+  "endMs": 38320,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " What",
+  "startMs": 38545,
+  "endMs": 38785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " he",
+  "startMs": 38785,
+  "endMs": 39005,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " withdrew",
+  "startMs": 39005,
+  "endMs": 39475,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 39475,
+  "endMs": 39678,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gone.",
+  "startMs": 39725,
+  "endMs": 39945,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 41170,
+  "endMs": 41292,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " happens",
+  "startMs": 41300,
+  "endMs": 41719,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twice",
+  "startMs": 41720,
+  "endMs": 42086,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " more",
+  "startMs": 42090,
+  "endMs": 42391,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 42470,
+  "endMs": 42635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " month.",
+  "startMs": 42700,
+  "endMs": 42940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Season",
+  "startMs": 43165,
+  "endMs": 43655,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " three!",
+  "startMs": 43725,
+  "endMs": 44005,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " This",
+  "startMs": 44230,
+  "endMs": 44420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " happened",
+  "startMs": 44420,
+  "endMs": 44894,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 44900,
+  "endMs": 45075,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " OKEx,",
+  "startMs": 45100,
+  "endMs": 45920,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 46160,
+  "endMs": 46330,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " August",
+  "startMs": 46330,
+  "endMs": 46765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 46820,
+  "endMs": 47188,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty.",
+  "startMs": 47210,
+  "endMs": 47610,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Coinbase's",
+  "startMs": 47835,
+  "endMs": 48535,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fix:",
+  "startMs": 48545,
+  "endMs": 48853,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wait",
+  "startMs": 49105,
+  "endMs": 49425,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " about",
+  "startMs": 49425,
+  "endMs": 49775,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 49775,
+  "endMs": 50045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " weeks",
+  "startMs": 50045,
+  "endMs": 50444,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " before",
+  "startMs": 50465,
+  "endMs": 50890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " believing",
+  "startMs": 50895,
+  "endMs": 51462,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " any",
+  "startMs": 51465,
+  "endMs": 51645,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Ethereum",
+  "startMs": 51645,
+  "endMs": 52415,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Classic",
+  "startMs": 52415,
+  "endMs": 52862,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " deposit.",
+  "startMs": 52865,
+  "endMs": 53435,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " DNA",
+  "startMs": 53660,
+  "endMs": 54171,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " results!",
+  "startMs": 54270,
+  "endMs": 54580,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " On",
+  "startMs": 54805,
+  "endMs": 54984,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 55075,
+  "endMs": 55145,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " small",
+  "startMs": 55145,
+  "endMs": 55522,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " blockchain,",
+  "startMs": 55635,
+  "endMs": 56180,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 56415,
+  "endMs": 56535,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " past",
+  "startMs": 56535,
+  "endMs": 56815,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 56815,
+  "endMs": 56955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 56955,
+  "endMs": 57165,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rent.",
+  "startMs": 57165,
+  "endMs": 57495,
+  "timestampMs": null,
+  "confidence": null
+ }
+]
