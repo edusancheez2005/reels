@@ -1,0 +1,987 @@
+[
+ {
+  "text": "Tonight:",
+  "startMs": 80,
+  "endMs": 562,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 840,
+  "endMs": 970,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rise",
+  "startMs": 970,
+  "endMs": 1319,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 1320,
+  "endMs": 1520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fall",
+  "startMs": 1520,
+  "endMs": 1820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 1820,
+  "endMs": 2007,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 2010,
+  "endMs": 2214,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hole",
+  "startMs": 2220,
+  "endMs": 2558,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 2560,
+  "endMs": 2765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 2770,
+  "endMs": 2900,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Australian",
+  "startMs": 2900,
+  "endMs": 3680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " desert",
+  "startMs": 3680,
+  "endMs": 4140,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 4140,
+  "endMs": 4410,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " took",
+  "startMs": 4410,
+  "endMs": 4600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 4600,
+  "endMs": 4967,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " share",
+  "startMs": 4990,
+  "endMs": 5240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 5240,
+  "endMs": 5500,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eighty",
+  "startMs": 5500,
+  "endMs": 5860,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " cents",
+  "startMs": 5860,
+  "endMs": 6270,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 6270,
+  "endMs": 6480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 6480,
+  "endMs": 6757,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 6790,
+  "endMs": 7307,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 7310,
+  "endMs": 7480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eighty",
+  "startMs": 7480,
+  "endMs": 7760,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 7760,
+  "endMs": 8340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You're",
+  "startMs": 8565,
+  "endMs": 8789,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " its",
+  "startMs": 8805,
+  "endMs": 8995,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " biggest",
+  "startMs": 8995,
+  "endMs": 9535,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fan.",
+  "startMs": 9535,
+  "endMs": 9835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nineteen",
+  "startMs": 10060,
+  "endMs": 10660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sixty-nine.",
+  "startMs": 10660,
+  "endMs": 11460,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 11685,
+  "endMs": 11795,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company,",
+  "startMs": 11795,
+  "endMs": 12322,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Poseidon,",
+  "startMs": 12505,
+  "endMs": 13074,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " drills",
+  "startMs": 13255,
+  "endMs": 13645,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 13645,
+  "endMs": 13769,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 13795,
+  "endMs": 13942,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " finds",
+  "startMs": 13945,
+  "endMs": 14348,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nickel.",
+  "startMs": 14415,
+  "endMs": 14695,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 14920,
+  "endMs": 15053,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " world",
+  "startMs": 15060,
+  "endMs": 15453,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 15460,
+  "endMs": 15587,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " short",
+  "startMs": 15590,
+  "endMs": 15987,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 15990,
+  "endMs": 16120,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nickel.",
+  "startMs": 16120,
+  "endMs": 16520,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Clerks,",
+  "startMs": 16745,
+  "endMs": 17179,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " typists,",
+  "startMs": 17425,
+  "endMs": 17984,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " even",
+  "startMs": 18295,
+  "endMs": 18604,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " schoolboys",
+  "startMs": 18665,
+  "endMs": 19224,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " rush",
+  "startMs": 19275,
+  "endMs": 19435,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 19435,
+  "endMs": 19657,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " buy",
+  "startMs": 19665,
+  "endMs": 19905,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares.",
+  "startMs": 19935,
+  "endMs": 20215,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " So",
+  "startMs": 20440,
+  "endMs": 20740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 20740,
+  "endMs": 21095,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you.",
+  "startMs": 21110,
+  "endMs": 21340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 21565,
+  "endMs": 21715,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " liked",
+  "startMs": 21715,
+  "endMs": 22108,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 22135,
+  "endMs": 22225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " before",
+  "startMs": 22225,
+  "endMs": 22645,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 22645,
+  "endMs": 22772,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " was",
+  "startMs": 22775,
+  "endMs": 22953,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " famous.",
+  "startMs": 22955,
+  "endMs": 23375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 23600,
+  "endMs": 23764,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " critics.",
+  "startMs": 23770,
+  "endMs": 24420,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 24645,
+  "endMs": 24755,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Times:",
+  "startMs": 24755,
+  "endMs": 25184,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " all",
+  "startMs": 25455,
+  "endMs": 25723,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 25725,
+  "endMs": 25858,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " company",
+  "startMs": 25965,
+  "endMs": 26375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " has",
+  "startMs": 26375,
+  "endMs": 26666,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 26685,
+  "endMs": 26855,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " offer",
+  "startMs": 26855,
+  "endMs": 27135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 27135,
+  "endMs": 27335,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " support",
+  "startMs": 27335,
+  "endMs": 27875,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " of",
+  "startMs": 27875,
+  "endMs": 28013,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " this",
+  "startMs": 28025,
+  "endMs": 28283,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " is",
+  "startMs": 28285,
+  "endMs": 28355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 28355,
+  "endMs": 28620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hole",
+  "startMs": 28625,
+  "endMs": 28955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 28955,
+  "endMs": 29159,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 29185,
+  "endMs": 29255,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " ground.",
+  "startMs": 29255,
+  "endMs": 29765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " We",
+  "startMs": 29990,
+  "endMs": 30170,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " asked",
+  "startMs": 30170,
+  "endMs": 30470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 30470,
+  "endMs": 30600,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hole",
+  "startMs": 30600,
+  "endMs": 30910,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 30910,
+  "endMs": 31103,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " respond.",
+  "startMs": 31120,
+  "endMs": 31660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " No",
+  "startMs": 33485,
+  "endMs": 33725,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " comment.",
+  "startMs": 33725,
+  "endMs": 34285,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Haters.",
+  "startMs": 34510,
+  "endMs": 35370,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " February",
+  "startMs": 35595,
+  "endMs": 36240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " nineteen",
+  "startMs": 36305,
+  "endMs": 36768,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seventy:",
+  "startMs": 36775,
+  "endMs": 37237,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " two",
+  "startMs": 37475,
+  "endMs": 37695,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 37695,
+  "endMs": 38175,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 38185,
+  "endMs": 38345,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " eighty",
+  "startMs": 38345,
+  "endMs": 38644,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars.",
+  "startMs": 38735,
+  "endMs": 39055,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nickel",
+  "startMs": 39280,
+  "endMs": 39655,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " sold:",
+  "startMs": 39660,
+  "endMs": 40030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " none.",
+  "startMs": 40350,
+  "endMs": 40530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 40755,
+  "endMs": 40885,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mine",
+  "startMs": 40885,
+  "endMs": 41211,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " opens",
+  "startMs": 41265,
+  "endMs": 41667,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 41685,
+  "endMs": 41862,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " seventy-four,",
+  "startMs": 41885,
+  "endMs": 42709,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " poorer",
+  "startMs": 42965,
+  "endMs": 43355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " than",
+  "startMs": 43355,
+  "endMs": 43525,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " that",
+  "startMs": 43525,
+  "endMs": 43815,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " first",
+  "startMs": 43815,
+  "endMs": 44205,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hole",
+  "startMs": 44205,
+  "endMs": 44534,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " suggested.",
+  "startMs": 44575,
+  "endMs": 45185,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Two",
+  "startMs": 45410,
+  "endMs": 45640,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " years",
+  "startMs": 45640,
+  "endMs": 45927,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " on,",
+  "startMs": 46030,
+  "endMs": 46100,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 46330,
+  "endMs": 46400,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " shares",
+  "startMs": 46400,
+  "endMs": 46730,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " leave",
+  "startMs": 46730,
+  "endMs": 47019,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 47020,
+  "endMs": 47130,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stock",
+  "startMs": 47130,
+  "endMs": 47478,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " exchange.",
+  "startMs": 47480,
+  "endMs": 48110,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Going",
+  "startMs": 48335,
+  "endMs": 48755,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " indie.",
+  "startMs": 48755,
+  "endMs": 49105,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " You",
+  "startMs": 49330,
+  "endMs": 49510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " kept",
+  "startMs": 49510,
+  "endMs": 49848,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 49850,
+  "endMs": 49977,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " poster.",
+  "startMs": 49990,
+  "endMs": 50430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " A",
+  "startMs": 50655,
+  "endMs": 50830,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hole",
+  "startMs": 50835,
+  "endMs": 51121,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " can",
+  "startMs": 51125,
+  "endMs": 51355,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " be",
+  "startMs": 51355,
+  "endMs": 51585,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " famous",
+  "startMs": 51585,
+  "endMs": 51995,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " before",
+  "startMs": 51995,
+  "endMs": 52375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " anyone",
+  "startMs": 52375,
+  "endMs": 52865,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " knows",
+  "startMs": 52865,
+  "endMs": 53155,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " what's",
+  "startMs": 53155,
+  "endMs": 53453,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 53455,
+  "endMs": 53625,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 53625,
+  "endMs": 53745,
+  "timestampMs": null,
+  "confidence": null
+ }
+]

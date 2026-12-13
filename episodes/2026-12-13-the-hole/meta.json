@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-13-the-hole",
+ "channel": "markets",
+ "topic": "Skit: the hole — the Poseidon nickel bubble, Western Australia, 1969–70: one drill hole at Windarra, shares from 80 cents (Sept 1969) to $280 (Feb 1970) with no nickel sold; the mine produced from 1974 at a lower grade; delisted 1976 (backlog/markets.md 'Nickel fever'; mockumentary, celebrity-profile)",
+ "produced_at": "2026-12-13T18:17:03+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-the-hole.mp4",
+ "posted": false,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-the-hole-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-the-hole-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-13-the-hole-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "genre": "mockumentary",
+ "bit": "celebrity-profile",
+ "auto_posted": false,
+ "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on this story in the last 7 days, and today's morning reel (previously-on, Ethereum Classic) is a different subject",
+ "held": "2026-12-13 evening: not auto-posted. The video review needed two fix rounds (FAIL clipped caption, FAIL flickering desert floor, then PASS WITH NOTES); RUNBOOK §2b allows one, so it waits for Edu's 'post it'. Instagram has also refused every post through Windsor since 9 Dec (invalidated session); not retried this run."
+}
