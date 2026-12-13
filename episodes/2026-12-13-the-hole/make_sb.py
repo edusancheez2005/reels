@@ -225,9 +225,9 @@ DAY = dict(mood="day", theme="light", backdrop="sky")
 scenes = [
     # 1 Tonight: the rise and fall of a
     sc(W(0), [W(0), W(2), W(4)], desert("famous"), ["label:0+suit:cheer", "cam", "suit:wave"], cam(*C_DWIDE, push=1.2, dur=70), actors=[at(SUIT, pose="cheer"), STO],
-       tags=[tag("80¢ → $280", 100, y=1430)], **DAY),
+       tags=[tag("80¢ → $280", 100, y=1430)], mood="pink", theme="light", backdrop="sky"),
     # 2 hole in the Australian desert
-    sc(W(7), [W(7), W(10)], desert("famous"), ["cam", "cam"], cam(*C_HOLE, push=0.5, dur=55), actors=D_HID, tags=[tag("80¢ → $280", 100, y=1430)], **DAY),
+    sc(W(7), [W(7), W(10)], desert("famous"), ["cam", "cam"], cam(*C_HOLE, push=0.5, dur=55), actors=D_HID, tags=[tag("80¢ → $280", 100, y=1430)], mood="pink", theme="light", backdrop="sky"),
     # 3 that took one share from eighty cents to two hundred and eighty dollars.
     sc(W(12), [W(12), W(15), W(17)], board(3), ["cam", "cam", "cam"], cam(*C_BOARD, push=0.3, dur=60), "teal", "dark", B_HID, transition="whip"),
     sc(W(20), [W(20), W(23)], board(8), ["cam", "cam"], cam(*C_BOARD, push=0.7, dur=50), "teal", "dark", B_HID, sfx=[{"name": "cash", "beat": 1, "offset": 0.3, "gain": 0.2}]),
