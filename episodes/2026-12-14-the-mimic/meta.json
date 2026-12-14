@@ -1,15 +1,20 @@
 {
-  "id": "2026-12-14-the-mimic",
-  "channel": "crypto",
-  "topic": "Skit: the mimic \u2014 the fake Trezor iPhone app (App Store, 22 Jan\u20133 Feb 2021): Trezor's name, padlock and green, nearly five stars from 155 reviews; told Apple it only stored passwords, then became a crypto wallet; a user typed his seed phrase and lost 17.1 BTC (~$600,000) in under a second (Feb 2021); Trezor had no iOS app; Apple removed it and a second fake appeared two days later; step: type your recovery words into the device itself, never into an app (backlog/crypto.md 'Seed-phrase phishing and fake wallet apps'; nature-doc, field-guide)",
-  "produced_at": "2026-12-14T04:52:11+00:00",
-  "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic.mp4",
-  "posted": false,
-  "story_urls": [
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic-story_1.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic-story_2.mp4",
-    "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic-story_3.jpg"
-  ],
-  "format": "skit",
-  "topic_source": "plan"
+ "id": "2026-12-14-the-mimic",
+ "channel": "crypto",
+ "topic": "Skit: the mimic \u2014 the fake Trezor iPhone app (App Store, 22 Jan\u20133 Feb 2021): Trezor's name, padlock and green, nearly five stars from 155 reviews; told Apple it only stored passwords, then became a crypto wallet; a user typed his seed phrase and lost 17.1 BTC (~$600,000) in under a second (Feb 2021); Trezor had no iOS app; Apple removed it and a second fake appeared two days later; step: type your recovery words into the device itself, never into an app (backlog/crypto.md 'Seed-phrase phishing and fake wallet apps'; nature-doc, field-guide)",
+ "produced_at": "2026-12-14T04:52:11+00:00",
+ "video_url": "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic.mp4",
+ "posted": false,
+ "story_urls": [
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic-story_1.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic-story_2.mp4",
+  "https://raw.githubusercontent.com/edusancheez2005/reels/media/v/2026-12-14-the-mimic-story_3.jpg"
+ ],
+ "format": "skit",
+ "topic_source": "plan",
+ "genre": "nature-doc",
+ "bit": "field-guide",
+ "auto_posted": false,
+ "live_check": "Windsor reads paused (2 accounts on the free plan); checked against the repo: no reel on this story in the last 7 days",
+ "held": "2026-12-14 morning: gate PASS, video review PASS WITH NOTES, but Instagram refused the post through Windsor (same invalidated-session error as every run since 9 Dec; tried once). Reel, cover and 3 story clips are hosted on the media branch."
 }
