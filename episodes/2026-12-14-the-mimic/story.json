@@ -1,0 +1,19 @@
+[
+  {
+    "file": "story_1.mp4",
+    "kind": "video",
+    "from": 0.0,
+    "to": 7.46
+  },
+  {
+    "file": "story_2.mp4",
+    "kind": "video",
+    "from": 34.45,
+    "to": 38.75
+  },
+  {
+    "file": "story_3.jpg",
+    "kind": "image",
+    "line": "A fake app with nearly five stars"
+  }
+]

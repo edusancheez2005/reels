@@ -1,0 +1,982 @@
+[
+ {
+  "text": "A",
+  "startMs": 80,
+  "endMs": 260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " fake",
+  "startMs": 260,
+  "endMs": 470,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " app",
+  "startMs": 470,
+  "endMs": 740,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " took",
+  "startMs": 740,
+  "endMs": 930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " six",
+  "startMs": 930,
+  "endMs": 1287,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " hundred",
+  "startMs": 1310,
+  "endMs": 1710,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " thousand",
+  "startMs": 1710,
+  "endMs": 2240,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " dollars",
+  "startMs": 2240,
+  "endMs": 2670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 2670,
+  "endMs": 2856,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin",
+  "startMs": 2890,
+  "endMs": 3338,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " from",
+  "startMs": 3340,
+  "endMs": 3580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " one",
+  "startMs": 3590,
+  "endMs": 3820,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " man,",
+  "startMs": 3820,
+  "endMs": 4062,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " in",
+  "startMs": 4300,
+  "endMs": 4480,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " under",
+  "startMs": 4480,
+  "endMs": 4787,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 4790,
+  "endMs": 4940,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " second.",
+  "startMs": 4940,
+  "endMs": 5390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Quiet.",
+  "startMs": 5615,
+  "endMs": 6235,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It's",
+  "startMs": 6460,
+  "endMs": 6700,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " feeding.",
+  "startMs": 6700,
+  "endMs": 7260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " In",
+  "startMs": 7485,
+  "endMs": 7680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 7725,
+  "endMs": 7810,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " App",
+  "startMs": 7915,
+  "endMs": 8005,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Store",
+  "startMs": 8055,
+  "endMs": 8395,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " lives",
+  "startMs": 8395,
+  "endMs": 8785,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 8785,
+  "endMs": 8915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mimic.",
+  "startMs": 8915,
+  "endMs": 9305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " It",
+  "startMs": 9530,
+  "endMs": 9650,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " copies",
+  "startMs": 9650,
+  "endMs": 10078,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Trezor,",
+  "startMs": 10080,
+  "endMs": 10444,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " who",
+  "startMs": 10690,
+  "endMs": 10930,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " make",
+  "startMs": 10930,
+  "endMs": 11236,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " crypto",
+  "startMs": 11290,
+  "endMs": 11723,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wallets.",
+  "startMs": 11810,
+  "endMs": 12150,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Their",
+  "startMs": 12375,
+  "endMs": 12547,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " name,",
+  "startMs": 12555,
+  "endMs": 12833,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " padlock",
+  "startMs": 13045,
+  "endMs": 13515,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 13515,
+  "endMs": 13635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " green.",
+  "startMs": 13635,
+  "endMs": 14035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Nearly",
+  "startMs": 14260,
+  "endMs": 14670,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " five",
+  "startMs": 14670,
+  "endMs": 15040,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stars.",
+  "startMs": 15040,
+  "endMs": 15550,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Very",
+  "startMs": 15775,
+  "endMs": 16045,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " real",
+  "startMs": 16045,
+  "endMs": 16443,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " app.",
+  "startMs": 16445,
+  "endMs": 16625,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " At",
+  "startMs": 16850,
+  "endMs": 16975,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Apple's",
+  "startMs": 17000,
+  "endMs": 17349,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " gate,",
+  "startMs": 17350,
+  "endMs": 17660,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 17910,
+  "endMs": 18030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " says",
+  "startMs": 18030,
+  "endMs": 18284,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 18320,
+  "endMs": 18390,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " just",
+  "startMs": 18390,
+  "endMs": 18780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " stores",
+  "startMs": 18780,
+  "endMs": 19210,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " passwords.",
+  "startMs": 19210,
+  "endMs": 19780,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Once",
+  "startMs": 20005,
+  "endMs": 20265,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " inside,",
+  "startMs": 20265,
+  "endMs": 20712,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it",
+  "startMs": 20925,
+  "endMs": 21035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " changes",
+  "startMs": 21035,
+  "endMs": 21654,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " colour:",
+  "startMs": 21655,
+  "endMs": 21948,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 22115,
+  "endMs": 22361,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " bitcoin",
+  "startMs": 22365,
+  "endMs": 22805,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " wallet.",
+  "startMs": 22805,
+  "endMs": 23185,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 23410,
+  "endMs": 23547,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " prey:",
+  "startMs": 23550,
+  "endMs": 23890,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " you.",
+  "startMs": 24190,
+  "endMs": 24370,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 24595,
+  "endMs": 24765,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " own",
+  "startMs": 24765,
+  "endMs": 25042,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 25055,
+  "endMs": 25225,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 25225,
+  "endMs": 25525,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Trezor:",
+  "startMs": 25525,
+  "endMs": 25999,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 26335,
+  "endMs": 26445,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " small",
+  "startMs": 26445,
+  "endMs": 26795,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " device.",
+  "startMs": 26795,
+  "endMs": 27275,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " You",
+  "startMs": 27500,
+  "endMs": 27677,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " search",
+  "startMs": 27680,
+  "endMs": 28030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 28030,
+  "endMs": 28260,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " its",
+  "startMs": 28260,
+  "endMs": 28441,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " app,",
+  "startMs": 28490,
+  "endMs": 28618,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " and",
+  "startMs": 28850,
+  "endMs": 29030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " download",
+  "startMs": 29030,
+  "endMs": 29530,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 29530,
+  "endMs": 29677,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mimic.",
+  "startMs": 29680,
+  "endMs": 30030,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " The",
+  "startMs": 30255,
+  "endMs": 30375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " mimic",
+  "startMs": 30375,
+  "endMs": 30778,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " asks",
+  "startMs": 30835,
+  "endMs": 31085,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " for",
+  "startMs": 31085,
+  "endMs": 31365,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 31365,
+  "endMs": 31555,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " recovery",
+  "startMs": 31555,
+  "endMs": 32152,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " words:",
+  "startMs": 32155,
+  "endMs": 32544,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 32685,
+  "endMs": 32936,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " master",
+  "startMs": 33055,
+  "endMs": 33315,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " key",
+  "startMs": 33315,
+  "endMs": 33590,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 33595,
+  "endMs": 33775,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 33775,
+  "endMs": 33983,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " coins.",
+  "startMs": 34055,
+  "endMs": 34375,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Happy",
+  "startMs": 34600,
+  "endMs": 35046,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " to",
+  "startMs": 35050,
+  "endMs": 35314,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " help.",
+  "startMs": 35320,
+  "endMs": 35760,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "suit"
+ },
+ {
+  "text": " Under",
+  "startMs": 35985,
+  "endMs": 36295,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 36325,
+  "endMs": 36455,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " second.",
+  "startMs": 36455,
+  "endMs": 36915,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Gone.",
+  "startMs": 37140,
+  "endMs": 37680,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Delicious.",
+  "startMs": 37905,
+  "endMs": 38575,
+  "timestampMs": null,
+  "confidence": null,
+  "speaker": "stonks"
+ },
+ {
+  "text": " Trezor",
+  "startMs": 38800,
+  "endMs": 39200,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " had",
+  "startMs": 39200,
+  "endMs": 39484,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 39600,
+  "endMs": 39758,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " iPhone",
+  "startMs": 39830,
+  "endMs": 40305,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " app.",
+  "startMs": 40310,
+  "endMs": 40510,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " This",
+  "startMs": 40735,
+  "endMs": 40955,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " happened",
+  "startMs": 40955,
+  "endMs": 41340,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " to",
+  "startMs": 41365,
+  "endMs": 41505,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 41505,
+  "endMs": 41635,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " real",
+  "startMs": 41635,
+  "endMs": 42000,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " man,",
+  "startMs": 42005,
+  "endMs": 42220,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " February",
+  "startMs": 42435,
+  "endMs": 43045,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty",
+  "startMs": 43045,
+  "endMs": 43430,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " twenty-one.",
+  "startMs": 43475,
+  "endMs": 44035,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Apple",
+  "startMs": 44260,
+  "endMs": 44580,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " removed",
+  "startMs": 44580,
+  "endMs": 45101,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " it.",
+  "startMs": 45110,
+  "endMs": 45230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Two",
+  "startMs": 45455,
+  "endMs": 45645,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " days",
+  "startMs": 45645,
+  "endMs": 45885,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " later,",
+  "startMs": 45885,
+  "endMs": 46321,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " another",
+  "startMs": 46565,
+  "endMs": 46895,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " appeared.",
+  "startMs": 46895,
+  "endMs": 47245,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " They",
+  "startMs": 47470,
+  "endMs": 47720,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " breed.",
+  "startMs": 47720,
+  "endMs": 48290,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Type",
+  "startMs": 48515,
+  "endMs": 48835,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " your",
+  "startMs": 48835,
+  "endMs": 49079,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " recovery",
+  "startMs": 49115,
+  "endMs": 49713,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " words",
+  "startMs": 49715,
+  "endMs": 50135,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 50165,
+  "endMs": 50455,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " the",
+  "startMs": 50455,
+  "endMs": 50629,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " device",
+  "startMs": 50635,
+  "endMs": 51105,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " itself.",
+  "startMs": 51105,
+  "endMs": 51615,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " Never",
+  "startMs": 51840,
+  "endMs": 52230,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " into",
+  "startMs": 52230,
+  "endMs": 52620,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " an",
+  "startMs": 52620,
+  "endMs": 52776,
+  "timestampMs": null,
+  "confidence": null
+ },
+ {
+  "text": " app.",
+  "startMs": 52810,
+  "endMs": 53010,
+  "timestampMs": null,
+  "confidence": null
+ }
+]

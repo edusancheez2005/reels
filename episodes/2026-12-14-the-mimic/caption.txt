@@ -1,0 +1,14 @@
+A fake Trezor app with nearly five stars took $600,000 in bitcoin from one man, in under a second.
+Type your recovery words into your wallet device itself. Never into an app.
+February 2021: the copycat used Trezor's name, padlock and green, told Apple's reviewers it only stored passwords, then turned into a crypto wallet. Trezor had no iPhone app at all. Apple removed it; another copy showed up two days later.
+The suit guy and his friend are made up. The numbers are real.
+Follow for crypto, explained simply.
+Not financial advice.
+#Bitcoin #Crypto #CryptoScam #CryptoForBeginners #Trezor
+
+Sources:
+MacRumors, Bitcoin scam app approved by Apple robs iPhone user of $600,000+ (30 Mar 2021, citing The Washington Post): https://www.macrumors.com/2021/03/30/bitcoin-scam-app-costs-iphone-user-life-savings/
+The Washington Post report as syndicated by IOL ("In less than a second"; seed phrase; 155 reviews): https://iol.co.za/technology/mobile-apps/2021-03-31-apple-blamed-after-fake-app-stole-mans-life-savings-in-bitcoin/
+Decrypt, fake Trezor iPhone app scams user out of $600,000 (31 Mar 2021): https://decrypt.co/63508/fake-trezor-iphone-app-scams-user-out-of-600000-in-bitcoin
+Malwarebytes, fake Trezor app (Apr 2021): https://www.malwarebytes.com/blog/social-engineering/2021/04/fake-trezor-app-steals-more-that-1-million-worth-of-crypto-coins/
+Cointelegraph, iPhone user blames Apple for $600K bitcoin theft via fake app: https://cointelegraph.com/news/iphone-user-blames-apple-for-600k-bitcoin-theft-via-fake-app
